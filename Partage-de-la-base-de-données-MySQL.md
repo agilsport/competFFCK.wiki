@@ -15,7 +15,7 @@ L'information sur la base à utilisée se trouve dans le fichier de configuratio
 avec :
 - engine : mysql (ou sqlserver ou sqlite) : Moteur de Base de Données
 - server : Nom ou Adresse IP du serveur
-- db : Nom de la Base (ski)
+- db : Nom de la Base (base_ffck)
 - user : Utilisateur
 - pwd : Mot de passe
 
