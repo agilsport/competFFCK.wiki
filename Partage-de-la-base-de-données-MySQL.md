@@ -10,7 +10,7 @@ L'information sur la base à utilisée se trouve dans le fichier de configuratio
 2) Repérer la balise &lt;database&gt;
 
 3) Rajouter une ligne du style<br>
-  `<base_partage engine="mysql" server="192.168.1.10" db="ski" user="root" pwd="" />`
+  `<base_partage engine="mysql" server="192.168.1.10" db="base_ffck" user="root" pwd="" />`
 
 avec :
 - engine : mysql (ou sqlserver ou sqlite) : Moteur de Base de Données
