@@ -4,3 +4,9 @@
 - Lien sur page GitGub et page téléchargement Agil
 - Livraison Jugement et live en WebSocket
 * Activation du Jugement Slalom 
+1. Dans competFFCK activer dans Réseau le "Serveur Web Socket" en indiquant l'IP et le port
+2. Dans le fichier \laragon\www\ws_canoe\js\jugement.js mettre la bonne IP à la ligne 221
+3. Rentrer dans la fenêtre de gestion des Pénalités
+4. Dans tout navigateur qui a accès au réseau l'url http://ip/ws_canoe permet de faire le jugement
+
+
