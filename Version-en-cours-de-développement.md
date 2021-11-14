@@ -1,4 +1,6 @@
-### 4.0g : 2021/11/12
-- Téléchargement skiFFS : [http://www.agil.fr/autoUpdate/Data/skiFFS_40g.exe](http://www.agil.fr/autoUpdate/Data/skiFFS_40g.exe) 
-- Permet le filtrage 'Epreuves' ou 'Concurrents' depuis une édition "LUA" : mot clé filter="before" 
-(par exemple pour les éditions de Couloirs en Fond ...)
+### 3.1e : 2021/11/14
+- Téléchargement competFFCK : [http://www.agil.fr/autoUpdate/Data/competFFCK_31e.exe](http://www.agil.fr/autoUpdate/Data/competFFCK_31e.exe) 
+- Amélioration Collage Spécial
+- Lien sur page GitGub et page téléchargement Agil
+- Livraison Jugement et live en WebSocket
+* Activation du Jugement Slalom 
