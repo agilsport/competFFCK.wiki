@@ -9,4 +9,6 @@
 3. Rentrer dans la fenêtre de gestion des Pénalités
 4. Dans tout navigateur qui a accès au réseau l'url http://ip/ws_canoe permet de faire le jugement
 
+**EDIT à la place des IP, utiliser le nom des ordi "TOTO-PC", cela permet de ne pas modifier en fonction des configs réseaux**
+
 
