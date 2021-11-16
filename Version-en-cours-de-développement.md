@@ -9,6 +9,12 @@
 3. Rentrer dans la fenêtre de gestion des Pénalités
 4. Dans tout navigateur qui a accès au réseau l'url http://ip/ws_canoe permet de faire le jugement
 
+* Activation du Live (Descente) 
+1. Dans competFFCK activer dans Réseau le "Serveur Web Socket" en indiquant l'IP et le port
+2. Dans le fichier \laragon\www\ws_canoe\js\live.js mettre la bonne IP à la ligne 649
+3. Rentrer dans la fenêtre de Chronométrage
+4. Dans tout navigateur qui a accès au réseau l'url http://ip/ws_canoe/live.html permet d'avoir le live results Local
+
 **EDIT à la place des IP, utiliser le nom des ordi "TOTO-PC", cela permet de ne pas modifier en fonction des configs réseaux**
 
 
