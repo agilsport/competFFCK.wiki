@@ -21,6 +21,6 @@
 3. Rentrer dans la fenêtre de Chronométrage
 4. Dans tout navigateur qui a accès au réseau l'url http://ip/ws_canoe/live.html permet d'avoir le live results Local
 
-**EDIT à la place des IP, utiliser le nom des ordi "TOTO-PC", cela permet de ne pas modifier en fonction des configs réseaux**
+
 
 
