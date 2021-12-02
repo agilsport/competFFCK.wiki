@@ -1,6 +1,11 @@
+### 3.1h : 2021/12/02
+- Téléchargement competFFCK : [http://www.agil.fr/autoUpdate/Data/competFFCK_31h.exe](http://www.agil.fr/autoUpdate/Data/competFFCK_31h.exe) 
+- Chronométrage : Import d'un Point Passage d'une compétition dans une autre
+- Chronométrage : Re-Run Dossard
+
 ### 3.1f : 2021/11/19
 - Téléchargement competFFCK : [http://www.agil.fr/autoUpdate/Data/competFFCK_31f.exe](http://www.agil.fr/autoUpdate/Data/competFFCK_31f.exe) 
-- Aorrection navigation suivant - précédent dans le Jugement Slalom WebSocket
+- Correction navigation suivant - précédent dans le Jugement Slalom WebSocket
 - Amélioration Génération théorique des départs (plus besoin d'une sequence chrono)
 - Amélioration Annulation Départ et Arrivée pour la présentation du dossard
 
