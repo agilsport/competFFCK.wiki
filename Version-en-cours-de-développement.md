@@ -1,3 +1,14 @@
+### 3.1j : 2021/12/16
+- Téléchargement competFFCK : [http://www.agil.fr/autoUpdate/Data/competFFCK_31j.exe](http://www.agil.fr/autoUpdate/Data/competFFCK_31j.exe) 
+- Passage Saison 2022
+- Mise en place Ecart Inter-Catégorie dans le programme des Epreuves
+- Amélioration Menu Fenêtre de Chronométrage
+- Inscription des Bateaux : Zone Categorie (type 'C' = Categorie) => Classement par Catégorie dans une épreuve
+- Facturation Mode KAP ou Mode Standard
+- Améliorations gestion multi-écrans
+- Améliorations matrix-board
+
+
 ### 3.1h : 2021/12/02
 - Téléchargement competFFCK : [http://www.agil.fr/autoUpdate/Data/competFFCK_31h.exe](http://www.agil.fr/autoUpdate/Data/competFFCK_31h.exe) 
 - Chronométrage : Import d'un Point Passage d'une compétition dans une autre
