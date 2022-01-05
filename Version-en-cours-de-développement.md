@@ -1,3 +1,7 @@
+### 3.1l : 2021/12/16
+- Téléchargement competFFCK : [http://www.agil.fr/autoUpdate/Data/competFFCK_31l.exe](http://www.agil.fr/autoUpdate/Data/competFFCK_31l.exe) 
+- correction Gestion des Surclassements
+
 ### 3.1j : 2021/12/16
 - Téléchargement competFFCK : [http://www.agil.fr/autoUpdate/Data/competFFCK_31j.exe](http://www.agil.fr/autoUpdate/Data/competFFCK_31j.exe) 
 - Passage Saison 2022
