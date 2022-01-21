@@ -1,3 +1,9 @@
+### 3.1o : 2022/01/21
+- Téléchargement competFFCK : [http://www.agil.fr/autoUpdate/Data/competFFCK_31o.exe](http://www.agil.fr/autoUpdate/Data/competFFCK_31o.exe) 
+- Prise des licences 2022 uniquement
+- Amélioration des délais de chronométrage lié aux points de passage
+
+
 ### 3.1l : 2021/12/16
 - Téléchargement competFFCK : [http://www.agil.fr/autoUpdate/Data/competFFCK_31l.exe](http://www.agil.fr/autoUpdate/Data/competFFCK_31l.exe) 
 - correction Gestion des Surclassements
