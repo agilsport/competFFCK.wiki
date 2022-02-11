@@ -1,3 +1,7 @@
+### 3.1q : 2022/02/113
+- Téléchargement competFFCK : [https://www.agil.fr/autoUpdate/Data/competFFCK_31q.exe](https://www.agil.fr/autoUpdate/Data/competFFCK_31q.exe) 
+- Correction plantage Lancement des Editions en mode Chronométrage
+
 ### 3.1p : 2022/02/03
 - Téléchargement competFFCK : [https://www.agil.fr/autoUpdate/Data/competFFCK_31p.exe](https://www.agil.fr/autoUpdate/Data/competFFCK_31p.exe) 
 - Disponible aussi en autoUpdate
