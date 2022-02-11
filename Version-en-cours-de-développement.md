@@ -1,21 +1,21 @@
 ### 3.1p : 2022/02/03
-- Téléchargement competFFCK : [http://www.agil.fr/autoUpdate/Data/competFFCK_31p.exe](http://www.agil.fr/autoUpdate/Data/competFFCK_31p.exe) 
+- Téléchargement competFFCK : [https://www.agil.fr/autoUpdate/Data/competFFCK_31p.exe](https://www.agil.fr/autoUpdate/Data/competFFCK_31p.exe) 
 - Disponible aussi en autoUpdate
 - Correction bug : Impression de la "liste des dossards par club" depuis fenêtre Dossard 
 - Correction bug multi-thread web-socket 
 
 ### 3.1o : 2022/01/21
-- Téléchargement competFFCK : [http://www.agil.fr/autoUpdate/Data/competFFCK_31o.exe](http://www.agil.fr/autoUpdate/Data/competFFCK_31o.exe) 
+- Téléchargement competFFCK : [https://www.agil.fr/autoUpdate/Data/competFFCK_31o.exe](https://www.agil.fr/autoUpdate/Data/competFFCK_31o.exe) 
 - Prise des licences 2022 uniquement
 - Amélioration des délais de chronométrage lié aux points de passage
 
 
 ### 3.1l : 2021/12/16
-- Téléchargement competFFCK : [http://www.agil.fr/autoUpdate/Data/competFFCK_31l.exe](http://www.agil.fr/autoUpdate/Data/competFFCK_31l.exe) 
+- Téléchargement competFFCK : [https://www.agil.fr/autoUpdate/Data/competFFCK_31l.exe](https://www.agil.fr/autoUpdate/Data/competFFCK_31l.exe) 
 - correction Gestion des Surclassements
 
 ### 3.1j : 2021/12/16
-- Téléchargement competFFCK : [http://www.agil.fr/autoUpdate/Data/competFFCK_31j.exe](http://www.agil.fr/autoUpdate/Data/competFFCK_31j.exe) 
+- Téléchargement competFFCK : [https://www.agil.fr/autoUpdate/Data/competFFCK_31j.exe](https://www.agil.fr/autoUpdate/Data/competFFCK_31j.exe) 
 - Passage Saison 2022
 - Mise en place Ecart Inter-Catégorie dans le programme des Epreuves
 - Amélioration Menu Fenêtre de Chronométrage
@@ -26,7 +26,7 @@
 
 
 ### 3.1h : 2021/12/02
-- Téléchargement competFFCK : [http://www.agil.fr/autoUpdate/Data/competFFCK_31h.exe](http://www.agil.fr/autoUpdate/Data/competFFCK_31h.exe) 
+- Téléchargement competFFCK : [https://www.agil.fr/autoUpdate/Data/competFFCK_31h.exe](https://www.agil.fr/autoUpdate/Data/competFFCK_31h.exe) 
 - Chronométrage : Import d'un Point Passage d'une compétition dans une autre
 - Chronométrage : Re-Run Dossard
 
