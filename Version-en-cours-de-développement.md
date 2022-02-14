@@ -1,4 +1,9 @@
-### 3.1q : 2022/02/113
+### 3.1r : 2022/02/14
+- Téléchargement competFFCK : [https://www.agil.fr/autoUpdate/Data/competFFCK_31r.exe](https://www.agil.fr/autoUpdate/Data/competFFCK_31r.exe) 
+- Impression de la "liste des dossards par club" depuis fenêtre Dossard fonctionne dans tous les cas
+- Programme des Epreuves : L'enregistrement (Bouton Enregistrer) fait systématiquement suivre les Heures de Départ et Rang Individuels des Bateaux
+
+### 3.1q : 2022/02/11
 - Téléchargement competFFCK : [https://www.agil.fr/autoUpdate/Data/competFFCK_31q.exe](https://www.agil.fr/autoUpdate/Data/competFFCK_31q.exe) 
 - Correction plantage Lancement des Editions en mode Chronométrage
 
