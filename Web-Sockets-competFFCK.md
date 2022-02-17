@@ -9,5 +9,9 @@
 ### ./ws_canoe/jugement.html
 - Sur smartphone, tablette ou PC permet la saisie des pénalités en Slalom 
 
-### ./ws_canoe/jugement.html
-- Sur smartphone, tablette ou PC permet la saisie des pénalités en Slalom 
+### ./ws_canoe/ranking.php
+- Affichage sur un écran Full-HD les classements de la compétition 
+
+### ./ws_canoe/inrace.php
+- Affichage sur un écran géant externe des informations du bateau en course
+ 
