@@ -1,5 +1,13 @@
 ### 2022/02/17 : Installation et mise en place
-- Téléchargement dossier ws_canoe : [https://www.agil.fr/download/ws_canoe_2022_02_17.zip](https://www.agil.fr/download/ws_canoe_2022_02_17.zip) 
+- Téléchargement du dossier ws_canoe : [https://www.agil.fr/download/ws_canoe_2022_02_17.zip](https://www.agil.fr/download/ws_canoe_2022_02_17.zip)
+- Décompresser le zip dans votre dossier /competFFCK/laragon/www/ws_canoe
+- Dans competFFCK activer le serveur de Web-Socket 
 
-### Live.html
-- Sur smartphone, tablette ou PC permet de suivre les compétitions en direct du competFFCK
+### ./ws_canoe/live.html
+- Sur smartphone, tablette ou PC permet de suivre la compétition en direct
+
+### ./ws_canoe/jugement.html
+- Sur smartphone, tablette ou PC permet la saisie des pénalités en Slalom 
+
+### ./ws_canoe/jugement.html
+- Sur smartphone, tablette ou PC permet la saisie des pénalités en Slalom 
