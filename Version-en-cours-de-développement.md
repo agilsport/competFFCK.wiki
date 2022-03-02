@@ -1,3 +1,10 @@
+### 3.1s : 2022/03/02
+- Téléchargement competFFCK : [https://www.agil.fr/autoUpdate/Data/competFFCK_31s.exe](https://www.agil.fr/autoUpdate/Data/competFFCK_31s.exe) 
+- Enregistrement du contexte Ok dans le "programme des Epreuves"
+- Enregistrement du contexte Ok dans la gestion des pénalités Slalom (fonction de la phase et du nombre de portes)
+
+- Programme des Epreuves : L'enregistrement (Bouton Enregistrer) fait systématiquement suivre les Heures de Départ et Rang Individuels des Bateaux
+
 ### 3.1r : 2022/02/14
 - Téléchargement competFFCK : [https://www.agil.fr/autoUpdate/Data/competFFCK_31r.exe](https://www.agil.fr/autoUpdate/Data/competFFCK_31r.exe) 
 - Impression de la "liste des dossards par club" depuis fenêtre Dossard fonctionne dans tous les cas
