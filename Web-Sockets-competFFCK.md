@@ -4,11 +4,6 @@
 - Dans competFFCK activer le serveur de Web-Socket 
 - Dans le javascript live.js la prise en compte des données à afficher se situe dans la fonction simple SetArrayColumns() ...
 
-### 2022/02/17 : Installation et mise en place
-- Téléchargement du dossier ws_canoe : [https://www.agil.fr/download/ws_canoe_2022_02_17.zip](https://www.agil.fr/download/ws_canoe_2022_02_17.zip)
-- Décompresser le zip dans votre dossier /competFFCK/laragon/www/ws_canoe
-- Dans competFFCK activer le serveur de Web-Socket 
-
 ### ./ws_canoe/live.html
 - Sur smartphone, tablette ou PC permet de suivre la compétition en direct
 
@@ -21,3 +16,7 @@
 ### ./ws_canoe/inrace.php
 - Affichage sur un écran géant externe des informations du bateau en course
  
+### 2022/02/17 : Installation et mise en place
+- Téléchargement du dossier ws_canoe : [https://www.agil.fr/download/ws_canoe_2022_02_17.zip](https://www.agil.fr/download/ws_canoe_2022_02_17.zip)
+- Décompresser le zip dans votre dossier /competFFCK/laragon/www/ws_canoe
+- Dans competFFCK activer le serveur de Web-Socket 
