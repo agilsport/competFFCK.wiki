@@ -1,4 +1,10 @@
-### 3.1s : 2022/03/02
+### 3.1t : 2022/03/18
+- Téléchargement competFFCK : [https://www.agil.fr/autoUpdate/Data/competFFCK_31t.exe](https://www.agil.fr/autoUpdate/Data/competFFCK_31t.exe) 
+- Correction bug Saisie des Pénalités dans une fenêtre filtrée 
+- Correction Annulation Dossard qui n’effaçait le bateau en course
+- Export PCE : Horaire vide pour un bateau 
+
+### 3.1s : 2022/03/16
 - Téléchargement competFFCK : [https://www.agil.fr/autoUpdate/Data/competFFCK_31s.exe](https://www.agil.fr/autoUpdate/Data/competFFCK_31s.exe) 
 - Enregistrement du contexte Ok dans le "programme des Epreuves"
 - Enregistrement du contexte Ok dans la gestion des pénalités Slalom (fonction de la phase et du nombre de portes)
