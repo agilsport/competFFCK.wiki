@@ -1,3 +1,10 @@
+### 3.1v : 2022/03/31
+- Téléchargement competFFCK : [https://www.agil.fr/autoUpdate/Data/competFFCK_31v.exe](https://www.agil.fr/autoUpdate/Data/competFFCK_31v.exe) 
+- Correction bug re - saisie des 50 
+- Correction Edition Phase A + B si course > 1
+- Filtrage des bateaux dans la fenêtre de Classement
+- Horlorge Rouge ou Verte en fonction de la Synchro Chrono
+
 ### 3.1t : 2022/03/18
 - Téléchargement competFFCK : [https://www.agil.fr/autoUpdate/Data/competFFCK_31t.exe](https://www.agil.fr/autoUpdate/Data/competFFCK_31t.exe) 
 - Correction bug Saisie des Pénalités dans une fenêtre filtrée 
