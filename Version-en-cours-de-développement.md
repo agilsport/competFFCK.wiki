@@ -1,3 +1,8 @@
+### 3.1w : 2022/03/31
+- Téléchargement competFFCK : [https://www.agil.fr/autoUpdate/Data/competFFCK_31w.exe](https://www.agil.fr/autoUpdate/Data/competFFCK_31w.exe) 
+- Gestion des Temps Inter en Slalom  
+- Propagation du Temps corrigé dans la fenêtre de gestion pénalité Slalom
+
 ### 3.1v : 2022/03/31
 - Téléchargement competFFCK : [https://www.agil.fr/autoUpdate/Data/competFFCK_31v.exe](https://www.agil.fr/autoUpdate/Data/competFFCK_31v.exe) 
 - Correction bug re - saisie des 50 
