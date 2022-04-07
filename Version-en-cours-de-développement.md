@@ -1,4 +1,8 @@
-### 3.1w : 2022/03/31
+### 3.1x : 2022/04/07
+- Téléchargement competFFCK : [https://www.agil.fr/autoUpdate/Data/competFFCK_31x.exe](https://www.agil.fr/autoUpdate/Data/competFFCK_31x.exe) 
+- matrix_board : Affichage tableau matriciel adapté pour le format "Descente" (Temps Sec) ou le format "Slalom" (Temps Chrono + Péna)
+
+### 3.1w : 2022/04/05
 - Téléchargement competFFCK : [https://www.agil.fr/autoUpdate/Data/competFFCK_31w.exe](https://www.agil.fr/autoUpdate/Data/competFFCK_31w.exe) 
 - Gestion des Temps Inter en Slalom  
 - Propagation du Temps corrigé dans la fenêtre de gestion pénalité Slalom
