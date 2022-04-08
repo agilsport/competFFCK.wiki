@@ -1,5 +1,5 @@
 ### 2022/04/08 : Installation et mise en place
-- Téléchargement du dossier ws_canoe : [https://www.agil.fr/download/ws_canoe_08Avril2022.zip](https://www.agil.fr/download/ws_canoe_08Avril2022.zip)
+- Téléchargement du dossier ws_canoe : [https://www.agil.fr/download/ws_canoe_08Avril2022_v2.zip](https://www.agil.fr/download/ws_canoe_08Avril2022_v2.zip)
 - Prise des Temps Inter en Slalom (live.html)
 - Affichage des Epreuves avec au moins un bateau 
 - Décompresser le zip dans votre dossier /competFFCK/laragon/www/ws_canoe
