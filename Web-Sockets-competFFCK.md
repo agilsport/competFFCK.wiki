@@ -1,3 +1,9 @@
+### 2022/04/08 : Installation et mise en place
+- Téléchargement du dossier ws_canoe : [https://www.agil.fr/download/ws_canoe_08Avril2022.zip](https://www.agil.fr/download/ws_canoe_08Avril2022.zip)
+- Décompresser le zip dans votre dossier /competFFCK/laragon/www/ws_canoe
+- Dans competFFCK activer le serveur de Web-Socket 
+- Dans le javascript live.js la prise en compte des données à afficher se situe dans la fonction simple SetArrayColumns() ...
+
 ### 2022/03/02 : Installation et mise en place
 - Téléchargement du dossier ws_canoe : [https://www.agil.fr/download/ws_canoe_04Mars2022.zip](https://www.agil.fr/download/ws_canoe_04Mars2022.zip)
 - Décompresser le zip dans votre dossier /competFFCK/laragon/www/ws_canoe
