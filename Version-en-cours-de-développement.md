@@ -1,3 +1,8 @@
+### 3.1y : 2022/04/08
+- Téléchargement competFFCK : [https://www.agil.fr/autoUpdate/Data/competFFCK_31y.exe](https://www.agil.fr/autoUpdate/Data/competFFCK_31y.exe) 
+- Gestion des Temps Inter pour les live et Web-Socket 
+- Temps Tournant Web-Socket à la seconde
+
 ### 3.1x : 2022/04/07
 - Téléchargement competFFCK : [https://www.agil.fr/autoUpdate/Data/competFFCK_31x.exe](https://www.agil.fr/autoUpdate/Data/competFFCK_31x.exe) 
 - matrix_board : Affichage tableau matriciel adapté pour le format "Descente" (Temps Sec) ou le format "Slalom" (Temps Chrono + Péna)
