@@ -1,3 +1,8 @@
+### 3.1z : 2022/04/10
+- Téléchargement competFFCK : [https://www.agil.fr/autoUpdate/Data/competFFCK_31z.exe](https://www.agil.fr/autoUpdate/Data/competFFCK_31z.exe) 
+- Correction propagation des Pénalités vers les Web sockets 
+- Notification supplémentaire pour le phone_passage
+
 ### 3.1y : 2022/04/08
 - Téléchargement competFFCK : [https://www.agil.fr/autoUpdate/Data/competFFCK_31y.exe](https://www.agil.fr/autoUpdate/Data/competFFCK_31y.exe) 
 - Gestion des Temps Inter pour les live et Web-Socket 
