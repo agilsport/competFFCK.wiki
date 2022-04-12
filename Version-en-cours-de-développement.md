@@ -1,3 +1,9 @@
+### 3.2a : 2022/04/12
+- Téléchargement competFFCK : [https://www.agil.fr/autoUpdate/Data/competFFCK_32a.exe](https://www.agil.fr/autoUpdate/Data/competFFCK_32a.exe) 
+- Annulation Dossard Arrivée : replace le Dossard aussi aux inter ...
+- Possibilité de mettre un "Abd" aux inter
+
+
 ### 3.1z : 2022/04/10
 - Téléchargement competFFCK : [https://www.agil.fr/autoUpdate/Data/competFFCK_31z.exe](https://www.agil.fr/autoUpdate/Data/competFFCK_31z.exe) 
 - Correction propagation des Pénalités vers les Web sockets 
