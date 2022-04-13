@@ -1,8 +1,12 @@
+### 3.2b : 2022/04/13
+- Téléchargement competFFCK : [https://www.agil.fr/autoUpdate/Data/competFFCK_32b.exe](https://www.agil.fr/autoUpdate/Data/competFFCK_32b.exe) 
+- Meilleure gestion <bib_next> et phone_passage
+- Meilleure gestion rafraichissement Etat des Epreuves et Web Socket
+
 ### 3.2a : 2022/04/12
 - Téléchargement competFFCK : [https://www.agil.fr/autoUpdate/Data/competFFCK_32a.exe](https://www.agil.fr/autoUpdate/Data/competFFCK_32a.exe) 
 - Annulation Dossard Arrivée : replace le Dossard aussi aux inter ...
 - Possibilité de mettre un "Abd" aux inter
-
 
 ### 3.1z : 2022/04/10
 - Téléchargement competFFCK : [https://www.agil.fr/autoUpdate/Data/competFFCK_31z.exe](https://www.agil.fr/autoUpdate/Data/competFFCK_31z.exe) 
