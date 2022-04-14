@@ -1,3 +1,7 @@
+### 3.2e : 2022/04/14
+- Téléchargement competFFCK : [https://www.agil.fr/autoUpdate/Data/competFFCK_32e.exe](https://www.agil.fr/autoUpdate/Data/competFFCK_32e.exe) 
+- Matrix_Board : Correction bug temps tournant en Descente
+
 ### 3.2b : 2022/04/13
 - Téléchargement competFFCK : [https://www.agil.fr/autoUpdate/Data/competFFCK_32b.exe](https://www.agil.fr/autoUpdate/Data/competFFCK_32b.exe) 
 - Meilleure gestion <bib_next> et phone_passage
