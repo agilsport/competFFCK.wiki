@@ -1,3 +1,8 @@
+### 3.2g : 2022/04/28
+- Téléchargement competFFCK : [https://www.agil.fr/autoUpdate/Data/competFFCK_32g.exe](https://www.agil.fr/autoUpdate/Data/competFFCK_32g.exe) 
+- Slalom Format Finale A + B : Correction en course 2 ou supérieure
+- Slalom Format Finale A + B : Correction editionSLA.xml "Résultats Finale A + B" 
+
 ### 3.2e : 2022/04/14
 - Téléchargement competFFCK : [https://www.agil.fr/autoUpdate/Data/competFFCK_32e.exe](https://www.agil.fr/autoUpdate/Data/competFFCK_32e.exe) 
 - Matrix_Board : Correction bug temps tournant en Descente
