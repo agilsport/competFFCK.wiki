@@ -1,4 +1,4 @@
-### 3.2h : 2022/04/28
+### 3.2h : 2022/05/06
 - Téléchargement competFFCK : [https://www.agil.fr/autoUpdate/Data/competFFCK_32h.exe](https://www.agil.fr/autoUpdate/Data/competFFCK_32h.exe) 
 - Collage Spécial Inscription Bateaux : jusqu'à 10 équipiers possibles 
 
