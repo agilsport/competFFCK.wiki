@@ -1,6 +1,6 @@
 ### 3.2i : 2022/05/08
 - Téléchargement competFFCK : [https://www.agil.fr/autoUpdate/Data/competFFCK_32i.exe](https://www.agil.fr/autoUpdate/Data/competFFCK_32i.exe) 
-- Dragon Boat : horadatage des épreuves et gestion complète des duels 
+- Dragon Boat : horodatage des épreuves et gestion complète des duels 
 
 ### 3.2h : 2022/05/06
 - Téléchargement competFFCK : [https://www.agil.fr/autoUpdate/Data/competFFCK_32h.exe](https://www.agil.fr/autoUpdate/Data/competFFCK_32h.exe) 
