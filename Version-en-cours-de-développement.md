@@ -1,3 +1,8 @@
+### 3.2j : 2022/05/09
+- Téléchargement competFFCK : [https://www.agil.fr/autoUpdate/Data/competFFCK_32j.exe](https://www.agil.fr/autoUpdate/Data/competFFCK_32j.exe) 
+- Dragon Boat : Amélioration horodatage et Présentation
+- Collage des Equipiers : Ajout Colonne Type (E = Equipier, C=Capitaine, T=Tambour , etc ...)
+
 ### 3.2i : 2022/05/08
 - Téléchargement competFFCK : [https://www.agil.fr/autoUpdate/Data/competFFCK_32i.exe](https://www.agil.fr/autoUpdate/Data/competFFCK_32i.exe) 
 - Dragon Boat : horodatage des épreuves et gestion complète des duels 
