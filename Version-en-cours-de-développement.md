@@ -1,7 +1,8 @@
-### 3.2j : 2022/05/09
-- Téléchargement competFFCK : [https://www.agil.fr/autoUpdate/Data/competFFCK_32j.exe](https://www.agil.fr/autoUpdate/Data/competFFCK_32j.exe) 
+### 3.2k : 2022/05/09
+- Téléchargement competFFCK : [https://www.agil.fr/autoUpdate/Data/competFFCK_32k.exe](https://www.agil.fr/autoUpdate/Data/competFFCK_32k.exe) 
 - Dragon Boat : Amélioration horodatage et Présentation
 - Collage des Equipiers : Ajout Colonne Type (E = Equipier, C=Capitaine, T=Tambour , etc ...)
+- Correction bug "Remplacant_max"
 
 ### 3.2i : 2022/05/08
 - Téléchargement competFFCK : [https://www.agil.fr/autoUpdate/Data/competFFCK_32i.exe](https://www.agil.fr/autoUpdate/Data/competFFCK_32i.exe) 
