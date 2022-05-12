@@ -1,3 +1,7 @@
+### 3.2l : 2022/05/12
+- Téléchargement competFFCK : [https://www.agil.fr/autoUpdate/Data/competFFCK_32l.exe](https://www.agil.fr/autoUpdate/Data/competFFCK_32l.exe) 
+- Temps tournant au 1/10 (et plus au 1/1000 pour les web-socket)
+
 ### 3.2k : 2022/05/09
 - Téléchargement competFFCK : [https://www.agil.fr/autoUpdate/Data/competFFCK_32k.exe](https://www.agil.fr/autoUpdate/Data/competFFCK_32k.exe) 
 - Dragon Boat : Amélioration horodatage et Présentation
