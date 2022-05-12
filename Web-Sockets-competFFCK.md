@@ -1,3 +1,10 @@
+### 2022/05/12 : Installation et mise en place
+- Téléchargement du dossier ws_canoe : [https://www.agil.fr/download/ws_canoe_12Mai2022.zip](https://www.agil.fr/download/ws_canoe_12Mai2022.zip)
+- Temps tournant au 1/10 de sec
+- Navigation épreuves améliorée (Bouton Suivant, Précédent)
+- Après une arrivée classement automatique en fonction du classement (pour les bateaux classés) puis des heures de départ (pour les bateaux non classés)
+
+
 ### 2022/04/08 : Installation et mise en place
 - Téléchargement du dossier ws_canoe : [https://www.agil.fr/download/ws_canoe_08Avril2022_v2.zip](https://www.agil.fr/download/ws_canoe_08Avril2022_v2.zip)
 - Prise des Temps Inter en Slalom (live.html)
