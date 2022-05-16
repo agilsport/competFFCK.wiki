@@ -1,3 +1,7 @@
+### 3.2m : 2022/05/16
+- Téléchargement competFFCK : [https://www.agil.fr/autoUpdate/Data/competFFCK_32m.exe](https://www.agil.fr/autoUpdate/Data/competFFCK_32m.exe) 
+- Client de Notification : Ajout Coche "Mode Relais" dans le cas d'une gestion réseau Internet Globale ...
+
 ### 3.2l : 2022/05/12
 - Téléchargement competFFCK : [https://www.agil.fr/autoUpdate/Data/competFFCK_32l.exe](https://www.agil.fr/autoUpdate/Data/competFFCK_32l.exe) 
 - Temps tournant au 1/10 (et plus au 1/1000 pour les web-socket)
