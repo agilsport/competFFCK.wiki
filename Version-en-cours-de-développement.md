@@ -1,3 +1,8 @@
+### 3.2o : 2022/05/17
+- Téléchargement competFFCK : [https://www.agil.fr/autoUpdate/Data/competFFCK_32o.exe](https://www.agil.fr/autoUpdate/Data/competFFCK_32o.exe) 
+- Edition des Horodatages pour le Dragon-Boat
+- Ajout du device agil_imhp_relay_v3.lua pour l'IMHP Radio1 en mode Relais
+
 ### 3.2m : 2022/05/16
 - Téléchargement competFFCK : [https://www.agil.fr/autoUpdate/Data/competFFCK_32m.exe](https://www.agil.fr/autoUpdate/Data/competFFCK_32m.exe) 
 - Client de Notification : Ajout Coche "Mode Relais" dans le cas d'une gestion réseau Internet Globale ...
