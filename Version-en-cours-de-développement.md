@@ -1,3 +1,8 @@
+### 3.2p : 2022/05/19
+- Téléchargement competFFCK : [https://www.agil.fr/autoUpdate/Data/competFFCK_32p.exe](https://www.agil.fr/autoUpdate/Data/competFFCK_32p.exe) 
+- Correction Effet "Echo" Client et Serveur de Notifications (Abd et Abs)
+- Slalom : Temps tournant au 1/10
+
 ### 3.2o : 2022/05/17
 - Téléchargement competFFCK : [https://www.agil.fr/autoUpdate/Data/competFFCK_32o.exe](https://www.agil.fr/autoUpdate/Data/competFFCK_32o.exe) 
 - Edition des Horodatages pour le Dragon-Boat
