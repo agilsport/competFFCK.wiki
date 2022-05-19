@@ -1,5 +1,5 @@
-### 3.2p : 2022/05/19
-- Téléchargement competFFCK : [https://www.agil.fr/autoUpdate/Data/competFFCK_32p.exe](https://www.agil.fr/autoUpdate/Data/competFFCK_32p.exe) 
+### 3.2q : 2022/05/19
+- Téléchargement competFFCK : [https://www.agil.fr/autoUpdate/Data/competFFCK_32q.exe](https://www.agil.fr/autoUpdate/Data/competFFCK_32q.exe) 
 - Correction Effet "Echo" Client et Serveur de Notifications (Abd et Abs)
 - Slalom : Temps tournant au 1/10
 
