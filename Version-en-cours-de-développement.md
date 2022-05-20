@@ -1,3 +1,7 @@
+### 3.2r : 2022/05/20
+- Téléchargement competFFCK : [https://www.agil.fr/autoUpdate/Data/competFFCK_32r.exe](https://www.agil.fr/autoUpdate/Data/competFFCK_32r.exe) 
+- Automatisation Epreuve en Cours : basée sur le bateau en course le plus proche de l'arrivée
+
 ### 3.2q : 2022/05/19
 - Téléchargement competFFCK : [https://www.agil.fr/autoUpdate/Data/competFFCK_32q.exe](https://www.agil.fr/autoUpdate/Data/competFFCK_32q.exe) 
 - Correction Effet "Echo" Client et Serveur de Notifications (Abd et Abs)
