@@ -1,3 +1,7 @@
+### 3.2t : 2022/05/24
+- Téléchargement competFFCK : [https://www.agil.fr/autoUpdate/Data/competFFCK_32t.exe](https://www.agil.fr/autoUpdate/Data/competFFCK_32t.exe) 
+- Amélioration Fenêtre Paramètres de Course
+
 ### 3.2s : 2022/05/24
 - Téléchargement competFFCK : [https://www.agil.fr/autoUpdate/Data/competFFCK_32s.exe](https://www.agil.fr/autoUpdate/Data/competFFCK_32s.exe) 
 - Nouvelle stratégie pour les Temps Tournants : Le PC Serveur de Notification est la référence pour les temps tournants 
