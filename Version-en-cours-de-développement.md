@@ -1,3 +1,7 @@
+### 3.2u : 2022/05/25
+- Téléchargement competFFCK : [https://www.agil.fr/autoUpdate/Data/competFFCK_32u.exe](https://www.agil.fr/autoUpdate/Data/competFFCK_32u.exe) 
+- Chronométrage en miroir : meilleure gestion des passages en surbrillance
+
 ### 3.2t : 2022/05/24
 - Téléchargement competFFCK : [https://www.agil.fr/autoUpdate/Data/competFFCK_32t.exe](https://www.agil.fr/autoUpdate/Data/competFFCK_32t.exe) 
 - Amélioration Fenêtre Paramètres de Course
