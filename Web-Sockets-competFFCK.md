@@ -1,3 +1,11 @@
+### 2022/05/28 V2: Installation et mise en place
+- Téléchargement du dossier ws_canoe : [https://www.agil.fr/download/ws_canoe_28Mai2022_v2.zip](https://www.agil.fr/download/ws_canoe_28Mai2022_v2.zip)
+- tv_inrace.html : Meilleure Stratégie pour les C2, K2
+- tv_ranking.html : Inscrustation Résultat avec charte graphique ICF
+- live.html : 1 Seule Colonne affiche soit le Temps soit l'heure de départ
+- ranking.php : 100% opérationnel pour la Descente Inter
+
+
 ### 2022/05/28 : Installation et mise en place
 - Téléchargement du dossier ws_canoe : [https://www.agil.fr/download/ws_canoe_28Mai2022.zip](https://www.agil.fr/download/ws_canoe_28Mai2022.zip)
 - tv_inrace.html : Pour les incrustations TV 
