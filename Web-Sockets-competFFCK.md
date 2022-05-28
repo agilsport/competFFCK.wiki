@@ -1,3 +1,10 @@
+### 2022/05/28 : Installation et mise en place
+- Téléchargement du dossier ws_canoe : [https://www.agil.fr/download/ws_canoe_28Mai2022.zip](https://www.agil.fr/download/ws_canoe_28Mai2022.zip)
+- tv_inrace.html : Pour les incrustations TV 
+- tv_inrace.html : Page pour incruster le bateau le plus proche de l'arrivée
+- tv_inrace.html?bib_filter=pair : Page pour incruster le bateau avec le dossard pair le plus proche de l'arrivée
+- tv_inrace.html?bib_filter=odd : Page pour incruster le bateau avec le dossard impair le plus proche de l'arrivée
+
 ### 2022/05/19 : Installation et mise en place
 - Téléchargement du dossier ws_canoe : [https://www.agil.fr/download/ws_canoe_19Mai2022.zip](https://www.agil.fr/download/ws_canoe_19Mai2022.zip)
 - live.html : Permet aussi les affichages TV : live.html?scrolling=10&delay=15 => 10 lignes qui tournent toutes les 15 sec avec changement automatique des épreuves
