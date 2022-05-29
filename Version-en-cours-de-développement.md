@@ -1,3 +1,9 @@
+### 3.2w : 2022/05/29
+- Téléchargement competFFCK : [https://www.agil.fr/autoUpdate/Data/competFFCK_32w.exe](https://www.agil.fr/autoUpdate/Data/competFFCK_32w.exe) 
+- Mise à jour des "états épreuves" automatiques
+- Device agil_imhp_v3.lua version 3.8 : Permet l'envoi en radio des Informations Inter ou Arrivée
+- Device matrix_board.lua version 7.4 : Amélioration pour l'affichage des temps inter 
+
 ### 3.2u : 2022/05/25
 - Téléchargement competFFCK : [https://www.agil.fr/autoUpdate/Data/competFFCK_32u.exe](https://www.agil.fr/autoUpdate/Data/competFFCK_32u.exe) 
 - Chronométrage en miroir : meilleure gestion des passages en surbrillance
