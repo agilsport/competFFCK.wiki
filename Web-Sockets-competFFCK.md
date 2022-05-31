@@ -1,3 +1,9 @@
+### 2022/05/31: Installation et mise en place
+- Téléchargement du dossier ws_canoe : [https://www.agil.fr/download/ws_canoe_31Mai2022.zip](https://www.agil.fr/download/ws_canoe_31Mai2022.zip)
+- Amélioration du tv_inrace.html 
+- Amélioration du tv_ranking.html : Scrolling toutes les 10 secondes
+- Création du tv_startlist.html : Scrolling toutes les 10 secondes
+
 ### 2022/05/29: Installation et mise en place
 - Téléchargement du dossier ws_canoe : [https://www.agil.fr/download/ws_canoe_29Mai2022.zip](https://www.agil.fr/download/ws_canoe_29Mai2022.zip)
 - ranking.php : nation et drapeau pour le bateau en course
