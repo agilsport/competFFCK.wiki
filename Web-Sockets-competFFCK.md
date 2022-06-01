@@ -1,3 +1,9 @@
+### 2022/06/01: Installation et mise en place
+- Téléchargement du dossier ws_canoe : [https://www.agil.fr/download/ws_canoe_1Juin2022.zip](https://www.agil.fr/download/ws_canoe_1Juin2022.zip)
+- Amélioration du tv_inrace.html 
+- Amélioration du tv_ranking.html 
+- Amélioration du tv_startlist.html 
+
 ### 2022/05/31: Installation et mise en place
 - Téléchargement du dossier ws_canoe : [https://www.agil.fr/download/ws_canoe_31Mai2022.zip](https://www.agil.fr/download/ws_canoe_31Mai2022.zip)
 - Amélioration du tv_inrace.html 
