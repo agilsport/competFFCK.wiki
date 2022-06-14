@@ -1,3 +1,7 @@
+### 3.2x : 2022/06/14
+- Téléchargement competFFCK : [https://www.agil.fr/autoUpdate/Data/competFFCK_32x.exe](https://www.agil.fr/autoUpdate/Data/competFFCK_32x.exe) 
+- Correction instabilité lors de la fermeture fenêtre gestion des pénalités
+
 ### 3.2w : 2022/05/29
 - Téléchargement competFFCK : [https://www.agil.fr/autoUpdate/Data/competFFCK_32w.exe](https://www.agil.fr/autoUpdate/Data/competFFCK_32w.exe) 
 - Mise à jour des "états épreuves" automatiques
