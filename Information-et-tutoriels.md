@@ -18,7 +18,8 @@
 * [Je gère ma course de slalom](https://www.dartfish.tv/Player?CR=p131326c465702m6872598&CL=1)
 
 ### Océan Racing
-* 
+* [Je prépare ma course en océan racing](https://www.dartfish.tv/Player?CR=p131326c465702m6896953&CL=1)
+* [Je gère ma course  en océan racing](https://www.dartfish.tv/Player?CR=p131326c465702m6907452&CL=1)
 
 
 * [Les tutos "Frères" du Ski ...](https://github.com/agilsport/ski/wiki/Information-et-tutoriels)
