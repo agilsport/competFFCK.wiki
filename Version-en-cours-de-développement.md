@@ -1,8 +1,8 @@
 ### 3.2z : 2022/06/22
 - Téléchargement competFFCK : [https://www.agil.fr/autoUpdate/Data/competFFCK_32z.exe](https://www.agil.fr/autoUpdate/Data/competFFCK_32z.exe) 
-- Passage en wxWidgets 3.1.7 en static (sans les dll wx3*.dll) => (Windows 11 certifié ... winsoc
+- Passage en wxWidgets 3.1.7 en static (sans les dll wx3*.dll) 
+- Windows 11 validation, Winsock 2 , images svg ...
 - Amélioration fenêtres des messages
-
 
 ### 3.2y : 2022/06/17
 - Téléchargement competFFCK : [https://www.agil.fr/autoUpdate/Data/competFFCK_32y.exe](https://www.agil.fr/autoUpdate/Data/competFFCK_32y.exe) 
