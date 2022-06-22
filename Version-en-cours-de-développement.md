@@ -1,5 +1,8 @@
+### 3.2z : 2022/06/22
+- Téléchargement competFFCK : [https://www.agil.fr/autoUpdate/Data/competFFCK_32z.exe](https://www.agil.fr/autoUpdate/Data/competFFCK_32z.exe) 
+
 ### 3.2y : 2022/06/17
-- Téléchargement competFFCK : [https://www.agil.fr/autoUpdate/Data/competFFCK_3y.exe](https://www.agil.fr/autoUpdate/Data/competFFCK_32y.exe) 
+- Téléchargement competFFCK : [https://www.agil.fr/autoUpdate/Data/competFFCK_32y.exe](https://www.agil.fr/autoUpdate/Data/competFFCK_32y.exe) 
 - Correction bug compétition multi-embarcations slalom
 - Correction bug compétition phase unique avec progression
 
