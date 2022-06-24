@@ -1,5 +1,6 @@
-### 3.2z : 2022/06/22
-- Téléchargement competFFCK : [https://www.agil.fr/autoUpdate/Data/competFFCK_32z.exe](https://www.agil.fr/autoUpdate/Data/competFFCK_32z.exe) 
+### 3.3b : 2022/06/24
+- Téléchargement competFFCK : [https://www.agil.fr/autoUpdate/Data/competFFCK_33b.exe](https://www.agil.fr/autoUpdate/Data/competFFCK_33b.exe) 
+- Meilleures options de compilations 
 - Passage en wxWidgets 3.1.7 en static (sans les dll wx3*.dll) 
 - Windows 11 validation, Winsock 2 , images svg ...
 - Amélioration fenêtres des messages
