@@ -1,3 +1,8 @@
+### 3.3g : 2022/07/08
+- Téléchargement competFFCK : [https://www.agil.fr/autoUpdate/Data/competFFCK_33g.exe](https://www.agil.fr/autoUpdate/Data/competFFCK_33g.exe) 
+- Amélioration des "Live"
+- Amélioration des "Editions"
+
 ### 3.3b : 2022/06/24
 - Téléchargement competFFCK : [https://www.agil.fr/autoUpdate/Data/competFFCK_33b.exe](https://www.agil.fr/autoUpdate/Data/competFFCK_33b.exe) 
 - Meilleures options de compilations 
