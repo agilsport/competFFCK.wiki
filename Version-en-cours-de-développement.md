@@ -1,7 +1,7 @@
 ### 3.3i : 2022/07/12
 - Téléchargement competFFCK : [https://www.agil.fr/autoUpdate/Data/competFFCK_33i.exe](https://www.agil.fr/autoUpdate/Data/competFFCK_33i.exe) 
 - Correction Live en localhost avec la relecture du cache 
-- Amélioration des "Editions" : fonction GetResultatCourse(course, phase, code_bateau, nonm_colonne)
+- Amélioration des "Editions" : fonction GetResultatCourse(course, phase, code_bateau, nom_colonne)
 
 ### 3.3g : 2022/07/08
 - Téléchargement competFFCK : [https://www.agil.fr/autoUpdate/Data/competFFCK_33h.exe](https://www.agil.fr/autoUpdate/Data/competFFCK_33h.exe) 
