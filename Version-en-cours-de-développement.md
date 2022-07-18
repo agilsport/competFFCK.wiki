@@ -1,3 +1,9 @@
+### 3.3k : 2022/07/18
+- Téléchargement competFFCK : [https://www.agil.fr/autoUpdate/Data/competFFCK_33k.exe](https://www.agil.fr/autoUpdate/Data/competFFCK_33k.exe) 
+- Correction Live Web-Socket Nom de la Phase   
+- Live Web-Socket ok en mode local et internet activé sur la même machine
+- Livraison nouvelles Editions Slalom 
+
 ### 3.3j : 2022/07/18
 - Téléchargement competFFCK : [https://www.agil.fr/autoUpdate/Data/competFFCK_33j.exe](https://www.agil.fr/autoUpdate/Data/competFFCK_33j.exe) 
 - Correction Serveur Socket TRAPS 
