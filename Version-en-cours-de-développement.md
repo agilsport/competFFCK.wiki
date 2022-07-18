@@ -1,3 +1,7 @@
+### 3.3j : 2022/07/18
+- Téléchargement competFFCK : [https://www.agil.fr/autoUpdate/Data/competFFCK_33j.exe](https://www.agil.fr/autoUpdate/Data/competFFCK_33j.exe) 
+- Correction Serveur Socket TRAPS 
+
 ### 3.3i : 2022/07/12
 - Téléchargement competFFCK : [https://www.agil.fr/autoUpdate/Data/competFFCK_33i.exe](https://www.agil.fr/autoUpdate/Data/competFFCK_33i.exe) 
 - Correction Live en localhost avec la relecture du cache 
