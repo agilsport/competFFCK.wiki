@@ -1,3 +1,10 @@
+### 2022/07/19: Installation et mise en place
+- Téléchargement du dossier ws_canoe : [https://www.agil.fr/download/ws_canoe_19Juillet2022.zip](https://www.agil.fr/download/ws_canoe_19Juillet2022.zip)
+- Gestion du live Multi courses et Multi-Epreuves
+- Clé Course basée sur le Codex, la course et la phase
+- Dans le dossier ./cache du competFFCK la mémoire de toutes les phases que l'on a mis en "live"
+- Revalidation des pages tv_startlist.html, tv_ranking.html, tv_inrace.html et inrace.php
+
 ### 2022/07/08: Installation et mise en place
 - Téléchargement du dossier ws_canoe : [https://www.agil.fr/download/ws_canoe_08Juillet2022.zip](https://www.agil.fr/download/ws_canoe_08Juillet2022.zip)
 - Gestion du live Multi courses et Multi-Epreuves
