@@ -23,7 +23,7 @@
 [Je gère ma course de slalom](https://www.dartfish.tv/Player?CR=p131326c465702m6872598&CL=1)
 
 
-### **Océan Racing** ![icon-oceanracing-nav3](https://user-images.githubusercontent.com/95684867/189397742-154c501d-6adf-45a6-82cb-89218cd7b4ca.png)
+### **Océan Racing** ![icon-oceanracing-nav3](https://user-images.githubusercontent.com/95684867/189398851-7bf64dcb-8114-4ed3-8862-db18dabbceab.png)
 * ![video 20](https://user-images.githubusercontent.com/95684867/189382936-891f118a-bb92-4d75-886a-508bd5001b13.jpg)
   [Je prépare ma course en océan racing](https://www.dartfish.tv/Player?CR=p131326c465702m6896953&CL=1)
 * ![video 20](https://user-images.githubusercontent.com/95684867/189382936-891f118a-bb92-4d75-886a-508bd5001b13.jpg)
@@ -33,6 +33,3 @@
 
 # Autres ressources
 * [Les tutos "Frères" du Ski ...](https://github.com/agilsport/ski/wiki/Information-et-tutoriels)
-
-
-***
