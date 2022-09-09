@@ -1,4 +1,4 @@
-# Tutoriels sur competFFCK  ![](https://raw.githubusercontent.com/agilsport/competFFCK/main/32x32_ffck.png)
+# Tutoriels PDF par thématique  ![](https://raw.githubusercontent.com/agilsport/competFFCK/main/32x32_ffck.png)
 
 * <img src="https://github.com/agilsport/ski/raw/main/img/picto-pdf.png" width="16" height="16">[ Généralités sur la gestion d'une compétition](https://mediaeurope.dartfish.com/diaXSdk4ZZX43QzWWp3RL2_O1cBKXu82nx8NePDQmQJv7_220209171310677/MGxlu0plOGtyncp11EcAn7_attfile.pdf?response-content-disposition=attachment%3B%20filename%3D%22Generalit%25C3%25A9s%2520gestion%2520de%2520course.pdf%22%3B%20filename%2A%3DUTF-8%27%27Generalit%25C3%25A9s%2520gestion%2520de%2520course.pdf)
 * <img src="https://github.com/agilsport/ski/raw/main/img/picto-pdf.png" width="16" height="16">[ Compréhension et montage d'un réseau informatique avec competFFCK](https://mediaeurope.dartfish.com/diaXSdk4ZZX43QzWWp3RL2_O1cBKXu82nx8NePDQmQJv7_220209171310677/YUBRXRA7IvyPjZ0qmcotp6_attfile.pdf?response-content-disposition=attachment%3B%20filename%3D%22competFFCK%2520le%2520r%25C3%25A9seau.pdf%22%3B%20filename%2A%3DUTF-8%27%27competFFCK%2520le%2520r%25C3%25A9seau.pdf)
@@ -6,6 +6,7 @@
 * <img src="https://github.com/agilsport/ski/raw/main/img/picto-pdf.png" width="16" height="16">[ Bien préparer sa course](https://mediaeurope.dartfish.com/diaXSdk4ZZX43QzWWp3RL2_O1cBKXu82nx8NePDQmQJv7_220209171310677/BfIDYIAcG0fBJK2yHEzKK5_attfile.pdf?response-content-disposition=attachment%3B%20filename%3D%22Bien%2520pr%25C3%25A9parer%2520sa%2520course.pdf%22%3B%20filename%2A%3DUTF-8%27%27Bien%2520pr%25C3%25A9parer%2520sa%2520course.pdf)
 * <img src="https://github.com/agilsport/ski/raw/main/img/picto-pdf.png" width="16" height="16">[ Copier / coller dans competffck](https://mediaeurope.dartfish.com/diaXSdk4ZZX43QzWWp3RL2_O1cBKXu82nx8NePDQmQJv7_220209171310677/GHAqTQJLE8Z0SgwJoD2mG5_attfile.pdf?response-content-disposition=attachment%3B%20filename%3D%22competFFCK%2520copier%2520coller%2520inscription.pdf%22%3B%20filename%2A%3DUTF-8%27%27competFFCK%2520copier%2520coller%2520inscription.pdf)
 
+# Les tutos "pas a pas"
 
 # Les Vidéos de formation
 ### Descente
