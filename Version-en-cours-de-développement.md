@@ -1,5 +1,9 @@
-### 3.3o : 2022/09/12
-- Téléchargement competFFCK : [https://www.agil.fr/autoUpdate/Data/competFFCK_33o.exe](https://www.agil.fr/autoUpdate/Data/competFFCK_33o.exe) 
+### 3.3q : 2022/09/14
+- Téléchargement competFFCK : [https://www.agil.fr/autoUpdate/Data/competFFCK_33q.exe](https://www.agil.fr/autoUpdate/Data/competFFCK_33q.exe) 
+- Inscription des Bateaux : Cases à cocher cliquables pour la sélection des bateaux aux courses
+- Paramètres Compétition : Onglet des Courses : c'est la Course 1 qui est active au démarrage
+- Programme des Epreuves : La largeur du panel s'enregistre 
+- Meilleure gestion de l'ergonomie quand la résolution de l'écran est faible
 
 ### 3.3l : 2022/07/19
 - Téléchargement competFFCK : [https://www.agil.fr/autoUpdate/Data/competFFCK_33l.exe](https://www.agil.fr/autoUpdate/Data/competFFCK_33l.exe) 
