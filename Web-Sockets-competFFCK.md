@@ -1,3 +1,6 @@
+### 2022/09/14: Installation et mise en place
+- Téléchargement du dossier ws_canoe : [https://www.agil.fr/download/ws_canoe14Septembre2022.zip](https://www.agil.fr/download/ws_canoe14Septembre2022.zip)
+
 ### 2022/07/19: Installation et mise en place
 - Téléchargement du dossier ws_canoe : [https://www.agil.fr/download/ws_canoe_19Juillet2022.zip](https://www.agil.fr/download/ws_canoe_19Juillet2022.zip)
 - Gestion du live Multi courses et Multi-Epreuves
