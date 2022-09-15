@@ -1,6 +1,6 @@
 ### 3.3q : 2022/09/14
 - Téléchargement competFFCK : [https://www.agil.fr/autoUpdate/Data/competFFCK_33q.exe](https://www.agil.fr/autoUpdate/Data/competFFCK_33q.exe) 
-- Inscription des Bateaux multicourse: Fenêtre "inscription" Cases à cocher cliquables pour la sélection des bateaux aux courses
+- Epreuve multicourse: Fenêtre "inscription" Cases à cocher cliquables pour la sélection des bateaux aux courses
 - Paramètres Compétition : Onglet des Courses : c'est la Course 1 qui est active au démarrage
 - Programme des Epreuves : La largeur du panel s'enregistre 
 - Meilleure gestion de l'ergonomie quand la résolution de l'écran est faible
