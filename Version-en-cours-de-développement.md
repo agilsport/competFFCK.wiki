@@ -1,3 +1,7 @@
+### 3.3r : 2022/09/14
+- Téléchargement competFFCK : [https://www.agil.fr/autoUpdate/Data/competFFCK_33r.exe](https://www.agil.fr/autoUpdate/Data/competFFCK_33r.exe) 
+- Meilleure gestion du "DPI Aware" et du facteur d'échelle lié aux écrans
+
 ### 3.3q : 2022/09/14
 - Téléchargement competFFCK : [https://www.agil.fr/autoUpdate/Data/competFFCK_33q.exe](https://www.agil.fr/autoUpdate/Data/competFFCK_33q.exe) 
 - Epreuve multicourse: Fenêtre "inscription" Cases à cocher cliquables pour la sélection des bateaux aux courses
