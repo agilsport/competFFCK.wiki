@@ -1,9 +1,13 @@
+# Introduction 
+
+Vous retrouverez dans ce guide tutoriel les informations nécessaires pour **prendre en main l’outil COMPET FFCK**. Le document met en avant **les manipulations générales** (indépendantes de la discipline liée à la compétition), puis met à disposition à la fin de chaque partie **des spécificités liées à chaque discipline.** Nous vous invitons à vous rendre dans ces sous-parties selon la discipline pour laquelle vous administrez la compétition. En fin de document, vous retrouverez **des problèmes concrets rencontrés par les utilisateurs de l’outil sous forme de Foire aux questions (FAQ).** Celle-ci sera alimentée régulièrement selon vos remontées. **Nous sollicitons donc votre participation pour maximiser l’exhaustivité de ce document.** Enfin, pensez à retélécharger le document mis à jour fréquemment car COMPET FFCK est amené à évoluer dans le temps.
+
 # I.	Avant la compétition 
 
 > ## A.	Télécharger le logiciel FFCK Compet sur vos PC de course.
 
 Cliquez sur le lien de téléchargement du logiciel disponible sur le site agil.fr : 
-* *Version Windows : [https://www.agil.fr/competFFCK ](https://www.agil.fr/competFFCK )  
+* Version Windows : [https://www.agil.fr/competFFCK ](https://www.agil.fr/competFFCK )  
 * Version Mac :  
 ![image](https://user-images.githubusercontent.com/113111026/189613818-2b3fcf7a-cca8-45b8-be81-d8d981879586.png)
  
