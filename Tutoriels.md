@@ -43,4 +43,27 @@ Remarques :
 Remarque : 
 _Il est préférable de ne pas installer le logiciel dans le chemin d’accès suivant [C :  Programmes ou Programmes Files]. En effet, si vous avez préparé votre compétition sur un ordinateur et que vous souhaitez qu’un autre ordinateur soit serveur, vous ne pourrez pas le transporter le logiciel et les données de votre compétition sur une clé avec un simple copier/coller._
 
-**FFCK Compet est installé sur votre PC.**
+**CompetFFCK est installé sur votre PC.**
+
+## B.	Préparer sa compétition
+### 1.	Mettre à jour COMPET FFCK 
+Avant chaque compétition, veillez à ce que votre version du logiciel soit la plus récente. En effet, une version obsolète pourrait générer des difficultés dans le paramétrage de votre compétition. 
+  
+
+ 
+![image](https://user-images.githubusercontent.com/113111026/193067926-cac6b3ec-62fb-4fb1-82ca-cdb5b9af98e4.png)
+1.	Allez dans la rubrique [Téléchargement]
+2.	Cliquez sur [Logiciel]
+3.	Si vous n’avez pas la dernière version du logiciel, vous pourrez la télécharger. Sinon, un message indiquant que vous disposez de la version la plus récente apparait. 
+
+**Vous disposez de la version la plus récente de COMPET FFCK.**
+
+### 2.	Synchroniser le serveur FFCK 
+Afin de disposer des dernières informations mises à jour du serveur FFCK (rafraichir les compétitions), il est nécessaire de synchroniser le cloud FFCK. 
+ 
+![image](https://user-images.githubusercontent.com/113111026/193068076-a8210a69-feac-4aae-9dff-aa4ea466da80.png)
+1.	Allez dans la rubrique [Synchronisation Cloud]
+2.	Cliquez sur [Total]. 
+
+**Vous disposez des dernières données issues du serveur FFCK.**
+
