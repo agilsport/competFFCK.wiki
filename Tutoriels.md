@@ -248,4 +248,61 @@ La ligne [Dossard vide] signifie que le dossard a été supprimé. Il est donc i
 Le dossard sélectionné ne sera pas attribué.
 
 #### e)	Vérifier les participants inscrits sur plusieurs épreuves
+
 Vous pouvez obtenir la liste des participants qui « doublent » ou « triplent », c’est-à-dire la liste des participants inscrits sur plusieurs épreuves dans une même compétition. Vous pouvez ainsi les identifier, afin par exemple d’adapter le programme de la compétition pour que ce soit réalisable ou de statuer sur une impossibilité à doubler ou tripler.
+
+![image](https://user-images.githubusercontent.com/113111026/193077858-ba9ce2c0-8450-4dde-9965-4b4713e801c2.png)
+1.	Cliquez sur le [Equipiers Multiples] 
+2.	La liste des participants qui « doublent » ou « triplent » apparait. 
+
+![image](https://user-images.githubusercontent.com/113111026/193077942-f39d440c-7315-4304-98d1-a635d265bd42.png)
+Vous pouvez adapter votre programme pour que les participants puissent doubler ou tripler ou statuer sur la suppression d’inscriptions. 
+
+### 5.	Editer le programme de la compétition
+
+Vérifiez tout d’abord que l’ordre des épreuves est correct (Voir : [Vérifier l’ordre des épreuves](https://github.com/agilsport/competFFCK/wiki/Tutoriels/_edit#_V%C3%A9rifier_l%E2%80%99ordre_des)). 
+
+#### a)	Programmer les horaires de départs.
+
+![image](https://user-images.githubusercontent.com/113111026/193078049-7cf644e5-65c6-45f0-832c-691d6de64c98.png)
+1.	Cliquez sur [Programme]
+
+![image](https://user-images.githubusercontent.com/113111026/193078081-bb7ea45f-152b-4813-a530-7b20833c53f5.png)
+2.	Renseignez l’écart (en secondes) que vous souhaitez entre chaque départ. Vous pouvez faire le choix d’étendre cette valeur à toutes épreuves en dessous.  
+3.	Renseignez l’écart (en secondes) que vous souhaitez entre chaque épreuve.
+4.	Renseignez l’heure de début de l’épreuve au format 00h00:00 (Ex. Pour commencer à 9h00, écrivez « 090000 ».
+5.	Calcul automatique de l’heure de fin de chaque épreuve
+6.	Indiquez l’état de l’épreuve : 
+(1)	En attente  L’épreuve doit être programmée
+(2)	Programmée  L’épreuve est programmée
+(3)	En cours  L’épreuve est en train de se dérouler 
+(4)	Officieux  L’épreuve est terminée mais les résultats officiels ne sont pas encore sortis
+(5)	Officiel -> Les résultats officiels sont disponibles. 
+7.	Visualiser les participants de l’épreuve et leur horaire de départ.
+
+![image](https://user-images.githubusercontent.com/113111026/193078177-ea47a310-2e12-4233-9600-068124048a6b.png)
+Les horaires de départs sont définis. 
+
+#### b)	Imprimer les listes de départs 
+
+![image](https://user-images.githubusercontent.com/113111026/193078213-f52178fb-ad17-4978-82bb-032091ffed58.png)
+1.	Sélectionnez la ou les listes de départs que vous souhaitez imprimer 
+2.	Cliquez sur [Impression]
+3.	Cliquez sur [Liste de Départ]
+
+![image](https://user-images.githubusercontent.com/113111026/193078273-7a7c2267-5408-4111-9333-67b5ad5e6393.png)
+4.	Cliquez sur l’icône [Imprimante]
+5.	Sélectionnez votre imprimante
+6.	Cliquez sur [Imprimer]
+
+![image](https://user-images.githubusercontent.com/113111026/193078370-4013ae6a-c747-4aaa-93b9-f39ec1a99099.png)
+Vos listes de départs sont imprimées.  
+
+### 6.	Installer des périphériques
+#### a)	Installer un chronomètre 
+
+[BIENTOT DISPONIBLE]
+
+### 7.	Définir les progressions
+
+[BIENTOT DISPONIBLE]
