@@ -114,3 +114,138 @@ _De manière générale, pensez à enregistrer vos modifications avant de fermer
 
 ![image](https://user-images.githubusercontent.com/113111026/193069871-7d1ed3af-df85-4d4d-a02c-c472537eb5fd.png)
 Votre compétition est configurée . 
+
+### 5. Gérer les inscriptions des participants
+
+Dans un premier temps, il convient de mettre à jour les licenciés et les bases de données selon la discipline. 
+
+![image](https://user-images.githubusercontent.com/113111026/193073044-1806c309-0a39-4e2b-bf3f-b58b7646430a.png)
+1.	Dans [Téléchargement], Téléchargez les licenciés et la base correspondant à la discipline de votre compétition.
+
+![image](https://user-images.githubusercontent.com/113111026/193073172-c8ef214e-2935-4d44-a12c-2122f8760f6c.png)
+2.	Sélectionnez votre compétition, puis cliquez sur [inscription]
+
+Les inscriptions étant clôturées, il y a normalement tous les inscrits renseignés dans cette interface. Vous pouvez consulter toutes les informations relatives aux participants (ex. vérifier qu’il y a un certificat médical valide, un niveau de pagaie couleur suffisant, etc.). 
+
+**a)	Mettre à jour la base de données inscriptions**
+
+Dans un premier temps, vérifiez que tous les prérequis pour participer à la compétition soient renseignés. Procédez à une mise à jour des informations pour visualiser les dernières données à jour. 
+Afin d’avoir les dernières informations sur licenciés (pagaie couleur, certificat médical, points), mettez à jour la base de données inscriptions :
+
+![image](https://user-images.githubusercontent.com/113111026/193073421-3d164304-573b-4c06-bc80-9e1c5ccb09cd.png)
+1.	Cliquez sur le menu déroulant [Outil]
+
+![image](https://user-images.githubusercontent.com/113111026/193073480-ec4630e2-aa5e-447f-a3dc-91e7958ebedf.png)
+2.	Cliquez sur [Mise à jour Totale]
+
+_Remarque : _
+_Faites cette mise à jour le plus tard possible (2 jours avant la compétition) afin d’avoir des dernières informations en vigueur le jour de la compétition (notamment les points).  _
+
+![image](https://user-images.githubusercontent.com/113111026/193073562-ab26943f-4d4d-4944-b762-bea6d2f23ed0.png)
+Les informations concernant les inscrits à la compétition sont à jour.  
+
+**b)	Informations erronées/manquantes/niveau insuffisant d’un participant**
+
+S’il manque des prérequis à un participant, sa ligne se surligne en rouge. Dans l’exemple ci-dessous, il manque au licencié un certificat médical valide.
+
+![image](https://user-images.githubusercontent.com/113111026/193073761-72868a16-a4fc-4796-a211-1cbb5e8640ac.png)
+Dans cette situation, rendez-vous dans l’extranet de la FFCK pour modifier les champs bloquants. 
+
+**c)	Inscrire un licencié dans COMPET FFCK**
+
+Dans le cas où vous souhaiteriez inscrire un participant après la clôture des inscriptions : voici la démarche à suivre : 
+
+![image](https://user-images.githubusercontent.com/113111026/193073940-ac5d7461-1621-4bd8-81df-8e7f74dc5d9e.png)
+1.	Cliquez sur [Inscription]
+
+![image](https://user-images.githubusercontent.com/113111026/193074003-eb1f84b3-fd8a-4c2f-84e7-f7b807beadfd.png)
+Deux possibilités : 
+2.	a. Le licencié a déjà participé à une compétition fédérale dans la discipline de la compétition. Cliquez sur [+ Bateau]
+2.	b. Le licencié n’a jamais participé à une compétition fédérale dans la discipline de la compétition.
+Cliquez sur [+ Licencié]
+
+![image](https://user-images.githubusercontent.com/113111026/193074146-87008c00-44a6-4e31-91d1-e35392761183.png)
+3.	a. Recherchez le bateau existant et le club. 
+4.	a. Cliquez sur [Ajouter]
+
+![image](https://user-images.githubusercontent.com/113111026/193074188-6c06d1d0-0d92-442d-b746-f679a546223c.png)
+3.	b. Recherchez le licencié et associez-le à une épreuve
+4.	b. Cliquez sur [Ajouter]
+
+![image](https://user-images.githubusercontent.com/113111026/193074230-d36ccc12-18fc-4238-b1b8-53eec1b7da40.png)
+5.	Le licencié est inscrit à la compétition. Ses informations apparaissent tout en bas de la liste.
+
+![image](https://user-images.githubusercontent.com/113111026/193074304-3251f2bd-a37c-44bf-98a0-94a672e21d37.png)
+Le licencié est inscrit à la compétition. 
+
+### 3.	Gérer les inscriptions des officiels
+Au minimum, veuillez renseigner les Juges Arbitres et le gestionnaire de courses qui apparaitront sur les feuilles de résultats.
+ 
+![image](https://user-images.githubusercontent.com/113111026/193074407-62721f91-a4a3-41fd-97d2-4afa3771552a.png)
+1.	Cliquez sur [Juges et Officiels]
+
+![image](https://user-images.githubusercontent.com/113111026/193074460-540038d0-0822-4d61-9574-9bbfd22e920c.png)
+2.	Cliquez sur [+Ajouter] 
+3.	Renseignez les informations demandées (nom, prénom, club, fonction lors de la compétition)
+4.	Cliquez sur [Ajouter]
+
+![image](https://user-images.githubusercontent.com/113111026/193074537-2b7ac1e8-0d3e-4e37-8889-7a2671ce277e.png)
+Les officiels de la compétition sont inscrits et apparaitront automatiquement sur les résultats.
+
+_Remarque : _
+_Nous recommandons fortement d’établir une liste exhaustive des officiels afin de pouvoir les tenir au courant des évolutions et des formations sur COMPET FFCK. _
+
+### 4.	Gérer les dossards
+**a)	Vérifier l’ordre des épreuves**
+
+Par défaut, le logiciel fait apparaitre les épreuves dans l’ordre défini dans le règlement. Vous pouvez cependant le modifier manuellement dans le logiciel. Définir l’ordre des épreuves est important car il défini l’ordre d’attribution des dossards.  
+
+![image](https://user-images.githubusercontent.com/113111026/193074785-03812af4-5416-4392-a76d-c09c81773d63.png)
+1.	Cliquez sur [Dossard]
+
+![image](https://user-images.githubusercontent.com/113111026/193074833-7bdfe634-22a9-42d2-a0f5-e944c7cd89a2.png)
+2.	Cliquez sur [Ordre des Epreuves]
+3.	Sélectionnez l’épreuve que vous souhaitez décaler
+4.	Cliquez sur [Monter] ou [Descendre] pour faire reculer ou avancer l’épreuve.
+5.	Cliquez sur [Valider]
+
+![image](https://user-images.githubusercontent.com/113111026/193076173-f9134285-096d-4fdd-81f1-b354f01d2e2f.png)
+L’ordre des épreuves est établi pour l'attribution des dossards. 
+
+_Remarque : _
+_L’ordre d’attribution des dossards est établi. Cela ne signifie pas que vous avez modifié_
+_l’ordre des épreuves. Pour cela, rendez-vous dans le tutoriel [Changer l'ordre des épreuves]_
+
+**b)	Attribuer les numéros de dossards **
+
+![image](https://user-images.githubusercontent.com/113111026/193076319-b889326a-5e1b-433a-96d6-7b6f59799557.png)
+1.	Dans la ligne d’épreuve, choisissez le numéro du premier dossard de l’épreuve. (Ex. 1, 10, 100, …). Automatiquement, les dossards sont attribués dans l’ordre croissant. Vous pouvez également modifier à quel numéro de dossard commence chaque épreuve. (exemple : faire commencer à chaque fois sur une dizaine.)
+2.	Enregistrez les modifications.  
+
+![image](https://user-images.githubusercontent.com/113111026/193076403-0024cbd1-a720-481a-9d18-add22fe85766.png)
+Les numéros de dossard ont été attribués.
+
+**c)	Anticiper l’attribution de dossards à de nouveaux participants pas encore inscrits. **
+
+Afin de prévoir d’éventuelles inscriptions de dernière minute, vous pouvez décider de créer un décalage dans l’attribution des dossards entre chaque épreuve pour pouvoir les attribuer le jour-j à vos participants. 
+
+![image](https://user-images.githubusercontent.com/113111026/193076597-685984f8-d0dd-4ada-a15b-b4fe28962af2.png)
+1.	Dans la ligne d’épreuve, dans la colonne [Décalage], choisissez le nombre de décalage que vous souhaitez créer. Automatiquement, le même décalage sera effectué pour les épreuves ultérieures. Dans notre exemple, un écart de 2 dossards a été configuré pour chaque épreuve. Ce qui signifie, que 2 concurrents imprévues peuvent rejoindre chaque épreuve. (ex. En C1H, nous pourrons attribuer les dossards 21 et 22.)
+2.	Enregistrez les modifications.
+
+**d)	Supprimer un dossard **
+
+Il arrive que des dossards soient manquants lors de compétitions. Dans ce cas, le logiciel permet de les supprimer pour qu’ils ne soient pas attribués.
+
+![image](https://user-images.githubusercontent.com/113111026/193076725-0a2d88ed-66d8-420d-8b49-71123121bb28.png)
+Dans cet exemple, le dossard numéro 12 a été perdu :
+1.	Cliquez sur le [+] dans la ligne correspondante au numéro 12. 
+2.	Cliquez sur [Enregistrer]
+
+![image](https://user-images.githubusercontent.com/113111026/193076774-4ae7e5ce-f4c1-47a1-94b6-f1ff2ef0a77c.png)
+La ligne [Dossard vide] signifie que le dossard a été supprimé. Il est donc ignoré et ne sera pas attribué. 
+![image](https://user-images.githubusercontent.com/113111026/193076862-4b7f84cf-fa7b-4271-ba1a-4b2355a51826.png)
+Le dossard sélectionné ne sera pas attribué.
+
+#### e)	Vérifier les participants inscrits sur plusieurs épreuves
+Vous pouvez obtenir la liste des participants qui « doublent » ou « triplent », c’est-à-dire la liste des participants inscrits sur plusieurs épreuves dans une même compétition. Vous pouvez ainsi les identifier, afin par exemple d’adapter le programme de la compétition pour que ce soit réalisable ou de statuer sur une impossibilité à doubler ou tripler.
