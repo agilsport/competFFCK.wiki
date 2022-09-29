@@ -16,8 +16,7 @@
 * ![video 20](https://user-images.githubusercontent.com/95684867/189383327-d34c6a18-2584-4fb7-a3be-8fd140096996.jpg)
 [Je prépare ma course de descente](https://www.dartfish.tv/Player?CR=p131326c465702m6872781)
 * ![video 20](https://user-images.githubusercontent.com/95684867/189383327-d34c6a18-2584-4fb7-a3be-8fd140096996.jpg)
-[Je gère ma course de descente](https://www.dartfish.tv/Player?CR=p131326c465702m6872720&CL=1)
-
+[Je gère ma course de descente](https://dartfi.sh/w5lBruFJ578)
 
 ### **Slalom** ![icon-slalom-nav3](https://user-images.githubusercontent.com/95684867/189397673-96fb4f78-906f-4c9e-ab6c-659ef882c25a.png)   
 * ![video 20](https://user-images.githubusercontent.com/95684867/189382936-891f118a-bb92-4d75-886a-508bd5001b13.jpg)
