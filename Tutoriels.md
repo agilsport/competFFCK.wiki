@@ -40,4 +40,5 @@ Remarques :
 10.	**Cliquez sur [Suivant]**
 11.	**Cliquez sur [Installer]**
 
-![](D:\Documents\Travail\FFCK dossiers\FFCKCompet\Photos pour tutos)FFCK Compet est installé sur votre PC.
+![Tick-Green-Check-Mark-PNG-Pic](https://user-images.githubusercontent.com/113111026/193067112-ed084b4e-c1ce-4bd5-b01f-5fb11cefd220.png)
+FFCK Compet est installé sur votre PC.
