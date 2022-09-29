@@ -127,7 +127,7 @@ Dans un premier temps, il convient de mettre à jour les licenciés et les bases
 
 Les inscriptions étant clôturées, il y a normalement tous les inscrits renseignés dans cette interface. Vous pouvez consulter toutes les informations relatives aux participants (ex. vérifier qu’il y a un certificat médical valide, un niveau de pagaie couleur suffisant, etc.). 
 
-**a)	Mettre à jour la base de données inscriptions**
+#### a)	Mettre à jour la base de données inscriptions
 
 Dans un premier temps, vérifiez que tous les prérequis pour participer à la compétition soient renseignés. Procédez à une mise à jour des informations pour visualiser les dernières données à jour. 
 Afin d’avoir les dernières informations sur licenciés (pagaie couleur, certificat médical, points), mettez à jour la base de données inscriptions :
@@ -144,14 +144,14 @@ _Faites cette mise à jour le plus tard possible (2 jours avant la compétition)
 ![image](https://user-images.githubusercontent.com/113111026/193073562-ab26943f-4d4d-4944-b762-bea6d2f23ed0.png)
 Les informations concernant les inscrits à la compétition sont à jour.  
 
-**b)	Informations erronées/manquantes/niveau insuffisant d’un participant**
+#### b)	Informations erronées/manquantes/niveau insuffisant d’un participant
 
 S’il manque des prérequis à un participant, sa ligne se surligne en rouge. Dans l’exemple ci-dessous, il manque au licencié un certificat médical valide.
 
 ![image](https://user-images.githubusercontent.com/113111026/193073761-72868a16-a4fc-4796-a211-1cbb5e8640ac.png)
 Dans cette situation, rendez-vous dans l’extranet de la FFCK pour modifier les champs bloquants. 
 
-**c)	Inscrire un licencié dans COMPET FFCK**
+#### c)	Inscrire un licencié dans COMPET FFCK
 
 Dans le cas où vous souhaiteriez inscrire un participant après la clôture des inscriptions : voici la démarche à suivre : 
 
@@ -196,7 +196,7 @@ _Remarque : _
 _Nous recommandons fortement d’établir une liste exhaustive des officiels afin de pouvoir les tenir au courant des évolutions et des formations sur COMPET FFCK. _
 
 ### 4.	Gérer les dossards
-**a)	Vérifier l’ordre des épreuves**
+#### a)	Vérifier l’ordre des épreuves
 
 Par défaut, le logiciel fait apparaitre les épreuves dans l’ordre défini dans le règlement. Vous pouvez cependant le modifier manuellement dans le logiciel. Définir l’ordre des épreuves est important car il défini l’ordre d’attribution des dossards.  
 
@@ -216,7 +216,7 @@ _Remarque : _
 _L’ordre d’attribution des dossards est établi. Cela ne signifie pas que vous avez modifié_
 _l’ordre des épreuves. Pour cela, rendez-vous dans le tutoriel [Changer l'ordre des épreuves]_
 
-**b)	Attribuer les numéros de dossards **
+#### b)	Attribuer les numéros de dossards 
 
 ![image](https://user-images.githubusercontent.com/113111026/193076319-b889326a-5e1b-433a-96d6-7b6f59799557.png)
 1.	Dans la ligne d’épreuve, choisissez le numéro du premier dossard de l’épreuve. (Ex. 1, 10, 100, …). Automatiquement, les dossards sont attribués dans l’ordre croissant. Vous pouvez également modifier à quel numéro de dossard commence chaque épreuve. (exemple : faire commencer à chaque fois sur une dizaine.)
@@ -225,7 +225,7 @@ _l’ordre des épreuves. Pour cela, rendez-vous dans le tutoriel [Changer l'ord
 ![image](https://user-images.githubusercontent.com/113111026/193076403-0024cbd1-a720-481a-9d18-add22fe85766.png)
 Les numéros de dossard ont été attribués.
 
-**c)	Anticiper l’attribution de dossards à de nouveaux participants pas encore inscrits. **
+#### c)	Anticiper l’attribution de dossards à de nouveaux participants pas encore inscrits.
 
 Afin de prévoir d’éventuelles inscriptions de dernière minute, vous pouvez décider de créer un décalage dans l’attribution des dossards entre chaque épreuve pour pouvoir les attribuer le jour-j à vos participants. 
 
