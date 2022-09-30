@@ -473,5 +473,254 @@ Lancez ensuite CompetFFCK.
 ![image](https://user-images.githubusercontent.com/113111026/193226585-63136d49-ed7d-46f7-baf1-1390ea424579.png)
 TRAPS Manager est lié à Compet FFCK. Le logiciel est prêt à transmettre les pénalités à CompetFFCK. 
 
+# II.	Pendant la compétition
+## A.	Gestion des horaires
+
+[BIENTOT DISPONIBLE]
+
+## B.	Gestion du chronométrage
+
+[BIENTOT DISPONIBLE]
+
+## C.	 Diffuser en live avec l’outil LiveResult
+### 1.	Diffuser en live en réseau local
+
+L’outil LiveResult permet de diffuser les résultats de votre compétition en direct sur une page web dédiée. L’intérêt de diffuser le LiveResult en (réseau) local est de permettre un affichage sur un grand écran ou pour que le speaker (pas forcément situé au même endroit que la gestion de course) puisse accéder aux résultats en direct. 
+
+_Remarque : _
+_Il est recommandé d’utiliser un ordinateur spécifiquement pour cet usage. Celui-ci doit être client de notifications du PC_Chrono (serveur). Nous l’appellerons « PC_Affichage »_
+
+#### a)	Télécharger WS_Canoe
+Avec le PC_ Affichage : 
+1.	Allez sur le lien suivant :  https://github.com/agilsport/competFFCK/wiki/Web-Sockets-competFFCK
+
+![image](https://user-images.githubusercontent.com/113111026/193228747-aa35decc-858c-4c6d-a8b5-5603f0c86f80.png)
+
+2.	Cliquez sur le lien de téléchargement
+
+![image](https://user-images.githubusercontent.com/113111026/193228795-72a5ebfd-bfcd-4ef6-b536-cb03b42b3918.png)
+
+3.	Choisissez le chemin suivant : [competFFCK]  [laragon]  [www] 
+4.	Décompressez le fichier ici
+
+![image](https://user-images.githubusercontent.com/113111026/193228887-2c14cda8-075b-4d53-bb91-dd6022c29b50.png)
+Votre CompetFFCK est prêt à diffuser en live ses résultats. Il ne reste plus qu’à le configurer dans CompetFFCK. 
+
+#### b)	Se connecter au réseau de course
+Pour que le PC_Affichage puisse diffuser les résultats de la course, vous devrez au préalable le connecter au réseau de course. Pour voir comment faire, rendez vous dans la rubrique [Paramétrage des adresses IP des ordinateurs de course.](https://github.com/agilsport/competFFCK/wiki/Tutoriels/_edit#_Param%C3%A9trage_des_adresses)
+
+_Remarque : _
+_Pour connecter le PC_Affichage au réseau de course, privilégiez une connexion filaire (câble éthernet) au réseau wifi pour plus de stabilité_. 
+
+#### c)	Configurer LiveResult dans CompetFFCK
+
+Vous devez pour cela récupérer votre adresse IP (celle du réseau de course), pour la renseigner dans CompetFFCK. Plusieurs méthodes existent pour la récupérer. En voici une:
+
+![image](https://user-images.githubusercontent.com/113111026/193229382-6f1eab51-beec-4795-a604-ec6a3b754d5c.png)
+
+1.	Ouvrez votre panneau de commandes pour récupérer votre adresse IP.
+
+![image](https://user-images.githubusercontent.com/113111026/193229448-bcd6f2bd-7e6e-406a-b050-d3a8a0a64c3b.png)
+
+2.	Tapez la commande `ipconfig`
+3.	Un certain nombre d’informations apparaissent. Copiez l’IPv4 (ici : 192.168.163.27)
+
+![image](https://user-images.githubusercontent.com/113111026/193229671-c712f0ca-17a3-4c75-aa34-56e75d0bdb0e.png)
+
+4.	Dans CompetFFCK, ouvrez le [panneau de configuration]
+
+![image](https://user-images.githubusercontent.com/113111026/193230284-3280a30c-22ee-44a7-9068-12ba822ad75a.png)
+
+5.	Configurez le Serveur WebSocket (pour diffuser le live)
+-	Cochez la case [Activation]
+-	Collez votre adresse IP 
+-	Sélectionnez le port [9000]
+6.	Configurez le Client de Notification (Pour récupérer les données produites par le PC_Chrono) (Serveur)
+-	Cochez la case [Activation]
+-	Tapez l’adresse IP du PC_Chrono (serveur)
+-	Sélectionnez le port [9000]
+-	Sélectionnez le filtre [Uniquement les notifications de temps et de pénalités]
+Fermez la fenêtre de configuration. 
+
+![image](https://user-images.githubusercontent.com/113111026/193230336-5434f36b-6b31-4e13-874b-502c1f38249e.png)
+
+7.	Vérifiez que votre adresse IP soit bien prise en compte
+8.	Sélectionner votre compétition
+9.	Cliquez sur [Programme]
+
+![image](https://user-images.githubusercontent.com/113111026/193230376-cc8ba221-a4c8-44c7-b941-28f4f5b82491.png)
+
+10.	Sélectionnez la phase que vous souhaitez diffuser (ici : la phase de qualification 1)
+
+![image](https://user-images.githubusercontent.com/113111026/193230425-e1c3a744-8fae-4440-9e18-c8b34ba04cf3.png)
+
+11.	Choisissez le mode de diffusion
+a)	Cliquez sur [Chrono] pour diffuser une compétition ne nécessitant pas la gestion de pénalités
+b)	Cliquez sur [Gestion] pour diffuser une compétition nécessitant la gestion de pénalités (Slalom)
+
+![image](https://user-images.githubusercontent.com/113111026/193230479-575cfa73-71ff-450a-903a-ab5cb8b7dedc.png)
+
+12.	Ouvre une page web, puis renseignez l’url suivant : [VotreIP/ws_canoe/live.html]. 
+13.	L’icône [Live] apparait lorsque la diffusion fonctionne 
+14.	Cliquez sur le lien pour vous rendre dans le live
+
+![image](https://user-images.githubusercontent.com/113111026/193230536-0f8e7b4d-579d-4478-bbd9-299ef6058fa6.png)
+
+15.	Cliquez sur le live [En cours]
+
+![image](https://user-images.githubusercontent.com/113111026/193230580-72a3d654-7a66-4213-ac03-993aacd506c9.png)
+
+![image](https://user-images.githubusercontent.com/113111026/193230665-47b3c1c6-e416-4bf0-8161-dfb56a2d8a3f.png)
+Le live est diffusé en local. (Toute personne connectée sur le réseau de compétition peut désormais accéder aux résultats en direct). 
+
+#### c)	Diffuser une nouvelle phase 
+
+Entre chaque phase de votre compétition, vous devez arrêter la diffusion du live pour la réactiver pour la phase suivante (ex. Phase de qualification, puis finale). 
+Pour se faire, vous devez quitter la fenêtre [Gestion] (si compétition de slalom) ou [Chrono] (si autre discipline). Sélectionnez ensuite la nouvelle phase à diffuser, puis réouvrez la fenêtre [Gestion] ou [Chrono] comme expliqué dans la partie ci-dessus.
+
+![image](https://user-images.githubusercontent.com/113111026/193230814-ee8a26a7-1939-4163-ac7f-b5852d1b92c5.png)
+Vous diffusez désormais la nouvelle phase de la compétition.
+
+#### d)	Stopper la diffusion du live
+
+A la fin de la compétition, lorsque tous les résultats ont été publiés officiellement, stoppez la diffusion du live et effacez du LiveResult les résultats de votre compétition. Pour cela, vous devez vider le cache du LiveResult (la sauvegarde des données).
+
+![image](https://user-images.githubusercontent.com/113111026/193230917-7ff4d5c1-0240-4509-8d17-f8271f7e3006.png)
+
+1.	Dans vos documents, allez dans le dossier [Cache] de CompetFFCK
+2.	Sélectionnez le fichier cache et supprimez-le. 
+
+![image](https://user-images.githubusercontent.com/113111026/193230977-18f552ac-8aa2-4279-9721-66138452c7b1.png)
+
+![image](https://user-images.githubusercontent.com/113111026/193231021-83ab8617-9ebd-4219-a4ac-d929f5f3ed31.png)
+Les résultats de votre compétition sont dépubliés.
+
+#### e)	Pour aller plus loin :  Créer un affichage dynamique sur grand écran
+
+Pour un affichage sur un écran géant, il peut être intéressant d’afficher de manière dynamique les résultats. 
+En effet, dans l’état, la fenêtre ne va indiquer que les premiers concurrents et vous devrez « scroller » manuellement pour afficher les derniers résultats, ce qui peut être très chronophage. Il existe une solution simple pour que les résultats défilent automatiquement.
+
+_Remarque : _
+_Cette commande semble fonctionner uniquement sur le navigateur web Chrome_
+
+![image](https://user-images.githubusercontent.com/113111026/193231168-2c34ff45-d78d-4173-9b63-29cfaab841b6.png)
+
+1.	Dans votre page web, dans l’url de la page de résultats rajoutez l’extension suivante : [scrolling=10&delay=5#]
+L’extension [scrolling=10&delay=5#] signifie :
+-	Scrolling=10 : Les participants s’affichent 10 par 10 à l’écran
+-	Delay=5 : La durée d’affichage est de 5 secondes. 
+Vous devrez adapter ces valeurs en fonction de la taille de votre écran, du type de compétition et du nombre de participants. 
+Pour optimiser l’affichage, nous vous recommandons également de paramétrer un affichage plein écran pour que la barre de tâche n’apparaisse pas à l’écran :
+
+![image](https://user-images.githubusercontent.com/113111026/193231217-b6378999-be46-4cdd-ba17-6be084934a1b.png)
+
+2.	Cliquez sur les 3 petits points en haut à droite de votre navigateur 
+3.	Cliquez sur l’icône [Plein écran]
+
+![image](https://user-images.githubusercontent.com/113111026/193231283-b3bd26b8-31b5-4597-a246-f50bf4cb2ff9.png)
+Les résultats apparaissent de manière dynamique  
+
+#### f)	Pour aller plus loin : Personnaliser l’affichage du LiveResult
+
+[BIENTOT DISPONIBLE]
+
+### 2.	Diffuser en live sur internet 
+Vous pourrez diffuser rendre accessible le lien pour que les spectateurs puissent suivre les courses. L’outil est lié à Compet FFCK. Les données affichées proviennent des outils chronomètres et de Traps Manager
+
+_Remarque : _
+_Il est recommandé d’utiliser un ordinateur spécifiquement pour cet usage. Par ailleurs, le PC devra être connecté en simultané sur 2 réseaux : Le réseau de course (pour récupérer les données) et un réseau internet (pour diffuser en ligne). Par conséquent, vous devrez vous munir soit :_
+_-	D’un PC disposant d’un port Ethernet _
+_ou_
+_-	D’un PC et d’une clé wifi. (non recommandé, plus instable)_
+
+1.	Raccordez votre PC Live Result au réseau de course (soit en filaire, soit en wifi). Pour voir comment faire, rendez-vous dans la rubrique [Paramétrer les adresses IP des ordinateurs de course](https://github.com/agilsport/competFFCK/wiki/Tutoriels/_edit#_Param%C3%A9trage_des_adresses)
+2.	Connectez votre PC à un réseau internet. 
+3.	Ouvrez CompetFFCK en mode client.
+
+![image](https://user-images.githubusercontent.com/113111026/193231653-358459af-fce4-4963-a250-8239d2e76850.png)
+
+4.	Cliquez sur l’icône [Gestion de réseaux] 
+5.	Paramétrez le Client Websocket
+a)	Activez le Client Websocket
+b)	Renseignez l’adresse IP 51.83.71.198
+c)	Renseignez le port 20001
+
+![image](https://user-images.githubusercontent.com/113111026/193231772-27eb4394-8d99-473f-99ea-97035ca8864d.png)
+
+6.	Paramétrez le Client notification
+a)	Activez le Client de notification
+b)	Renseigner l’adresse IP du PC serveur de la gestion de course
+
+![image](https://user-images.githubusercontent.com/113111026/193231806-8f2e6894-3a49-4802-baeb-0641323d8c2e.png)
+
+7.	La notification suivante apparait pour indiquer que le réseau est activé. 
+
+![image](https://user-images.githubusercontent.com/113111026/193231846-ca598f1e-ff72-4b93-a691-9627590ebc91.png)
+
+8.	Sélectionnez votre compétition
+9.	Cliquez sur [Programme]
+
+![image](https://user-images.githubusercontent.com/113111026/193231887-aaf97e77-a92b-4951-bc9b-04c6ca9807af.png)
+
+10.	Sélectionnez la manche que vous souhaitez diffuser. Vous ne pouvez sélectionner qu’une manche à la fois. Entre 2 manches, reprenez donc à cette étape pour diffuser la suivante. 
+11.	a) Pour les compétitions n’impliquant pas de gestion des pénalités, cliquez sur [Chrono]
+b)	Pour les compétitons impliquant la gestion de pénalités (slalom), cliquez sur [Gestion]. 
+
+![image](https://user-images.githubusercontent.com/113111026/193231971-acb80334-dec7-427c-af5c-194ac17c3156.png)
+
+12.	Ouvrez votre navigateur internet. Renseignez l’url suivante : http://compet.ffck.org/live/live.html  ou http://compet.ffck.org/live_sla/live.html (SLALOM)
+13.	Vérifiez l’état. Ici, l’icône indique que le live est actif
+14.	Cliquez sur le lien
+
+![image](https://user-images.githubusercontent.com/113111026/193232084-18a8de0a-3338-4a14-8831-562ea2d58abc.png)
+
+15.	Sélectionnez l’épreuve en cours
+
+![image](https://user-images.githubusercontent.com/113111026/193232113-49d4eecb-98ea-43da-951e-1115db745094.png)
+
+![image](https://user-images.githubusercontent.com/113111026/193232172-3f844354-9e3d-4940-9b3b-3e8714ea3091.png)
+Les résultats de votre compétition sont diffusés en live sur internet. Vous pouvez diffuser le lien.  
+
+## D.	Imprimer les résultats et les listes de départs des phases suivantes 
+
+[BIENTOT DISPONIBLE]
+
+## E.	Spécificités pendant la compétition selon les disciplines  
+
+[BIENTOT DISPONIBLE]
+
+# III.	Préparer son matériel
+
+[BIENTOT DISPONIBLE]
+
+# IV.	Problèmes concrets (FAQ)
+
+### Mon licencié n'est pas encore inscrit. Comment faire pour l'importer dans mon fichier compétition ?
+Vous pouvez ajouter, même après la clôture des inscriptions, des participants dans la liste des inscrits sur FFCKCompet en suivant la manipulation suivante ([Inscrire un licencié dans COMPET FFCK](https://github.com/agilsport/competFFCK/wiki/Tutoriels/_edit#_Inscrire_un_licenci%C3%A9)).
+
+### Je souhaite ajouter un participant qui n’est pas dans la base de données fédérale (exemple : étrangers invités sur la compétition), comment faire ?
+Si le participant que vous souhaitez inscrire n’est pas dans la base de données fédérale, vous devez l’inscrire manuellement depuis l’extranet, puis l’ajouter dans la liste des inscrits sur FFCKCompet en suivant la manipulation suivante ([Inscrire un licencié dans COMPET FFCK](https://github.com/agilsport/competFFCK/wiki/Tutoriels/_edit#_Inscrire_un_licenci%C3%A9))
+
+_Remarque : _
+_Attention à ne pas mettre à jour la liste des inscrits après avoir ajouté ce participant, auquel cas il sera supprimé. Privilégiez donc cette manipulation à la fin de la gestion des inscriptions. _
+
+### Un participant est en retard mais je souhaite quand même le faire participer. Comment le replanifier ? 
+
+![image](https://user-images.githubusercontent.com/113111026/193232941-3e9fc856-6637-4c82-aa69-be29c0a1bdf2.png)
+
+1.	Cliquez sur l’icône œil pour visualiser le détail des ordres de passages
+
+![image](https://user-images.githubusercontent.com/113111026/193233026-e051d341-fc4c-4a12-b053-874757ad045f.png)
+
+2.	Modifier l’horaire de départ du participant (ex. le replacer en dernier de l’épreuve à 11h34.) Tapez « 113400 ». 
+
+![image](https://user-images.githubusercontent.com/113111026/193233066-32816c88-4fe9-4c79-b84c-071040e7d103.png)
+
+3.	Cliquez sur [Non]
+4.	Cliquez sur [Enregistrer]
+
+![image](https://user-images.githubusercontent.com/113111026/193233141-34c5d3e3-11a5-4a86-801a-cbd578c33acf.png)
+Le passage du participant est replanifié.  
+
 
 
