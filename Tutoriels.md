@@ -306,3 +306,154 @@ Vos listes de départs sont imprimées.
 ### 7.	Définir les progressions
 
 [BIENTOT DISPONIBLE]
+
+## C.	Spécificités de préparation de la compétition selon les disciplines 
+### 1.	SLALOM 
+####a.	Configuration de la compétition
+
+Pour les compétitions de slalom des informations spécifiques sont à vérifier et à renseigner : 
+
+![image](https://user-images.githubusercontent.com/113111026/193221965-f0ec5583-9cc0-4916-b2c0-2206598b6033.png)
+1.	Cliquez sur [Paramètre] 
+
+![image](https://user-images.githubusercontent.com/113111026/193222051-c5e2f139-7231-470e-9beb-5db959e2bd05.png)
+2.	Par défaut, il y a 18 portes de paramétrées. Vous pouvez modifier cette valeur. 
+
+![image](https://user-images.githubusercontent.com/113111026/193222593-383b7130-bf8f-4b08-8181-d9d9d60b26e0.png)
+3.	Cliquez sur la liste déroulante [Type de course], puis sélectionnez celui qui correspond à votre schéma de compétition. Ce choix va impacter la suite du paramétrage. 
+
+![image](https://user-images.githubusercontent.com/113111026/193222103-76b74e3f-f488-4c05-8c5f-c518caef39cf.png)
+Paramétrez la progression, c’est-à-dire les règles qui définissent le nombre de participants passant de la phase source à la phase cible. Pour en savoir plus, rendez-vous dans la partie [Définir les progressions](https://github.com/agilsport/competFFCK/wiki/Tutoriels/_edit#_D%C3%A9finir_les_progressions)
+3.	Définissez la phase source.
+4.	Définissez la phase cible
+5.	Définissez la progression
+6.	Définissez l’ordre
+7.	Définissez la clé
+8.	Définissez le sens 
+
+#### b)	Installation de TRAPS MANAGER (outil de gestion des pénalités) sur le PC de courses
+
+TRAPS est l’outil indispensable à télécharger pour gérer les pénalités pendant vos compétitions de slalom. Connecté à COMPET FFCK, celui-ci facilitera la gestion de course. 
+Pour télécharger cet outil, rendez-vous sur http://www.traps-ck.com/doku.php?id=applications  
+
+![image](https://user-images.githubusercontent.com/113111026/193223389-282e9fca-7a00-42ca-b1b0-ab7dfaf18fa6.png)
+Installez la version qui correspond à votre système d’exploitation. 
+
+_Remarque : _
+_Nous recommandons d’installer TRAPS MANAGER sur le PC_Pénalités. Le chronométrage quant à lui doit être effectué sur un autre PC (le PC_Chrono, qui est serveur). En effet, en cas de coupure de la liaison entre les PC, il sera plus compliqué de récupérer les impulsions du chrono que celles de TRAPS MANAGER. _
+
+![image](https://user-images.githubusercontent.com/113111026/193223778-f8a4f28a-b79e-4a70-91a5-1442deffad55.png)
+TRAPS MANAGER est installé sur le pc de course  
+
+#### c)	Installation de l’application TRAPS sur mobile
+Les téléphones mobiles avec l’application TRAPS, permettront aux juges de portes présents sur le bassin de notifier les pénalités. Les informations remontent ensuite dans le PC_Pénalités.
+Installez l’application en cliquant sur le lien de téléchargement suivant : http://www.traps-ck.com/traps-nolock.apk ou rendez-vous sur http://www.traps-ck.com/doku.php?id=applications et cliquez sur le lien : 
+
+![image](https://user-images.githubusercontent.com/113111026/193224531-8a1df467-513c-45a2-9249-37b6c09b5e4a.png)
+
+![image](https://user-images.githubusercontent.com/113111026/193224590-1d12ebab-69c2-4d50-9ebd-78626a86f98b.png)
+
+![image](https://user-images.githubusercontent.com/113111026/193224730-85685c2c-d043-45bb-9962-7a1a4bd53373.png)
+L’application TRAPS est installée sur le/les téléphones des juges de portes. 
+
+#### d)	Importer la liste des compétiteurs dans TRAPS MANAGER
+
+![image](https://user-images.githubusercontent.com/113111026/193224820-27e1a842-0cd5-4681-808c-795fe7f6771b.png)
+1.	Effectuez un clic droit sur votre compétition
+2.	Cliquez sur [Export PCE Course 1 phase 1]
+3.	Enregistrez le fichier PCE dans un dossier dans lequel vous pourrez facilement le retrouver
+
+![image](https://user-images.githubusercontent.com/113111026/193224888-8e462fb3-7633-42de-adf5-397decb5d244.png)
+4.	Cliquez sur la barre de tâches
+
+![image](https://user-images.githubusercontent.com/113111026/193224934-3e302dcd-9969-40ff-aa05-08e3e58412b5.png)
+5.	Cliquez sur [Charger liste de dossards avec fichier PCE]
+
+![image](https://user-images.githubusercontent.com/113111026/193224989-e45a1ca3-ac7f-4e1c-9e1b-aa0c791aa9ac.png)
+6.	Cliquez sur [remplacer]
+
+![image](https://user-images.githubusercontent.com/113111026/193225030-667ff1b6-8d82-4c2d-991f-002b522ca53d.png)
+7.	Sélectionnez votre fichier PCE
+8.	Cliquez sur [Ouvrir]
+
+![image](https://user-images.githubusercontent.com/113111026/193225070-25206b22-67b8-4776-b4b6-01f8e8a064af.png)
+9.	Votre liste des départs apparait dans l’ordre défini dans COMPET FFCK
+
+![image](https://user-images.githubusercontent.com/113111026/193225107-355bf447-14c5-44b9-a790-ef8897d44ec1.png)
+10.	Par défaut, les compétiteurs sont triés par ordre croissant de dossards. Attention à bien mettre dans l’ordre de passage défini dans COMPET FFCK. (Ex. Si l’ordre de passage est l’ordre inversé du classement issu de la manche de qualification, vous devrez le définir ici.) Pour cela, cliquez sur la liste déroulante [Ordonnés selon :]
+
+![image](https://user-images.githubusercontent.com/113111026/193225165-74bfdd20-4f3a-4c18-87b4-5806ad75fd2c.png)
+11.	Choisissez l’ordre [heure de départ]
+
+![image](https://user-images.githubusercontent.com/113111026/193225238-249ddd4b-f10c-4348-b5bd-2d5dd0ed8616.png)
+La liste des participants est importée dans TRAPS MANAGER  
+
+#### e)	Importer les dossards dans l’application mobile TRAPS
+Ouvrez l’application sur votre téléphone mobile. Celui-ci doit être connecté au même réseau que l’ordinateur de courses dans lequel est ouvert TRAPS MANAGER.
+
+![image](https://user-images.githubusercontent.com/113111026/193225371-d5e24742-45bd-480b-9aaa-eb575ca3af7b.png)
+1.	Cliquez sur le menu déroulant
+2.	Cliquez sur [Charger liste dossards]
+
+![image](https://user-images.githubusercontent.com/113111026/193225437-69347c35-17cf-42f6-a122-2f9f7f51c851.png)
+Les dossards sont importés dans l’application TRAPS
+
+#### f)	Définir les portes dans TRAPS  
+Vous allez devoir paramétrer le nombre de portes que vous avez disposées. Rendez-vous dans l’application TRAPS
+
+![image](https://user-images.githubusercontent.com/113111026/193225521-5f89fb1c-6caa-4e4c-b8a8-4f9a1b0f74b0.png)
+1.	Cliquez sur le menu déroulant
+2.	Cliquez sur [Pénalités]
+3.	Cochez [Envoyer les pénalités]
+4.	Cochez [Par wifi à TrapsManager] et [Détection automatique sur le réseau Traps Manager]
+5.	Cliquez sur [OK]
+6.	Cliquez sur le menu déroulant
+
+![image](https://user-images.githubusercontent.com/113111026/193225591-8a8d7fc3-cef9-43f2-a734-0364091f081a.png)
+7.	Cliquez sur [Définir portes]
+8.	Cochez les portes que vous souhaitez voir apparaitre, puis appuyez sur [ok] (Ex. les 5 premières portes)
+9.	Les portes correspondantes s’affichent sur votre écran
+
+_Remarque : _
+_S’il y a plusieurs juges de portes, chaque juge doit paramétrer les portes dont il a la responsabilité sur son mobile. Ainsi, un juge peut par exemple devoir paramétrer les portes 1 à 5, puis un au 6 à 10, et un autre 11 à 12. _ 
+
+![image](https://user-images.githubusercontent.com/113111026/193225822-62c66b5b-06fe-4fbb-bcac-cc87143e9d4d.png)
+Les portes sont paramétrées dans TRAPS. 
+
+#### g)	Lier COMPET FFCK à TRAPS MANAGER
+
+Dans un premier temps, si ce n’est pas déjà fait, vous devez configurer le périphérique Traps dans COMPET FFCK. Pour ça, commencez par télécharger le fichier suivant : 
+http://www.traps-ck.com/CompetFFCK/traps.lua et déposez le dans C:\competFFCK\device (répertoire par défaut de CompetFFCK)
+Lancez ensuite CompetFFCK.
+
+![image](https://user-images.githubusercontent.com/113111026/193226042-e9999ef0-3ea4-4276-91a5-dc787509d367.png)
+1.	Cliquez sur l’icône orange [Gestion des périphériques]
+
+![image](https://user-images.githubusercontent.com/113111026/193226097-dfc58c37-9961-4c24-b798-18aadc9fce21.png)
+2.	Cliquez sur [+ Ajouter]
+
+![image](https://user-images.githubusercontent.com/113111026/193226161-41267a76-09c6-42d8-bdaf-61c6230b1c5b.png)
+3.	Cliquez sur [Tous les Périphériques], puis [OK]
+
+![image](https://user-images.githubusercontent.com/113111026/193226214-841f18f5-489c-4313-8e10-e419a48371f2.png)
+4.	Cliquez sur [Serveur TRAPS (traps.lua)], puis [OK]
+
+![image](https://user-images.githubusercontent.com/113111026/193226256-7ba4a901-5bc9-4cbf-81fb-5c19ba7a583d.png)
+5.	Le serveur TRAPS est activé. 
+
+![image](https://user-images.githubusercontent.com/113111026/193226357-44ac596c-9c81-4be9-a622-e9c0743bf4d2.png)
+6.	Allez dans l’administration de votre compétition, puis [Programme], puis dans la page [Gestion des pénalités. Copiez l’adresse serveur TRAPS qui s’affiche en bas de votre écran.
+
+![image](https://user-images.githubusercontent.com/113111026/193226414-13b7c168-05e5-4721-b1d4-9daea567b320.png)
+7.	Cliquez sur [CompetFFCK]
+8.	Collez/Recopiez l’adresse serveur récupérée dans CompetFFCK
+9.	Activez la connexion à CompetFFCK.
+
+![image](https://user-images.githubusercontent.com/113111026/193226456-f094930c-c5b6-49c8-bece-0b63b105f7b0.png)
+10.	CompetFFCK est lié à TRAPS Manager lorsque ce message apparait en haut à droite de votre interface TRAPS Manager.
+
+![image](https://user-images.githubusercontent.com/113111026/193226585-63136d49-ed7d-46f7-baf1-1390ea424579.png)
+TRAPS Manager est lié à Compet FFCK. Le logiciel est prêt à transmettre les pénalités à CompetFFCK. 
+
+
+
