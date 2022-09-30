@@ -233,7 +233,7 @@ Afin de prévoir d’éventuelles inscriptions de dernière minute, vous pouvez 
 1.	Dans la ligne d’épreuve, dans la colonne [Décalage], choisissez le nombre de décalage que vous souhaitez créer. Automatiquement, le même décalage sera effectué pour les épreuves ultérieures. Dans notre exemple, un écart de 2 dossards a été configuré pour chaque épreuve. Ce qui signifie, que 2 concurrents imprévues peuvent rejoindre chaque épreuve. (ex. En C1H, nous pourrons attribuer les dossards 21 et 22.)
 2.	Enregistrez les modifications.
 
-**d)	Supprimer un dossard **
+#### d)	Supprimer un dossard 
 
 Il arrive que des dossards soient manquants lors de compétitions. Dans ce cas, le logiciel permet de les supprimer pour qu’ils ne soient pas attribués.
 
