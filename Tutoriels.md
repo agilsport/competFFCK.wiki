@@ -13,7 +13,6 @@ Cliquez sur le lien de téléchargement du logiciel disponible sur le site agil.
  
 Remarques : 
 -	Sous Windows, la version du système d’exploitation doit être au minimum Windows 7.                       
--	Sous Mac, la version du système d’exploitation doit être au minimum [……]
 -	Votre ordinateur doit avoir à minima les caractéristiques suivantes : 4 GO de mémoire vive, 2GO d’espace de stockage disponible. 
  
  
