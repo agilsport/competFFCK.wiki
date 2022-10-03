@@ -212,10 +212,6 @@ Par défaut, le logiciel fait apparaitre les épreuves dans l’ordre défini da
 ![image](https://user-images.githubusercontent.com/113111026/193076173-f9134285-096d-4fdd-81f1-b354f01d2e2f.png)
 L’ordre des épreuves est établi pour l'attribution des dossards. 
 
-_Remarque : _
-_L’ordre d’attribution des dossards est établi. Cela ne signifie pas que vous avez modifié_
-_l’ordre des épreuves. Pour cela, rendez-vous dans le tutoriel [Changer l'ordre des épreuves]_
-
 #### b)	Attribuer les numéros de dossards 
 
 ![image](https://user-images.githubusercontent.com/113111026/193076319-b889326a-5e1b-433a-96d6-7b6f59799557.png)
