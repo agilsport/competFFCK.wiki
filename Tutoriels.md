@@ -319,6 +319,7 @@ C’est ici que vous allez définir les progressions.
 ![image](https://user-images.githubusercontent.com/113111026/194854194-2648098a-cf2a-426b-a004-22b09dc9abb0.png)
 
 **Exemple 1. **
+
 J’organise une compétition de slalom et souhaite l’organisation suivante pour les K1H Séniors. Ils sont 20 au départ. 
 Je souhaite deux manches et faire le classement en fonction du meilleur chrono des deux phases. Je choisis le TYPE B (1 ou 2 manches de qualification, la meilleure des 2).
 
@@ -328,6 +329,7 @@ Je souhaite deux manches et faire le classement en fonction du meilleur chrono d
 2.	L’ordre des départs de la Q2 sera établi dans l’ordre croissant (asc) des dossards (dos)
 
 **Exemple 2. ** 
+
 Je souhaite une manche de qualification, puis une finale. Je choisis le TYPE A [1 manche de qualification et 1 manche finale]
 
 ![image](https://user-images.githubusercontent.com/113111026/194854361-0a92d24f-b87d-4ca7-90f7-011a2c3fc7a2.png)
