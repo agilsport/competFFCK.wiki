@@ -1,5 +1,4 @@
 Bienvenue sur le wiki de Compet FFCK ! 
-![image](https://user-images.githubusercontent.com/113111026/194850237-d83acc8e-bc87-44aa-8f5f-6a5ade6eb2da.png)
 
 
 # TUTORIELS COMPET FFCK 📜
@@ -50,3 +49,5 @@ Dans cette partie, vous verrez également comment optimiser l'affichage pour une
 
 * ### [Un participant est en retard mais je souhaite quand même le faire participer. Comment le replanifier ?](https://github.com/agilsport/competFFCK/wiki/Tutoriels#un-participant-est-en-retard-mais-je-souhaite-quand-m%C3%AAme-le-faire-participer-comment-le-replanifier-)
 
+* ### [Je souhaite changer le nombre de sélectionnés pour ma phase cible (ex. finale A) après que la phase source (phase de qualification) se soit déroulée. Comment faire ?
+](https://github.com/agilsport/competFFCK/wiki/Tutoriels#je-souhaite-changer-le-nombre-de-s%C3%A9lectionn%C3%A9s-pour-ma-phase-cible-ex-finale-a-apr%C3%A8s-que-la-phase-source-phase-de-qualification-se-soit-d%C3%A9roul%C3%A9e-comment-faire-)
