@@ -8,7 +8,7 @@ Vous retrouverez dans ce guide tutoriel les informations nécessaires pour **pre
 
 Cliquez sur le lien de téléchargement du logiciel disponible sur le site agil.fr : 
 * Version Windows : [https://www.agil.fr/competFFCK ](https://www.agil.fr/competFFCK )  
-* Version Mac :  
+ 
 ![image](https://user-images.githubusercontent.com/113111026/189613818-2b3fcf7a-cca8-45b8-be81-d8d981879586.png)
  
 Remarques : 
