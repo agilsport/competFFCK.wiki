@@ -12,28 +12,28 @@ Vous retrouverez dans ce guide tutoriel les informations nécessaires pour **pre
 Cliquez [ICI](https://github.com/agilsport/competFFCK/wiki/Tutoriels#at%C3%A9l%C3%A9charger-le-logiciel-ffck-compet-sur-vos-pc-de-course) pour voir comment installer le logiciel.
 
 ## Préparer sa compétition
-### [Mettre à jour compet FFCK](https://github.com/agilsport/competFFCK/wiki/Tutoriels#1mettre-%C3%A0-jour-compet-ffck)
-### [Synchroniser le serveur FFCK](https://github.com/agilsport/competFFCK/wiki/Tutoriels#2synchroniser-le-serveur-ffck)
-### [Importer une course inscrite au calendrier national](https://github.com/agilsport/competFFCK/wiki/Tutoriels#3-importer-une-course-inscrite-au-calendrier-national)
-### [Configuration de la compétition](https://github.com/agilsport/competFFCK/wiki/Tutoriels#4configuration-de-la-comp%C3%A9tition)
-### [Gérer les inscriptions des participants](https://github.com/agilsport/competFFCK/wiki/Tutoriels#5-g%C3%A9rer-les-inscriptions-des-participants)
-### [Gérer les inscriptions des officiels](https://github.com/agilsport/competFFCK/wiki/Tutoriels#6g%C3%A9rer-les-inscriptions-des-officiels)
-### [Gérer les dossards](https://github.com/agilsport/competFFCK/wiki/Tutoriels#7g%C3%A9rer-les-dossards)
-### [Editer le programme de la compétition](https://github.com/agilsport/competFFCK/wiki/Tutoriels#8editer-le-programme-de-la-comp%C3%A9tition)
-### [Installer les périphériques](https://github.com/agilsport/competFFCK/wiki/Tutoriels#9installer-des-p%C3%A9riph%C3%A9riques)
-### [Définir les progressions](https://github.com/agilsport/competFFCK/wiki/Tutoriels#10d%C3%A9finir-les-progressions)
+* ### [Mettre à jour compet FFCK](https://github.com/agilsport/competFFCK/wiki/Tutoriels#1mettre-%C3%A0-jour-compet-ffck)
+* ### [Synchroniser le serveur FFCK](https://github.com/agilsport/competFFCK/wiki/Tutoriels#2synchroniser-le-serveur-ffck)
+* ### [Importer une course inscrite au calendrier national](https://github.com/agilsport/competFFCK/wiki/Tutoriels#3-importer-une-course-inscrite-au-calendrier-national)
+* ### [Configuration de la compétition](https://github.com/agilsport/competFFCK/wiki/Tutoriels#4configuration-de-la-comp%C3%A9tition)
+* ### [Gérer les inscriptions des participants](https://github.com/agilsport/competFFCK/wiki/Tutoriels#5-g%C3%A9rer-les-inscriptions-des-participants)
+* ### [Gérer les inscriptions des officiels](https://github.com/agilsport/competFFCK/wiki/Tutoriels#6g%C3%A9rer-les-inscriptions-des-officiels)
+* ### [Gérer les dossards](https://github.com/agilsport/competFFCK/wiki/Tutoriels#7g%C3%A9rer-les-dossards)
+* ### [Editer le programme de la compétition](https://github.com/agilsport/competFFCK/wiki/Tutoriels#8editer-le-programme-de-la-comp%C3%A9tition)
+* ### [Installer les périphériques](https://github.com/agilsport/competFFCK/wiki/Tutoriels#9installer-des-p%C3%A9riph%C3%A9riques)
+* ### [Définir les progressions](https://github.com/agilsport/competFFCK/wiki/Tutoriels#10d%C3%A9finir-les-progressions)
 
 ## Spécificités de préparation de la compétition selon les disciplines
 
-### [Slalom](https://github.com/agilsport/competFFCK/wiki/Tutoriels#1slalom) notamment le paramétrage de Traps et Traps Manager
+* ### [Slalom](https://github.com/agilsport/competFFCK/wiki/Tutoriels#1slalom) notamment le paramétrage de Traps et Traps Manager
 
 # Pendant la compétition🛶
 ## Gestion des horaires
 ## Gestion du chronométrage
 ## Diffuser en live avec l'outil LiveResult
-### [Diffuser en live en réseau local](https://github.com/agilsport/competFFCK/wiki/Tutoriels#1diffuser-en-live-en-r%C3%A9seau-local)🖧
+* ### [Diffuser en live en réseau local](https://github.com/agilsport/competFFCK/wiki/Tutoriels#1diffuser-en-live-en-r%C3%A9seau-local)🖧
 Dans cette partie, vous verrez également comment optimiser l'affichage pour une [diffusion sur écran géant](https://github.com/agilsport/competFFCK/wiki/Tutoriels#epour-aller-plus-loin---cr%C3%A9er-un-affichage-dynamique-sur-grand-%C3%A9cran).🖥️
-### [Diffuser en live sur internet](https://github.com/agilsport/competFFCK/wiki/Tutoriels#2diffuser-en-live-sur-internet)🌐
+* ### [Diffuser en live sur internet](https://github.com/agilsport/competFFCK/wiki/Tutoriels#2diffuser-en-live-sur-internet)🌐
 ## Imprimer les résultats et les listes de départ des phases suivantes
 ## Spécificités selon les disciplines
 
