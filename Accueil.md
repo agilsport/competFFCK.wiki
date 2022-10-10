@@ -1,4 +1,6 @@
 Bienvenue sur le wiki de Compet FFCK ! 
+![image](https://user-images.githubusercontent.com/113111026/194850237-d83acc8e-bc87-44aa-8f5f-6a5ade6eb2da.png)
+
 
 # TUTORIELS COMPET FFCK 📜
 # Introduction 
