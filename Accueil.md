@@ -30,5 +30,18 @@ Vous retrouverez dans ce guide tutoriel les informations nécessaires pour **pre
 ## [Gestion du chronométrage](https://github.com/agilsport/competFFCK/wiki/Tutoriels#bgestion-du-chronom%C3%A9trage)
 ## [Diffuser en live avec l'outil LiveResult](https://github.com/agilsport/competFFCK/wiki/Tutoriels#c-diffuser-en-live-avec-loutil-liveresult)
 ### [Diffuser en live en réseau local](https://github.com/agilsport/competFFCK/wiki/Tutoriels#1diffuser-en-live-en-r%C3%A9seau-local)
-Dans cette partie, vous verrez également comment optimiser l'affichage pour une diffusion sur écran géant. 
+Dans cette partie, vous verrez également comment optimiser l'affichage pour une [diffusion sur écran géant](https://github.com/agilsport/competFFCK/wiki/Tutoriels#epour-aller-plus-loin---cr%C3%A9er-un-affichage-dynamique-sur-grand-%C3%A9cran). 
 ### [Diffuser en live sur internet](https://github.com/agilsport/competFFCK/wiki/Tutoriels#1diffuser-en-live-en-r%C3%A9seau-local)
+### [Imprimer les résultats et les listes de départ des phases suivantes](https://github.com/agilsport/competFFCK/wiki/Tutoriels#dimprimer-les-r%C3%A9sultats-et-les-listes-de-d%C3%A9parts-des-phases-suivantes)
+### [Spécificités selon les disciplines](https://github.com/agilsport/competFFCK/wiki/Tutoriels#esp%C3%A9cificit%C3%A9s-pendant-la-comp%C3%A9tition-selon-les-disciplines)
+
+# Préparer le matériel
+
+# FAQ 
+
+### [Mon licencié n'est pas encore inscrit. Comment faire pour l'importer dans mon fichier compétition ?](https://github.com/agilsport/competFFCK/wiki/Tutoriels#ivprobl%C3%A8mes-concrets-faq)
+
+### [Je souhaite ajouter un participant qui n’est pas dans la base de données fédérale (exemple : étrangers invités sur la compétition), comment faire ?](https://github.com/agilsport/competFFCK/wiki/Tutoriels#je-souhaite-ajouter-un-participant-qui-nest-pas-dans-la-base-de-donn%C3%A9es-f%C3%A9d%C3%A9rale-exemple--%C3%A9trangers-invit%C3%A9s-sur-la-comp%C3%A9tition-comment-faire-)
+
+### [Un participant est en retard mais je souhaite quand même le faire participer. Comment le replanifier ?](https://github.com/agilsport/competFFCK/wiki/Tutoriels#un-participant-est-en-retard-mais-je-souhaite-quand-m%C3%AAme-le-faire-participer-comment-le-replanifier-)
+
