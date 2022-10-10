@@ -5,7 +5,7 @@ Bienvenue sur le wiki de Compet FFCK !
 
 Vous retrouverez dans ce guide tutoriel les informations nécessaires pour **prendre en main l’outil COMPET FFCK**. Le document met en avant **les manipulations générales** (indépendantes de la discipline liée à la compétition), puis met à disposition à la fin de chaque partie **des spécificités liées à chaque discipline.** Nous vous invitons à vous rendre dans ces sous-parties selon la discipline pour laquelle vous administrez la compétition. En fin de document, vous retrouverez **des problèmes concrets rencontrés par les utilisateurs de l’outil sous forme de Foire aux questions (FAQ).** Celle-ci sera alimentée régulièrement selon vos remontées. **Nous sollicitons donc votre participation pour maximiser l’exhaustivité de ce document.**
 
-# Avant la compétition
+# Avant la compétition ⚙️
 
 ## [Télécharger CompetFFCK](https://github.com/agilsport/competFFCK/wiki/Tutoriels#at%C3%A9l%C3%A9charger-le-logiciel-ffck-compet-sur-vos-pc-de-course)
 
@@ -25,23 +25,23 @@ Vous retrouverez dans ce guide tutoriel les informations nécessaires pour **pre
 
 ### [Slalom](https://github.com/agilsport/competFFCK/wiki/Tutoriels#1slalom) notamment le paramétrage de Traps et Traps Manager
 
-# Pendant la compétition
+# Pendant la compétition🛶
 ## [Gestion des horaires](https://github.com/agilsport/competFFCK/wiki/Tutoriels#agestion-des-horaires)
 ## [Gestion du chronométrage](https://github.com/agilsport/competFFCK/wiki/Tutoriels#bgestion-du-chronom%C3%A9trage)
 ## [Diffuser en live avec l'outil LiveResult](https://github.com/agilsport/competFFCK/wiki/Tutoriels#c-diffuser-en-live-avec-loutil-liveresult)
-### [Diffuser en live en réseau local](https://github.com/agilsport/competFFCK/wiki/Tutoriels#1diffuser-en-live-en-r%C3%A9seau-local)
-Dans cette partie, vous verrez également comment optimiser l'affichage pour une [diffusion sur écran géant](https://github.com/agilsport/competFFCK/wiki/Tutoriels#epour-aller-plus-loin---cr%C3%A9er-un-affichage-dynamique-sur-grand-%C3%A9cran). 
-### [Diffuser en live sur internet](https://github.com/agilsport/competFFCK/wiki/Tutoriels#1diffuser-en-live-en-r%C3%A9seau-local)
+### [Diffuser en live en réseau local](https://github.com/agilsport/competFFCK/wiki/Tutoriels#1diffuser-en-live-en-r%C3%A9seau-local)🖧
+Dans cette partie, vous verrez également comment optimiser l'affichage pour une [diffusion sur écran géant](https://github.com/agilsport/competFFCK/wiki/Tutoriels#epour-aller-plus-loin---cr%C3%A9er-un-affichage-dynamique-sur-grand-%C3%A9cran).🖥️
+### [Diffuser en live sur internet](https://github.com/agilsport/competFFCK/wiki/Tutoriels#2diffuser-en-live-sur-internet)🌐
 ### [Imprimer les résultats et les listes de départ des phases suivantes](https://github.com/agilsport/competFFCK/wiki/Tutoriels#dimprimer-les-r%C3%A9sultats-et-les-listes-de-d%C3%A9parts-des-phases-suivantes)
 ### [Spécificités selon les disciplines](https://github.com/agilsport/competFFCK/wiki/Tutoriels#esp%C3%A9cificit%C3%A9s-pendant-la-comp%C3%A9tition-selon-les-disciplines)
 
-# Préparer le matériel
+# Préparer le matériel 💻
 
-# FAQ 
+# FAQ 🙋
 
-### [Mon licencié n'est pas encore inscrit. Comment faire pour l'importer dans mon fichier compétition ?](https://github.com/agilsport/competFFCK/wiki/Tutoriels#ivprobl%C3%A8mes-concrets-faq)
+* ### [Mon licencié n'est pas encore inscrit. Comment faire pour l'importer dans mon fichier compétition ?](https://github.com/agilsport/competFFCK/wiki/Tutoriels#ivprobl%C3%A8mes-concrets-faq)
 
-### [Je souhaite ajouter un participant qui n’est pas dans la base de données fédérale (exemple : étrangers invités sur la compétition), comment faire ?](https://github.com/agilsport/competFFCK/wiki/Tutoriels#je-souhaite-ajouter-un-participant-qui-nest-pas-dans-la-base-de-donn%C3%A9es-f%C3%A9d%C3%A9rale-exemple--%C3%A9trangers-invit%C3%A9s-sur-la-comp%C3%A9tition-comment-faire-)
+* ### [Je souhaite ajouter un participant qui n’est pas dans la base de données fédérale (exemple : étrangers invités sur la compétition), comment faire ?](https://github.com/agilsport/competFFCK/wiki/Tutoriels#je-souhaite-ajouter-un-participant-qui-nest-pas-dans-la-base-de-donn%C3%A9es-f%C3%A9d%C3%A9rale-exemple--%C3%A9trangers-invit%C3%A9s-sur-la-comp%C3%A9tition-comment-faire-)
 
-### [Un participant est en retard mais je souhaite quand même le faire participer. Comment le replanifier ?](https://github.com/agilsport/competFFCK/wiki/Tutoriels#un-participant-est-en-retard-mais-je-souhaite-quand-m%C3%AAme-le-faire-participer-comment-le-replanifier-)
+* ### [Un participant est en retard mais je souhaite quand même le faire participer. Comment le replanifier ?](https://github.com/agilsport/competFFCK/wiki/Tutoriels#un-participant-est-en-retard-mais-je-souhaite-quand-m%C3%AAme-le-faire-participer-comment-le-replanifier-)
 
