@@ -7,7 +7,8 @@ Vous retrouverez dans ce guide tutoriel les informations nécessaires pour **pre
 
 # Avant la compétition ⚙️
 
-## [Télécharger CompetFFCK](https://github.com/agilsport/competFFCK/wiki/Tutoriels#at%C3%A9l%C3%A9charger-le-logiciel-ffck-compet-sur-vos-pc-de-course)
+## Télécharger Compet FFCK
+Cliquez [ICI](https://github.com/agilsport/competFFCK/wiki/Tutoriels#at%C3%A9l%C3%A9charger-le-logiciel-ffck-compet-sur-vos-pc-de-course) pour voir comment installer le logiciel.
 
 ## [Préparer sa compétition](https://github.com/agilsport/competFFCK/wiki/Tutoriels#bpr%C3%A9parer-sa-comp%C3%A9tition)
 ### [Mettre à jour compet FFCK](https://github.com/agilsport/competFFCK/wiki/Tutoriels#1mettre-%C3%A0-jour-compet-ffck)
@@ -26,9 +27,9 @@ Vous retrouverez dans ce guide tutoriel les informations nécessaires pour **pre
 ### [Slalom](https://github.com/agilsport/competFFCK/wiki/Tutoriels#1slalom) notamment le paramétrage de Traps et Traps Manager
 
 # Pendant la compétition🛶
-## [Gestion des horaires](https://github.com/agilsport/competFFCK/wiki/Tutoriels#agestion-des-horaires)
-## [Gestion du chronométrage](https://github.com/agilsport/competFFCK/wiki/Tutoriels#bgestion-du-chronom%C3%A9trage)
-## [Diffuser en live avec l'outil LiveResult](https://github.com/agilsport/competFFCK/wiki/Tutoriels#c-diffuser-en-live-avec-loutil-liveresult)
+## Gestion des horaires
+## Gestion du chronométrage
+## Diffuser en live avec l'outil LiveResult
 ### [Diffuser en live en réseau local](https://github.com/agilsport/competFFCK/wiki/Tutoriels#1diffuser-en-live-en-r%C3%A9seau-local)🖧
 Dans cette partie, vous verrez également comment optimiser l'affichage pour une [diffusion sur écran géant](https://github.com/agilsport/competFFCK/wiki/Tutoriels#epour-aller-plus-loin---cr%C3%A9er-un-affichage-dynamique-sur-grand-%C3%A9cran).🖥️
 ### [Diffuser en live sur internet](https://github.com/agilsport/competFFCK/wiki/Tutoriels#2diffuser-en-live-sur-internet)🌐
