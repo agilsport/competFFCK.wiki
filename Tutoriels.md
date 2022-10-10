@@ -717,5 +717,24 @@ _Attention à ne pas mettre à jour la liste des inscrits après avoir ajouté c
 ![image](https://user-images.githubusercontent.com/113111026/193233141-34c5d3e3-11a5-4a86-801a-cbd578c33acf.png)
 Le passage du participant est replanifié.  
 
+### Je souhaite changer le nombre de sélectionnés pour ma phase cible (ex. finale A) après que la phase source (phase de qualification) se soit déroulée. Comment faire ? 
 
+Vous pouvez modifier le paramétrage des progressions, même après que vos phases de qualifications se soient déroulées. 
+Dans mon exemple, 20 participants ont pris le départ en phase de qualification,  puis 5 se sont qualifiés pour la finale.
 
+![image](https://user-images.githubusercontent.com/113111026/194850909-e1bbd829-e997-44f8-aac0-efa48d6092ad.png)
+
+Je souhaite finalement en sélectionner 8 pour la finale : 
+Pour cela, rendez-vous dans le paramétrage de votre compétition : 
+![image](https://user-images.githubusercontent.com/113111026/194850940-e1964730-5d1c-40be-af5b-f7959b471b73.png)
+1.	Cliquez sur [Paramètre]
+![image](https://user-images.githubusercontent.com/113111026/194850962-c8e09563-7487-4dc8-ab4c-3c57180728e4.png)
+2.	Remplacez la valeur 5 par 8 (8 compétiteurs sélectionnés en finale) 
+3.	Cliquez sur [Enregistrer]
+![image](https://user-images.githubusercontent.com/113111026/194850988-96da1856-763a-4074-a66d-28d26114539b.png)
+4.	Cliquez droit sur la phase source de votre épreuve dont vous souhaitez modifier le nombre de sélectionnés. 
+5.	Cliquez sur [Re-passage en Officiel des Epreuves Sélectionnées]
+6.	Rafraichissez et enregistrer les modifications. 
+![image](https://user-images.githubusercontent.com/113111026/194851028-367728ed-b317-4fcd-8409-ec12c5acc52e.png)
+![image](https://user-images.githubusercontent.com/113111026/194851070-32f7f5b2-8dc9-4998-8f9e-24edbeb1fc5d.png)
+Vous avez désormais 8 compétiteurs sélectionnés en finale. 
