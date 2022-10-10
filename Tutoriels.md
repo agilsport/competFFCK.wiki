@@ -300,7 +300,58 @@ Vos listes de départs sont imprimées.
 
 ### 10.	Définir les progressions
 
-[BIENTOT DISPONIBLE]
+Dans le paramétrage des compétitions dans CompetFFCK, vous devez configurer les progressions. Cette configuration se traduit par une définition de la structuration des manches de votre compétition. Pour définir les progressions, voici comment procéder :
+
+#### a)	Choisir le bon type de compétition 
+
+![image](https://user-images.githubusercontent.com/113111026/194853608-d14eb4c7-fe41-47cf-bc35-44b98582493d.png)
+1.	Sélectionnez votre compétition
+2.	Cliquez sur [Paramètre]
+C’est ici que vous allez définir les progressions. 
+
+![image](https://user-images.githubusercontent.com/113111026/194853733-1202dbe4-1a3e-4513-8e48-dce953d9a95b.png)
+3.	Des types de compétitions sont pré-paramétrés selon la discipline de votre compétition. Ce choix va impacter toute la structure de votre compétition par la suite. Choisissez le modèle qui convient le mieux.
+
+#### b)	Paramétrage des progressions
+
+![image](https://user-images.githubusercontent.com/113111026/194853896-3cf0796e-fc6a-4248-bb3a-9036cea52ce5.png)
+
+![image](https://user-images.githubusercontent.com/113111026/194854194-2648098a-cf2a-426b-a004-22b09dc9abb0.png)
+
+**Exemple 1. **
+J’organise une compétition de slalom et souhaite l’organisation suivante pour les K1H Séniors. Ils sont 20 au départ. 
+Je souhaite deux manches et faire le classement en fonction du meilleur chrono des deux phases. Je choisis le TYPE B (1 ou 2 manches de qualification, la meilleure des 2).
+
+![image](https://user-images.githubusercontent.com/113111026/194854284-5d6eadb4-3d38-40da-99f8-0efd199ae4c6.png)
+
+1.	Sur les 20 au départ, tous (*) participent à la deuxième manche (Q2)
+2.	L’ordre des départs de la Q2 sera établi dans l’ordre croissant (asc) des dossards (dos)
+
+**Exemple 2. ** 
+Je souhaite une manche de qualification, puis une finale. Je choisis le TYPE A [1 manche de qualification et 1 manche finale]
+
+![image](https://user-images.githubusercontent.com/113111026/194854361-0a92d24f-b87d-4ca7-90f7-011a2c3fc7a2.png)
+1.	Sur les 20 au départ en manche de qualification (Q), 10 se qualifient en finale (F). Les autres sont éliminés.
+2.	L’ordre des départs de la finale (F) sera établi dans l’ordre décroissant (desc) du classement (clt) de la manche de qualification (le dernier qualifié passe en premier).
+
+**Exemple 3.** 
+
+Je souhaite une manche de qualification, puis une finale. Je choisis le TYPE A [1 manche de qualification et 1 manche finale]
+![image](https://user-images.githubusercontent.com/113111026/194854541-1062255c-330e-436a-a22c-65647518b745.png)
+1.	Sur les 20 au départ en manche de qualification (Q), 8 se qualifient en finale A, le reste (12) en finale B. 
+2.	L’ordre des départs de la finale (F) sera établi dans l’ordre décroissant (desc) du classement (clt) de la manche de qualification (le dernier qualifié passe en premier).
+
+**Exemple 4. **
+
+Je souhaite une manche de qualification 1, une manche de qualification 2, une demi-finale et une finale. Je choisis donc le TYPE C [2 manches de qualification, 1 manche de 1/2 finale et 1 manche de finale] :
+![image](https://user-images.githubusercontent.com/113111026/194854639-4698e085-12ac-47fa-a5a0-6da0d03b5d67.png)
+1.	Sur les 20 au départ en phase de qualification (Q1), Il y en a 5 qui se qualifient directement pour la demi-finale (DF).
+2.	Le reste (15), passent par la une seconde phase de qualification (Q2) 
+3.	Sur les 15 de la Q2, 5 se qualifient en demi-finale (DF), les autres sont éliminés
+4.	Sur les 10 participants à la DF (5+5), 6 se qualifient pour la finale (F), les autres sont éliminés
+5.	L’ordre de départ des DF est le suivant : ceux qui sont passés par la phase Q2 passeront avant ceux qui se sont qualifiés directement en DF dès la Q1. 
+6.	Les ordres de départs de la DF et la F seront par établis à partir du classement inversé (le dernier passe en premier) des Q1, Q2 et DF. L’ordre de départ de la Q2 sera établi dans l’ordre des dossards (exemple. Dossard 2, puis 4, puis 5, 8, 9,12,…). 
+
 
 ## C.	Spécificités de préparation de la compétition selon les disciplines 
 ### 1.	SLALOM 
