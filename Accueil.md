@@ -33,8 +33,8 @@ Cliquez [ICI](https://github.com/agilsport/competFFCK/wiki/Tutoriels#at%C3%A9l%C
 ### [Diffuser en live en réseau local](https://github.com/agilsport/competFFCK/wiki/Tutoriels#1diffuser-en-live-en-r%C3%A9seau-local)🖧
 Dans cette partie, vous verrez également comment optimiser l'affichage pour une [diffusion sur écran géant](https://github.com/agilsport/competFFCK/wiki/Tutoriels#epour-aller-plus-loin---cr%C3%A9er-un-affichage-dynamique-sur-grand-%C3%A9cran).🖥️
 ### [Diffuser en live sur internet](https://github.com/agilsport/competFFCK/wiki/Tutoriels#2diffuser-en-live-sur-internet)🌐
-### [Imprimer les résultats et les listes de départ des phases suivantes](https://github.com/agilsport/competFFCK/wiki/Tutoriels#dimprimer-les-r%C3%A9sultats-et-les-listes-de-d%C3%A9parts-des-phases-suivantes)
-### [Spécificités selon les disciplines](https://github.com/agilsport/competFFCK/wiki/Tutoriels#esp%C3%A9cificit%C3%A9s-pendant-la-comp%C3%A9tition-selon-les-disciplines)
+## Imprimer les résultats et les listes de départ des phases suivantes
+## Spécificités selon les disciplines
 
 # Préparer le matériel 💻
 
