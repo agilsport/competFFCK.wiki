@@ -10,7 +10,7 @@ Vous retrouverez dans ce guide tutoriel les informations nécessaires pour **pre
 ## Télécharger Compet FFCK
 Cliquez [ICI](https://github.com/agilsport/competFFCK/wiki/Tutoriels#at%C3%A9l%C3%A9charger-le-logiciel-ffck-compet-sur-vos-pc-de-course) pour voir comment installer le logiciel.
 
-## [Préparer sa compétition](https://github.com/agilsport/competFFCK/wiki/Tutoriels#bpr%C3%A9parer-sa-comp%C3%A9tition)
+## Préparer sa compétition
 ### [Mettre à jour compet FFCK](https://github.com/agilsport/competFFCK/wiki/Tutoriels#1mettre-%C3%A0-jour-compet-ffck)
 ### [Synchroniser le serveur FFCK](https://github.com/agilsport/competFFCK/wiki/Tutoriels#2synchroniser-le-serveur-ffck)
 ### [Importer une course inscrite au calendrier national](https://github.com/agilsport/competFFCK/wiki/Tutoriels#3-importer-une-course-inscrite-au-calendrier-national)
@@ -37,6 +37,8 @@ Dans cette partie, vous verrez également comment optimiser l'affichage pour une
 ### [Spécificités selon les disciplines](https://github.com/agilsport/competFFCK/wiki/Tutoriels#esp%C3%A9cificit%C3%A9s-pendant-la-comp%C3%A9tition-selon-les-disciplines)
 
 # Préparer le matériel 💻
+
+***
 
 # FAQ 🙋
 
