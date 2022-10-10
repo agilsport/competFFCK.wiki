@@ -177,7 +177,7 @@ Cliquez sur [+ Licencié]
 ![image](https://user-images.githubusercontent.com/113111026/193074304-3251f2bd-a37c-44bf-98a0-94a672e21d37.png)
 Le licencié est inscrit à la compétition. 
 
-### 3.	Gérer les inscriptions des officiels
+### 6.	Gérer les inscriptions des officiels
 Au minimum, veuillez renseigner les Juges Arbitres et le gestionnaire de courses qui apparaitront sur les feuilles de résultats.
  
 ![image](https://user-images.githubusercontent.com/113111026/193074407-62721f91-a4a3-41fd-97d2-4afa3771552a.png)
@@ -194,7 +194,7 @@ Les officiels de la compétition sont inscrits et apparaitront automatiquement s
 _Remarque : _
 _Nous recommandons fortement d’établir une liste exhaustive des officiels afin de pouvoir les tenir au courant des évolutions et des formations sur COMPET FFCK. _
 
-### 4.	Gérer les dossards
+### 7.	Gérer les dossards
 #### a)	Vérifier l’ordre des épreuves
 
 Par défaut, le logiciel fait apparaitre les épreuves dans l’ordre défini dans le règlement. Vous pouvez cependant le modifier manuellement dans le logiciel. Définir l’ordre des épreuves est important car il défini l’ordre d’attribution des dossards.  
@@ -253,7 +253,7 @@ Vous pouvez obtenir la liste des participants qui « doublent » ou « triplent 
 ![image](https://user-images.githubusercontent.com/113111026/193077942-f39d440c-7315-4304-98d1-a635d265bd42.png)
 Vous pouvez adapter votre programme pour que les participants puissent doubler ou tripler ou statuer sur la suppression d’inscriptions. 
 
-### 5.	Editer le programme de la compétition
+### 8.	Editer le programme de la compétition
 
 Vérifiez tout d’abord que l’ordre des épreuves est correct (Voir : [Vérifier l’ordre des épreuves](https://github.com/agilsport/competFFCK/wiki/Tutoriels/_edit#_V%C3%A9rifier_l%E2%80%99ordre_des)). 
 
@@ -293,12 +293,12 @@ Les horaires de départs sont définis.
 ![image](https://user-images.githubusercontent.com/113111026/193078370-4013ae6a-c747-4aaa-93b9-f39ec1a99099.png)
 Vos listes de départs sont imprimées.  
 
-### 6.	Installer des périphériques
+### 9.	Installer des périphériques
 #### a)	Installer un chronomètre 
 
 [BIENTOT DISPONIBLE]
 
-### 7.	Définir les progressions
+### 10.	Définir les progressions
 
 [BIENTOT DISPONIBLE]
 
