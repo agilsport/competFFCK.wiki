@@ -1,5 +1,6 @@
 Bienvenue sur le wiki de Compet FFCK ! 
 
+<!-- HTML CODE-->
 &lt;div class="dropdown"&gt;
  &lt;button class="boutonmenuprincipal"&gt;Menu Principal&lt;/button&gt;
 
