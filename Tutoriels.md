@@ -343,7 +343,7 @@ Je souhaite une manche de qualification, puis une finale. Je choisis le TYPE A [
 1.	Sur les 20 au départ en manche de qualification (Q), 8 se qualifient en finale A, le reste (12) en finale B. 
 2.	L’ordre des départs de la finale (F) sera établi dans l’ordre décroissant (desc) du classement (clt) de la manche de qualification (le dernier qualifié passe en premier).
 
-**Exemple 4. **
+**Exemple 4.**
 
 Je souhaite une manche de qualification 1, une manche de qualification 2, une demi-finale et une finale. Je choisis donc le TYPE C [2 manches de qualification, 1 manche de 1/2 finale et 1 manche de finale] :
 ![image](https://user-images.githubusercontent.com/113111026/194854639-4698e085-12ac-47fa-a5a0-6da0d03b5d67.png)
