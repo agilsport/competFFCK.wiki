@@ -6,6 +6,8 @@ Bienvenue sur le wiki de Compet FFCK !
 
 Vous retrouverez dans ce guide tutoriel les informations nécessaires pour **prendre en main l’outil COMPET FFCK**. Le document met en avant **les manipulations générales** (indépendantes de la discipline liée à la compétition), puis met à disposition à la fin de chaque partie **des spécificités liées à chaque discipline.** Nous vous invitons à vous rendre dans ces sous-parties selon la discipline pour laquelle vous administrez la compétition. En fin de document, vous retrouverez **des problèmes concrets rencontrés par les utilisateurs de l’outil sous forme de Foire aux questions [(FAQ)](https://github.com/agilsport/competFFCK/wiki/Accueil#faq-).** Celle-ci sera alimentée régulièrement selon vos remontées. **Nous sollicitons donc votre participation pour maximiser l’exhaustivité de ce document.**
 
+Vous pouvez retrouver les webinaires en replay montrant comment préparer et gérer votre compétition, selon votre discipline. Cliquez ICI. 
+
 Pour toute question relevant sur l’utilisation de CompetFFCK qui ne serait pas présente dans ces ressources, veuillez nous contacter à l’adresse [A DEFINIR]@ffck.org 
 
 # Avant la compétition ⚙️
@@ -52,3 +54,26 @@ Dans cette partie, vous verrez également comment optimiser l'affichage pour une
 * ### [Un participant est en retard mais je souhaite quand même le faire participer. Comment le replanifier ?](https://github.com/agilsport/competFFCK/wiki/Tutoriels#un-participant-est-en-retard-mais-je-souhaite-quand-m%C3%AAme-le-faire-participer-comment-le-replanifier-)
 
 * ### [Je souhaite changer le nombre de sélectionnés pour ma phase cible (ex. finale A) après que la phase source (phase de qualification) se soit déroulée. Comment faire ?](https://github.com/agilsport/competFFCK/wiki/Tutoriels#je-souhaite-changer-le-nombre-de-s%C3%A9lectionn%C3%A9s-pour-ma-phase-cible-ex-finale-a-apr%C3%A8s-que-la-phase-source-phase-de-qualification-se-soit-d%C3%A9roul%C3%A9e-comment-faire-)
+
+
+***
+
+
+### **Descente** ![icon-descente-nav30](https://user-images.githubusercontent.com/95684867/189397356-ad02f1e1-7b79-4d30-9192-372fa0404ffa.png) 
+* ![video 20](https://user-images.githubusercontent.com/95684867/189383327-d34c6a18-2584-4fb7-a3be-8fd140096996.jpg)
+[Je prépare ma course de descente](https://dartfi.sh/6VvNa1oznTc)
+* ![video 20](https://user-images.githubusercontent.com/95684867/189383327-d34c6a18-2584-4fb7-a3be-8fd140096996.jpg)
+[Je gère ma course de descente](https://dartfi.sh/w5lBruFJ578)
+
+### **Slalom** ![icon-slalom-nav3](https://user-images.githubusercontent.com/95684867/189397673-96fb4f78-906f-4c9e-ab6c-659ef882c25a.png)   
+* ![video 20](https://user-images.githubusercontent.com/95684867/189382936-891f118a-bb92-4d75-886a-508bd5001b13.jpg)
+[Je Prépare ma course de slalom](https://dartfi.sh/ujI60iOonh6)   
+* ![video 20](https://user-images.githubusercontent.com/95684867/189382936-891f118a-bb92-4d75-886a-508bd5001b13.jpg)
+[Je gère ma course de slalom](https://dartfi.sh/3LMUDWZIoi1)
+
+
+### **Océan Racing** ![icon-oceanracing-nav3](https://user-images.githubusercontent.com/95684867/189398851-7bf64dcb-8114-4ed3-8862-db18dabbceab.png)
+* ![video 20](https://user-images.githubusercontent.com/95684867/189382936-891f118a-bb92-4d75-886a-508bd5001b13.jpg)
+  [Je prépare ma course en océan racing](https://dartfi.sh/xGVPH7qiJ62)
+* ![video 20](https://user-images.githubusercontent.com/95684867/189382936-891f118a-bb92-4d75-886a-508bd5001b13.jpg)
+[Je gère ma course  en océan racing](https://dartfi.sh/RK7wXhVL82j)
