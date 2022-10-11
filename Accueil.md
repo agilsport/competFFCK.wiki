@@ -58,7 +58,7 @@ Dans cette partie, vous verrez également comment optimiser l'affichage pour une
 
 ***
 
-# VIDEO TUTORIELS 
+# VIDEOS TUTORIELS 
 
 
 
