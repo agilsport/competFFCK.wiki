@@ -536,10 +536,10 @@ TRAPS Manager est lié à Compet FFCK. Le logiciel est prêt à transmettre les 
 L’outil LiveResult permet de diffuser les résultats de votre compétition en direct sur une page web dédiée. L’intérêt de diffuser le LiveResult en (réseau) local est de permettre un affichage sur un grand écran ou pour que le speaker (pas forcément situé au même endroit que la gestion de course) puisse accéder aux résultats en direct. 
 
 _Remarque : _
-_Il est recommandé d’utiliser un ordinateur spécifiquement pour cet usage. Celui-ci doit être client de notifications du PC_Chrono (serveur). Nous l’appellerons « PC_Affichage »_
+_Il est recommandé d’utiliser un ordinateur spécifiquement pour cet usage. Celui-ci doit être client de notifications du PC_Chrono (serveur). Nous l’appellerons « PC_Live »_
 
 #### a)	Télécharger WS_Canoe
-Avec le PC_ Affichage : 
+Avec le PC_Live : 
 1.	Allez sur le lien suivant :  https://github.com/agilsport/competFFCK/wiki/Web-Sockets-competFFCK
 
 ![image](https://user-images.githubusercontent.com/113111026/193228747-aa35decc-858c-4c6d-a8b5-5603f0c86f80.png)
@@ -555,10 +555,10 @@ Avec le PC_ Affichage :
 Votre CompetFFCK est prêt à diffuser en live ses résultats. Il ne reste plus qu’à le configurer dans CompetFFCK. 
 
 #### b)	Se connecter au réseau de course
-Pour que le PC_Affichage puisse diffuser les résultats de la course, vous devrez au préalable le connecter au réseau de course. Pour voir comment faire, rendez vous dans la rubrique [Paramétrage des adresses IP des ordinateurs de course.](https://github.com/agilsport/competFFCK/wiki/Tutoriels/_edit#_Param%C3%A9trage_des_adresses)
+Pour que le PC_Live puisse diffuser les résultats de la course, vous devrez au préalable le connecter au réseau de course. Pour voir comment faire, rendez vous dans la rubrique [Paramétrage des adresses IP des ordinateurs de course.](https://github.com/agilsport/competFFCK/wiki/Tutoriels/_edit#_Param%C3%A9trage_des_adresses)
 
 _Remarque : _
-_Pour connecter le PC_Affichage au réseau de course, privilégiez une connexion filaire (câble éthernet) au réseau wifi pour plus de stabilité_. 
+_Pour connecter le PC_Live au réseau de course, privilégiez une connexion filaire (câble éthernet) au réseau wifi pour plus de stabilité_. 
 
 #### c)	Configurer LiveResult dans CompetFFCK
 
