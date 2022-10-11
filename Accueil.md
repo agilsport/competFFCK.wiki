@@ -42,10 +42,10 @@ Dans cette partie, vous verrez également comment optimiser l'affichage pour une
 ## Spécificités selon les disciplines
 
 # Préparer son matériel 💻
-[Fonctionnement d'un réseau](https://github.com/agilsport/competFFCK/wiki/Tutoriels#afonctionnement-dun-r%C3%A9seau)
-[Paramétrage des adresses IP de course](https://github.com/agilsport/competFFCK/wiki/Tutoriels#bparam%C3%A9trage-des-adresses-ip-des-ordinateurs-de-course)
-[Paramétrage du Serveur et des Clients dans CompetFFCK](https://github.com/agilsport/competFFCK/wiki/Tutoriels#cparam%C3%A9trage-des-serveur-et-clients-dans-compet-ffck)
-[Synchronisation des chronomètres](https://github.com/agilsport/competFFCK/wiki/Tutoriels#dsynchronisation-des-chronom%C3%A8tres)
+## [Fonctionnement d'un réseau](https://github.com/agilsport/competFFCK/wiki/Tutoriels#afonctionnement-dun-r%C3%A9seau)
+## [Paramétrage des adresses IP de course](https://github.com/agilsport/competFFCK/wiki/Tutoriels#bparam%C3%A9trage-des-adresses-ip-des-ordinateurs-de-course)
+## [Paramétrage du Serveur et des Clients dans CompetFFCK](https://github.com/agilsport/competFFCK/wiki/Tutoriels#cparam%C3%A9trage-des-serveur-et-clients-dans-compet-ffck)
+## [Synchronisation des chronomètres](https://github.com/agilsport/competFFCK/wiki/Tutoriels#dsynchronisation-des-chronom%C3%A8tres)
 
 ***
 
