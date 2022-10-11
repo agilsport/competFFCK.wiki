@@ -59,7 +59,8 @@ Dans cette partie, vous verrez également comment optimiser l'affichage pour une
 ***
 
 # VIDEO TUTORIELS 
-![video](https://user-images.githubusercontent.com/113111026/195064793-a0b83ffa-bf52-477f-b6d8-983015d4e5c0.png)
+![video2](https://user-images.githubusercontent.com/113111026/195065323-5aecc36b-276b-44aa-a6e0-535c2ce32ff0.png)
+
 
 ### **Descente** ![icon-descente-nav30](https://user-images.githubusercontent.com/95684867/189397356-ad02f1e1-7b79-4d30-9192-372fa0404ffa.png) 
 * ![video 20](https://user-images.githubusercontent.com/95684867/189383327-d34c6a18-2584-4fb7-a3be-8fd140096996.jpg)
