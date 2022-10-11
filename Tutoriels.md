@@ -738,6 +738,116 @@ Les résultats de votre compétition sont diffusés en live sur internet. Vous p
 [BIENTOT DISPONIBLE]
 
 # III.	Préparer son matériel
+## A.	Fonctionnement d’un réseau 
+### 1.	Qu’est-ce qu’un réseau ? 
+
+Pour communiquer entre eux, les ordinateurs ont une adresse réseau appelée « Adresse IP » (exemple : 192.168.0.20) et un nom. Des ordinateurs reliés ensembles forment un réseau local qui doivent posséder une même plage d’adresse pour pouvoir communiquer. 
+	Exemple de plages d’adresses couramment utilisées :
+-	192.168.0.1 à 192.168.0.254 
+-	192.168.1.1 à 192.168.1.254
+-	10.0.0.1 à 10.0.0.254
+Schéma simplifié d’un réseau : 
+ 
+![image](https://user-images.githubusercontent.com/113111026/195086230-9cf272cb-d414-4b28-87a0-1b79b2759df9.png)
+
+Le Switch ou hub : Ils servent comme point de connexion commun pour les périphériques d'un réseau.
+
+### 2.	Les adresses IP 
+Généralement, c’est le routeur le maître des adresses, on parle de DHCP. Il donnera une adresse unique à chaque ordinateur ou périphérique mais cela ne nous arrange pas car nous souhaitons connaître à l’avance l’adresse des ordinateurs. 
+Pour cela, nous serons obligés de faire l’attribution manuellement sur chaque ordinateur connecté (en filaire ou wifi). On parle d’IP fixe. 
+
+### 3.	Clients et serveur
+
+L'architecture client/serveur désigne un mode de communication entre plusieurs ordinateurs d'un réseau qui distingue un ou plusieurs postes clients du serveur : chaque logiciel client peut envoyer des requêtes à un serveur. Un serveur peut être spécialisé en serveur d'applications, de fichiers, de terminaux, ou encore de messagerie électronique.
+En savoir plus sur l’architecture Serveur-Clients : 
+http://www.ordinateur.cc/r%C3%A9seaux/R%C3%A9seaux-locaux/74239.html
+
+Dans le cadre d’une compétition administrée avec le logiciel CompetFFCK, l’architecture Serveur-Clients est à privilégier. Voici nos recommandations : 
+L’ordinateur le plus puissant sera paramétré comme serveur, tous les autres seront clients de celui-ci. 
+**Serveur** : **le PC_Chrono** car c’est lui qui enregistre les données brutes (temps) indispensables au calcul des résultats. 
+**Clients** : 
+-	**PC_Pénalités** : Recevra les impulsions des Traps dans Traps manager et enverra au serveur les temps compensés. 
+-	**PC_Impression **: Servira à imprimer les listes de départs et les résultats. 
+-	**PC_Live** : Servira à afficher les résultats en live en local (par exemple sur un écran géant) et/ou sur internet. 
+Voici un schéma simplifié d’un réseau de course :
+ 
+![image](https://user-images.githubusercontent.com/113111026/195086453-5960099b-3f2b-4956-8882-81b70b1e9715.png)
+
+Photographie d'une installation de course:
+![image](https://user-images.githubusercontent.com/113111026/195086572-c59fe59c-7a8c-4b4f-a595-cae3c53f016e.png)
+
+ 
+Zoom sur le radiocoms : 
+ 
+![image](https://user-images.githubusercontent.com/113111026/195086600-57326195-ef06-4450-bc69-eb1ea6195266.png)
+
+Zoom sur le switch hub :
+ 
+![image](https://user-images.githubusercontent.com/113111026/195086629-f8550ea4-1dd4-48c3-a8d9-41188c23fb51.png)
+
+Raccordez tous les PC au Switch hub pour les paramétrer sur le même réseau.
+
+
+## B.	Paramétrage des adresses IP des ordinateurs de course
+
+Comme évoqué ci-dessus, vos ordinateurs doivent être connectés sur une adresse IP commune pour communiquer. Voici comment changer manuellement les adresses IP de vos PC de compétition. 
+Sous Windows 10 : 
+ 
+![image](https://user-images.githubusercontent.com/113111026/195086865-3aa1398a-f447-4f4b-a0c4-53fd0ee8d080.png)
+
+1.	Ouvrez le panneau de configuration et cliquez sur [Réseaux et internet]
+
+![image](https://user-images.githubusercontent.com/113111026/195086927-3e06a556-7563-4499-98e0-c9d0b62f2111.png)
+
+2.	Ouvrez le [Centre des réseaux et Partages] 
+
+![image](https://user-images.githubusercontent.com/113111026/195086956-73434a1f-6dbb-4959-ae0b-5b6e96ec8e82.png)
+
+3.	Cliquez sur le lien Connexions
+
+![image](https://user-images.githubusercontent.com/113111026/195086974-18acbae0-809f-46c2-965c-9c3c6bcc3341.png)
+
+4.	Cliquez sur l'onglet des [propriétés] de la fenêtre qui s'ouvre
+5.	Cliquez sur [Protocole Internet version 4 (TCP/IP v4)]
+
+![image](https://user-images.githubusercontent.com/113111026/195087019-88f2bc9f-6031-4b76-8a79-2a7086b8d811.png)
+
+6.	Cochez [Utiliser l’adresse IP suivante]
+7.	Saisissez l'adresse IP. Ici, 192.168.0.20
+
+Laisser Passerelle et DNS vides : 
+Paramétrage sans accès Internet. Renseigner la passerelle (adresse de votre routeur par ex.) vous permettra de plus facilement gérer vos pare feux et votre réseau sur PC (privé / public etc…)
+
+8.	Saisissez la passerelle par défaut (Information disponible sur la boxe internet)
+9.	Sélectionnez Utiliser le serveur DNS suivant et saisissez l'adresse appropriée (Information disponible sur la boxe internet)
+10.	Cochez [Valider les paramètres en quittant]
+11.	cliquez sur [OK]
+
+Votre PC exploite automatiquement des diagnostics de réseau et vérifie votre connexion.
+
+![image](https://user-images.githubusercontent.com/113111026/195087085-e83bfc23-2299-48ea-b478-afd2d9a05aca.png)
+Votre réseau est configuré  
+
+## C.	Paramétrage des Serveur et Clients dans COMPET FFCK
+
+Sur chaque ordinateur, vous devrez ouvrir le logiciel CompetFFCK, puis aller configurer le logiciel selon si votre PC est serveur ou clients. 
+ 
+![image](https://user-images.githubusercontent.com/113111026/195087165-8e71885b-3292-4a26-bc5a-d1d34dcc740a.png)
+
+La configuration de nous préconisons : 
+
+ 
+![image](https://user-images.githubusercontent.com/113111026/195087238-b00791c9-7937-47ff-9002-1ad10c6b5553.png)
+
+
+ 
+![image](https://user-images.githubusercontent.com/113111026/195087271-ec05a689-9a09-45d4-9262-ccf938a02e8e.png)
+
+  
+![image](https://user-images.githubusercontent.com/113111026/195087287-6d02195b-d19f-4c93-926d-b09946e5ff20.png)
+Votre réseau est fonctionnel.  
+
+## D.	Synchronisation des chronomètres
 
 [BIENTOT DISPONIBLE]
 
