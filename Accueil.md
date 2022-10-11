@@ -42,10 +42,10 @@ Dans cette partie, vous verrez également comment optimiser l'affichage pour une
 ## Spécificités selon les disciplines
 
 # Préparer son matériel 💻
-## [Fonctionnement d'un réseau]
+## Fonctionnement d'un réseau
 ### [Qu'est qu'un réseau?](https://github.com/agilsport/competFFCK/wiki/Tutoriels#1quest-ce-quun-r%C3%A9seau-)
 ### [Les adresses IP](https://github.com/agilsport/competFFCK/wiki/Tutoriels#2les-adresses-ip)
-### [Clients et Serveur](https://github.com/agilsport/competFFCK/wiki/Tutoriels#3clients-et-serveur). (Schémas fonctionnel préconisé du réseau de course.)
+### [Clients et Serveur](https://github.com/agilsport/competFFCK/wiki/Tutoriels#3clients-et-serveur) (Schémas fonctionnel préconisé du réseau de course.)
 
 ## Paramétrage des adresses IP de course
 Voir comment paramétrer les adresses IP de vos ordinateurs de course [ICI](https://github.com/agilsport/competFFCK/wiki/Tutoriels#bparam%C3%A9trage-des-adresses-ip-des-ordinateurs-de-course)
