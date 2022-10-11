@@ -746,6 +746,7 @@ Pour communiquer entre eux, les ordinateurs ont une adresse réseau appelée « 
 -	192.168.0.1 à 192.168.0.254 
 -	192.168.1.1 à 192.168.1.254
 -	10.0.0.1 à 10.0.0.254
+
 Schéma simplifié d’un réseau : 
  
 ![image](https://user-images.githubusercontent.com/113111026/195086230-9cf272cb-d414-4b28-87a0-1b79b2759df9.png)
@@ -767,7 +768,7 @@ L’ordinateur le plus puissant sera paramétré comme serveur, tous les autres 
 **Serveur** : **le PC_Chrono** car c’est lui qui enregistre les données brutes (temps) indispensables au calcul des résultats. 
 **Clients** : 
 -	**PC_Pénalités** : Recevra les impulsions des Traps dans Traps manager et enverra au serveur les temps compensés. 
--	**PC_Impression **: Servira à imprimer les listes de départs et les résultats. 
+-	**PC_Impression** : Servira à imprimer les listes de départs et les résultats. 
 -	**PC_Live** : Servira à afficher les résultats en live en local (par exemple sur un écran géant) et/ou sur internet. 
 Voici un schéma simplifié d’un réseau de course :
  
