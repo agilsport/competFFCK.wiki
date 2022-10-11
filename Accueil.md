@@ -33,26 +33,30 @@ Cliquez [ICI](https://github.com/agilsport/competFFCK/wiki/Tutoriels#at%C3%A9l%C
 
 # Pendant la compétition🛶
 ## Gestion des horaires
+_Bientôt disponible_
 ## Gestion du chronométrage
+_Bientôt disponible_
 ## Diffuser en live avec l'outil LiveResult
 * ### [Diffuser en live en réseau local](https://github.com/agilsport/competFFCK/wiki/Tutoriels#1diffuser-en-live-en-r%C3%A9seau-local)🖧
 Dans cette partie, vous verrez également comment optimiser l'affichage pour une [diffusion sur écran géant](https://github.com/agilsport/competFFCK/wiki/Tutoriels#epour-aller-plus-loin---cr%C3%A9er-un-affichage-dynamique-sur-grand-%C3%A9cran).🖥️
 * ### [Diffuser en live sur internet](https://github.com/agilsport/competFFCK/wiki/Tutoriels#2diffuser-en-live-sur-internet)🌐
 ## Imprimer les résultats et les listes de départ des phases suivantes
+_Bientôt disponible_
 ## Spécificités selon les disciplines
+_Bientôt disponible_
 
 # Préparer son matériel 💻
 ## Fonctionnement d'un réseau
 ### [Qu'est qu'un réseau?](https://github.com/agilsport/competFFCK/wiki/Tutoriels#1quest-ce-quun-r%C3%A9seau-)
 ### [Les adresses IP](https://github.com/agilsport/competFFCK/wiki/Tutoriels#2les-adresses-ip)
-### [Clients et Serveur](https://github.com/agilsport/competFFCK/wiki/Tutoriels#3clients-et-serveur) (Schémas fonctionnel préconisé du réseau de course.)
+### [Clients et Serveur](https://github.com/agilsport/competFFCK/wiki/Tutoriels#3clients-et-serveur) (Schéma fonctionnel préconisé du réseau de course.)
 
 ## Paramétrage des adresses IP de course
 Voir comment paramétrer les adresses IP de vos ordinateurs de course [ICI](https://github.com/agilsport/competFFCK/wiki/Tutoriels#bparam%C3%A9trage-des-adresses-ip-des-ordinateurs-de-course)
 ## Paramétrage du Serveur et des Clients dans CompetFFCK
 Voir comment configurer chaque PC dans CompetFFCK [ICI](https://github.com/agilsport/competFFCK/wiki/Tutoriels#cparam%C3%A9trage-des-serveur-et-clients-dans-compet-ffck)
 ## [Synchronisation des chronomètres]
-Cliquez [ICI](https://github.com/agilsport/competFFCK/wiki/Tutoriels#dsynchronisation-des-chronom%C3%A8tres)
+_Bientôt disponible_
 
 ***
 
