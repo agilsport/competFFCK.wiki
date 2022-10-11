@@ -6,7 +6,7 @@ Bienvenue sur le wiki de Compet FFCK !
 
 Vous retrouverez dans ce guide tutoriel les informations nécessaires pour **prendre en main l’outil COMPET FFCK**. Le document met en avant **les manipulations générales** (indépendantes de la discipline liée à la compétition), puis met à disposition à la fin de chaque partie **des spécificités liées à chaque discipline.** Nous vous invitons à vous rendre dans ces sous-parties selon la discipline pour laquelle vous administrez la compétition. En fin de document, vous retrouverez **des problèmes concrets rencontrés par les utilisateurs de l’outil sous forme de Foire aux questions [(FAQ)](https://github.com/agilsport/competFFCK/wiki/Accueil#faq-).** Celle-ci sera alimentée régulièrement selon vos remontées. **Nous sollicitons donc votre participation pour maximiser l’exhaustivité de ce document.**
 
-Vous pouvez retrouver les webinaires en replay montrant comment préparer et gérer votre compétition, selon votre discipline. Cliquez ICI. 
+Vous pouvez retrouver les webinaires en replay montrant comment préparer et gérer votre compétition, selon votre discipline. Cliquez [ICI](https://github.com/agilsport/competFFCK/wiki/Accueil#videos-tutoriels). 
 
 Pour toute question relevant sur l’utilisation de CompetFFCK qui ne serait pas présente dans ces ressources, veuillez nous contacter à l’adresse [A DEFINIR]@ffck.org 
 
