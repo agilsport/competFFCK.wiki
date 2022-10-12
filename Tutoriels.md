@@ -902,3 +902,42 @@ Pour cela, rendez-vous dans le paramétrage de votre compétition :
 ![image](https://user-images.githubusercontent.com/113111026/194851028-367728ed-b317-4fcd-8409-ec12c5acc52e.png)
 ![image](https://user-images.githubusercontent.com/113111026/194851070-32f7f5b2-8dc9-4998-8f9e-24edbeb1fc5d.png)
 Vous avez désormais 8 compétiteurs sélectionnés en finale. 
+
+### Comment modifier la composition d'une équipe ou d'un équipage ?
+
+Rendez-vous dans la liste des inscrits à la compétition : 
+ 
+![image](https://user-images.githubusercontent.com/113111026/195295016-bc1666a0-a75c-43f5-b23b-57fe9fd14120.png)
+1.	Cliquez sur [Inscriptions]
+
+ 
+![image](https://user-images.githubusercontent.com/113111026/195295069-feeb2718-0893-4efe-a3da-3bc13c6439f3.png)
+Dans cet exemple, nous souhaitons modifier la composition d’un C2H.
+2.	Remplacez le numéro de licence du licencié que vous souhaitez remplacer par celui du nouvel équipier. 
+Si vous connaissez le numéro de licence du nouvel équipier, passez directement à l’étape 8. 
+Si vous ne connaissez pas son numéro de licence, vous pouvez le rechercher facilement avec la manipulation suivante :  
+
+![image](https://user-images.githubusercontent.com/113111026/195295139-0ce10b2f-d410-4219-9cdd-42ed0bcf5dc1.png)
+
+ 
+3.	Cliquez sur [+ Licencié]
+
+![image](https://user-images.githubusercontent.com/113111026/195295155-9459328f-668e-4f7d-82ac-e464f6a66784.png)
+
+ 
+4.	Tapez le nom du nouveau participant
+5.	Sélectionnez-le dans la liste qui s’affiche
+ 
+![image](https://user-images.githubusercontent.com/113111026/195295179-a75c28e1-e1fc-459a-a34f-baddebb5ce1c.png)
+
+6.	Copiez le numéro de licence
+7.	Fermez la fenêtre.
+ 
+![image](https://user-images.githubusercontent.com/113111026/195295208-3bead134-6223-4494-a901-33c28aa5bc09.png)
+
+8.	Collez le numéro de licence du nouvel équipier
+9.	Cliquez sur [Oui]
+
+![image](https://user-images.githubusercontent.com/113111026/195295247-8b8bc7c4-98e5-44b6-9864-2364f95598bf.png)
+La composition de l’équipage a été modifié 
+
