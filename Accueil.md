@@ -70,8 +70,7 @@ _Bientôt disponible_
 
 * ### [Je souhaite changer le nombre de sélectionnés pour ma phase cible (ex. finale A) après que la phase source (phase de qualification) se soit déroulée. Comment faire ?](https://github.com/agilsport/competFFCK/wiki/Tutoriels#je-souhaite-changer-le-nombre-de-s%C3%A9lectionn%C3%A9s-pour-ma-phase-cible-ex-finale-a-apr%C3%A8s-que-la-phase-source-phase-de-qualification-se-soit-d%C3%A9roul%C3%A9e-comment-faire-)
 
-* ### [Comment modifier la composition d'une équipe ou d'un équipage ?
-](https://github.com/agilsport/competFFCK/wiki/Tutoriels#comment-modifier-la-composition-dune-%C3%A9quipe-ou-dun-%C3%A9quipage-)
+* ### [Comment modifier la composition d'une équipe ou d'un équipage ?](https://github.com/agilsport/competFFCK/wiki/Tutoriels#comment-modifier-la-composition-dune-%C3%A9quipe-ou-dun-%C3%A9quipage-)
 
 
 ***
