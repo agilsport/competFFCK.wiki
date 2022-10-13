@@ -41,6 +41,7 @@ Remarques :
 
 Remarque : 
 _Il est préférable de ne pas installer le logiciel dans le chemin d’accès suivant [C :  Programmes ou Programmes Files]. En effet, si vous avez préparé votre compétition sur un ordinateur et que vous souhaitez qu’un autre ordinateur soit serveur, vous ne pourrez pas le transporter le logiciel et les données de votre compétition sur une clé avec un simple copier/coller._
+_En cas de transport du logiciel avec un copier/coller, vous devrez tout de même paramétrer le réseau du PC (Voir partie sur le paramétrage du réseau [ICI](https://github.com/agilsport/competFFCK/wiki/Tutoriels#bparam%C3%A9trage-des-adresses-ip-des-ordinateurs-de-course))_
 
 ![image](https://user-images.githubusercontent.com/113111026/193069309-c68423ce-2a5f-436f-afec-38858df3f58d.png)
 **CompetFFCK est installé sur votre PC.**
@@ -79,7 +80,7 @@ _Remarques : _
 _-	Vous devez disposer d’une connexion internet pour réaliser cette opération. _
 _-	La base de données locale s’affiche en bleu, la base de données du serveur FFCK (ou « Cloud) s’affiche en orange. _
 
-Pour paramétrer une compétition dans COMPET FFCK, il est nécessaire de récupérer les informations de votre compétition (liste des inscrits, club organisateur, type de compétition, etc.) qui ont été renseignées sur l’extranet  pour les importer en local, sur votre ordinateur de course. 
+Pour paramétrer une compétition dans COMPET FFCK, vous devrez soit créer totalement la course sur votre base locale, soit récupérer les informations de votre compétition  (liste des inscrits, club organisateur, type de compétition, etc.) qui ont été renseignées sur l’extranet  pour les importer en local, sur votre ordinateur de course. 
 
 ![image](https://user-images.githubusercontent.com/113111026/193068986-c908da3f-f196-4de0-a947-0cff1c38d1b6.png)
 1.	Sélectionnez la discipline, puis affichez les compétitions prêtes à être importées en cliquant sur [Cloturée]. 
@@ -90,6 +91,9 @@ Pour paramétrer une compétition dans COMPET FFCK, il est nécessaire de récup
 
 4.	Dans la base locale, cliquez sur la discipline qui vous concerne
 5.	Votre compétition doit apparaitre
+
+_Remarque :_
+_La compétition est désormais sur votre base locale, ce qui signifie que vous pouvez effectuer plusieurs modifications, faire des tests, sans risque de modifier le fichier d’origine de la compétition, toujours disponible dans la base FFCK._
  
 ![image](https://user-images.githubusercontent.com/113111026/193069151-458d0237-1dcd-4964-aa49-29a208c1e120.png)
 ** Votre compétition est désormais prête à être configurée.** 
