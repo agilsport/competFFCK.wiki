@@ -274,7 +274,7 @@ Vérifiez tout d’abord que l’ordre des épreuves est correct (Voir : [Vérif
 3.	Renseignez l’écart (en secondes) que vous souhaitez entre chaque épreuve.
 4.	Renseignez l’heure de début de l’épreuve au format 00h00:00 (Ex. Pour commencer à 9h00, écrivez « 090000 ».
 5.	Calcul automatique de l’heure de fin de chaque épreuve
-6.	Indiquez l’état de l’épreuve : 
+6.      Il s’agit de l’état de l’épreuve. Le passage d’un état à un autre se fait de manière automatique, sauf pour le passage d’Officieux à Officiel  : 
 (1)	En attente  L’épreuve doit être programmée
 (2)	Programmée  L’épreuve est programmée
 (3)	En cours  L’épreuve est en train de se dérouler 
