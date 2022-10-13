@@ -123,7 +123,10 @@ Votre compétition est configurée .
 Dans un premier temps, il convient de mettre à jour les licenciés et les bases de données selon la discipline. 
 
 ![image](https://user-images.githubusercontent.com/113111026/193073044-1806c309-0a39-4e2b-bf3f-b58b7646430a.png)
-1.	Dans [Téléchargement], Téléchargez les licenciés et la base correspondant à la discipline de votre compétition.
+1.	Dans [Téléchargement]
+-	Pour les compétitions de SLALOM et DESCENTE : Chargez les licenciés et la base correspondant à la discipline de votre compétition.
+-	Pour les autres compétitions : Chargez simplement [Licence]
+
 
 ![image](https://user-images.githubusercontent.com/113111026/193073172-c8ef214e-2935-4d44-a12c-2122f8760f6c.png)
 2.	Sélectionnez votre compétition, puis cliquez sur [inscription]
