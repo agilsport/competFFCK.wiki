@@ -15,6 +15,10 @@ Pour toute question relevant sur l’utilisation de CompetFFCK qui ne serait pas
 ## Télécharger Compet FFCK
 Cliquez [ICI](https://github.com/agilsport/competFFCK/wiki/Tutoriels#at%C3%A9l%C3%A9charger-le-logiciel-ffck-compet-sur-vos-pc-de-course) pour voir comment installer le logiciel.
 
+## Configuration des périphériques 
+### [Configurer les chronomètres](https://github.com/agilsport/competFFCK/wiki/Tutoriels#1configurer-les-chronom%C3%A8tres)
+### [Configurer Traps et Traps Manager](https://github.com/agilsport/competFFCK/wiki/Tutoriels#2slalom-configurer-traps-et-traps-manager)
+
 ## Préparer sa compétition
 * ### [Mettre à jour compet FFCK](https://github.com/agilsport/competFFCK/wiki/Tutoriels#1mettre-%C3%A0-jour-compet-ffck)
 * ### [Synchroniser le serveur FFCK](https://github.com/agilsport/competFFCK/wiki/Tutoriels#2synchroniser-le-serveur-ffck)
@@ -24,7 +28,6 @@ Cliquez [ICI](https://github.com/agilsport/competFFCK/wiki/Tutoriels#at%C3%A9l%C
 * ### [Gérer les inscriptions des officiels](https://github.com/agilsport/competFFCK/wiki/Tutoriels#6g%C3%A9rer-les-inscriptions-des-officiels)
 * ### [Gérer les dossards](https://github.com/agilsport/competFFCK/wiki/Tutoriels#7g%C3%A9rer-les-dossards)
 * ### [Editer le programme de la compétition](https://github.com/agilsport/competFFCK/wiki/Tutoriels#8editer-le-programme-de-la-comp%C3%A9tition)
-* ### [Installer les périphériques](https://github.com/agilsport/competFFCK/wiki/Tutoriels#9installer-des-p%C3%A9riph%C3%A9riques)
 * ### [Définir les progressions](https://github.com/agilsport/competFFCK/wiki/Tutoriels#10d%C3%A9finir-les-progressions)
 
 ## Spécificités de préparation de la compétition selon les disciplines
@@ -45,7 +48,7 @@ _Bientôt disponible_
 ## Spécificités selon les disciplines
 _Bientôt disponible_
 
-# Préparer son matériel 💻
+# Configurer le réseau de course 💻
 ## Fonctionnement d'un réseau
 ### [Qu'est qu'un réseau?](https://github.com/agilsport/competFFCK/wiki/Tutoriels#1quest-ce-quun-r%C3%A9seau-)
 ### [Les adresses IP](https://github.com/agilsport/competFFCK/wiki/Tutoriels#2les-adresses-ip)
