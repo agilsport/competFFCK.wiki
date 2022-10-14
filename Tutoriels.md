@@ -306,6 +306,9 @@ Les horaires de départs sont définis.
 ![image](https://user-images.githubusercontent.com/113111026/193078370-4013ae6a-c747-4aaa-93b9-f39ec1a99099.png)
 Vos listes de départs sont imprimées.  
 
+_Remarque : _
+_Pour optimiser la mise en page, nous vous recommandons de d’abord télécharger en PDF (Imprimer en sélectionnant [Microsoft Print to PDF]), puis imprimez le document édité depuis votre lecteur PDF_
+
 ### 9.	Installer des périphériques
 #### a)	Installer un chronomètre 
 
