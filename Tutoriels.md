@@ -592,9 +592,9 @@ b)	Renseigner l’adresse IP du PC serveur de la gestion de course
 11.	a) Pour les compétitions n’impliquant pas de gestion des pénalités, cliquez sur [Chrono]
 b)	Pour les compétitons impliquant la gestion de pénalités (slalom), cliquez sur [Gestion]. 
 
-![image](https://user-images.githubusercontent.com/113111026/193231971-acb80334-dec7-427c-af5c-194ac17c3156.png)
+![image](https://user-images.githubusercontent.com/113111026/197212205-c446b41b-0694-4ea8-81d2-0adc8eb8930b.png)
 
-12.	Ouvrez votre navigateur internet. Renseignez l’url suivante : http://compet.ffck.org/live/live.html  ou http://compet.ffck.org/live_sla/live.html (SLALOM)
+12.	Ouvrez votre navigateur internet. Renseignez l’url suivante : http://compet.ffck.org/live/live.html  ou 
 13.	Vérifiez l’état. Ici, l’icône indique que le live est actif
 14.	Cliquez sur le lien
 
