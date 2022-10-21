@@ -414,7 +414,7 @@ Paramétrez la progression, c’est-à-dire les règles qui définissent le nomb
 L’outil LiveResult permet de diffuser les résultats de votre compétition en direct sur une page web dédiée. L’intérêt de diffuser le LiveResult en (réseau) local est de permettre un affichage sur un grand écran ou pour que le speaker (pas forcément situé au même endroit que la gestion de course) puisse accéder aux résultats en direct. 
 
 _Remarque : _
-_Il est recommandé d’utiliser un ordinateur spécifiquement pour cet usage. Celui-ci doit être client de notifications du PC_Chrono (serveur). Nous l’appellerons « PC_Live »_
+_Il est recommandé d’utiliser un ordinateur spécifiquement pour cet usage. Celui-ci doit être client de notifications du PC_Chrono (serveur). Nous l’appellerons « PC_Affichage »_
 
 #### a)	Télécharger WS_Canoe
 Avec le PC_Live : 
