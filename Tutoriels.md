@@ -417,7 +417,7 @@ _Remarque : _
 _Il est recommandé d’utiliser un ordinateur spécifiquement pour cet usage. Celui-ci doit être client de notifications du PC_Chrono (serveur). Nous l’appellerons « PC_Affichage »_
 
 #### a)	Télécharger WS_Canoe
-Avec le PC_Live : 
+Avec le PC_Affichage : 
 1.	Allez sur le lien suivant :  https://github.com/agilsport/competFFCK/wiki/Web-Sockets-competFFCK
 
 ![image](https://user-images.githubusercontent.com/113111026/193228747-aa35decc-858c-4c6d-a8b5-5603f0c86f80.png)
@@ -433,10 +433,10 @@ Avec le PC_Live :
 Votre CompetFFCK est prêt à diffuser en live ses résultats. Il ne reste plus qu’à le configurer dans CompetFFCK. 
 
 #### b)	Se connecter au réseau de course
-Pour que le PC_Live puisse diffuser les résultats de la course, vous devrez au préalable le connecter au réseau de course. Pour voir comment faire, rendez vous dans la rubrique [Paramétrage des adresses IP des ordinateurs de course.](https://github.com/agilsport/competFFCK/wiki/Tutoriels/_edit#_Param%C3%A9trage_des_adresses)
+Pour que le PC_Affichage puisse diffuser les résultats de la course, vous devrez au préalable le connecter au réseau de course. Pour voir comment faire, rendez vous dans la rubrique [Paramétrage des adresses IP des ordinateurs de course.](https://github.com/agilsport/competFFCK/wiki/Tutoriels/_edit#_Param%C3%A9trage_des_adresses)
 
 _Remarque : _
-_Pour connecter le PC_Live au réseau de course, privilégiez une connexion filaire (câble éthernet) au réseau wifi pour plus de stabilité_. 
+_Pour connecter le PC_Affichage au réseau de course, privilégiez une connexion filaire (câble éthernet) au réseau wifi pour plus de stabilité_. 
 
 #### c)	Configurer LiveResult dans CompetFFCK
 
@@ -647,7 +647,7 @@ L’ordinateur le plus puissant sera paramétré comme serveur, tous les autres 
 **Clients** : 
 -	**PC_Pénalités** : Recevra les impulsions des Traps dans Traps manager et enverra au serveur les temps compensés. 
 -	**PC_Impression** : Servira à imprimer les listes de départs et les résultats. 
--	**PC_Live** : Servira à afficher les résultats en live en local (par exemple sur un écran géant) et/ou sur internet. 
+-	**PC_Affichage** : Servira à afficher les résultats en live en local (par exemple sur un écran géant) et/ou sur internet. 
 Voici un schéma simplifié d’un réseau de course :
  
 ![image](https://user-images.githubusercontent.com/113111026/195086453-5960099b-3f2b-4956-8882-81b70b1e9715.png)
