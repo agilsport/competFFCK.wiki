@@ -48,8 +48,56 @@ _En cas de transport du logiciel avec un copier/coller, vous devrez tout de mêm
 
 ## B. Configuration des périphériques
 ### 1.	Configurer les chronomètres
+
+Différents périphériques de chronométrages peuvent être utilisés sur une compétition de canoë kayak, en voici une liste non-exhaustive :
+* -	MicroGate 
+* -	RadioComs Data sprint
+* -	Module Agil 
+* -	TAG heuer
+* -	Alge Timy
+* -	Finish Lynx 
+
+CompetFFCK est conçu pour recevoir tous ces dispositifs. 
+
+Une fois l’un de ces modules branchés sur votre pc de course (le PC_Chrono qui est serveur du réseau de course), vous devez le configurer dans CompetFFCK. 
+
+Pour cela, ouvrez competFFCK (Double cliquez sur l’icône ou fichier exécutable « .exe » dans le répertoire CompetFFCK)
+
+![image](https://user-images.githubusercontent.com/113111026/197547937-a0b6e54b-12e3-4e6c-83d9-bb0a6b25c5e4.png)
+
+1.	Cliquez sur l’icône [Gestion des périphériques]
+
+![image](https://user-images.githubusercontent.com/113111026/197548000-19615621-29b2-4d40-a199-9c13825ad608.png)
+
+2.	Cliquez sur [+Ajouter]
+
+![image](https://user-images.githubusercontent.com/113111026/197548045-6f7bf37b-c12d-4cc9-a9fe-2dba42d12ebd.png)
+
+3.	Sélectionnez [Chronomètre et Appareil de Mesure]
+4.	Cliquez sur [OK]
+
+![image](https://user-images.githubusercontent.com/113111026/197548122-71e6a0f4-f7aa-4999-aba7-d9fa23383bd4.png)
+
+5.	Sélectionnez le module que vous avez branché sur votre PC_Chrono
+6.	Cliquez sur [OK]
+
+![image](https://user-images.githubusercontent.com/113111026/197548163-24f8a602-d9be-481d-b2ea-940118bb8fb2.png)
+
+7.	Sélectionnez le bon port (le port USB/COM de votre PC sur lequel vous avez branché le module)
+8.	Sélectionner la vitesse (la bonne valeur doit normalement s’afficher par défaut)
+9.	Cliquez sur [Valider]
+
+![image](https://user-images.githubusercontent.com/113111026/197548236-46335cef-33da-4496-9607-b6c1057e7cb8.png)
+
+![image](https://user-images.githubusercontent.com/113111026/197548285-5757e4ee-1d8f-435a-bdc1-aa7cf93afa06.png)
+Le Chronomètre est connecté à CompetFFCK.   
+
 ### 2.	(slalom) Configurer Traps et Traps Manager
 Toute la documentation disponible [ICI](http://www.traps-ck.com/doku.php?id=documentation)
+_Remarque : _
+_Nous recommandons d’installer TRAPS MANAGER sur le PC_Pénalités. Le chronométrage _
+_quant à lui doit être effectué sur un autre PC (le PC_Chrono, qui est serveur). _
+_En effet, en cas de coupure de la liaison entre les PC, il sera plus compliqué de récupérer les impulsions du chrono que celles de TRAPS MANAGER. _
 
 
 ## C.	Préparer sa compétition
