@@ -63,6 +63,8 @@ Une fois l’un de ces modules branchés sur votre pc de course (le PC_Chrono qu
 
 Pour cela, ouvrez competFFCK (Double cliquez sur l’icône ou fichier exécutable « .exe » dans le répertoire CompetFFCK)
 
+Votre écran affiche ce qui est repris en page suivante avec la version correspondant à la date de téléchargement. 
+
 ![image](https://user-images.githubusercontent.com/113111026/197547937-a0b6e54b-12e3-4e6c-83d9-bb0a6b25c5e4.png)
 
 1.	Cliquez sur l’icône [Gestion des périphériques]
@@ -135,6 +137,8 @@ _-	Vous devez disposer d’une connexion internet pour réaliser cette opératio
 _-	La base de données locale s’affiche en bleu, la base de données du serveur FFCK (ou « Cloud) s’affiche en orange. _
 
 Pour paramétrer une compétition dans COMPET FFCK, vous devrez soit créer totalement la course sur votre base locale, soit récupérer les informations de votre compétition  (liste des inscrits, club organisateur, type de compétition, etc.) qui ont été renseignées sur l’extranet  pour les importer en local, sur votre ordinateur de course. 
+
+![image](https://user-images.githubusercontent.com/113111026/197550438-aabbe011-0c4d-49c1-8ccd-4240b0f05131.png)
 
 ![image](https://user-images.githubusercontent.com/113111026/193068986-c908da3f-f196-4de0-a947-0cff1c38d1b6.png)
 1.	Sélectionnez la discipline, puis affichez les compétitions prêtes à être importées en cliquant sur [Cloturée]. 
