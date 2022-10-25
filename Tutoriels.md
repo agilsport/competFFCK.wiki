@@ -204,6 +204,10 @@ Afin d’avoir les dernières informations sur licenciés (pagaie couleur, certi
 ![image](https://user-images.githubusercontent.com/113111026/193073480-ec4630e2-aa5e-447f-a3dc-91e7958ebedf.png)
 2.	Cliquez sur [Mise à jour Totale]
 
+Si des informations sont manquantes ou les prérequis ne sont pas respectés, la ligne du participant concerné se surlignera en rouge :
+
+![image](https://user-images.githubusercontent.com/113111026/197722446-18b6f7d0-4769-44a1-bff3-8fdbb6ec0c78.png)
+
 _Remarque : _
 _Faites cette mise à jour le plus tard possible (2 jours avant la compétition) afin d’avoir des dernières informations en vigueur le jour de la compétition (notamment les points).  _
 
