@@ -191,6 +191,8 @@ Dans un premier temps, il convient de mettre à jour les licenciés et les bases
 
 Les inscriptions étant clôturées, il y a normalement tous les inscrits renseignés dans cette interface. Vous pouvez consulter toutes les informations relatives aux participants (ex. vérifier qu’il y a un certificat médical valide, un niveau de pagaie couleur suffisant, etc.). 
 
+Les inscrits apparaissent en globalité dans l’onglet « Total » et par catégorie (Ouvreur, C1DM, etc…)
+
 #### a)	Mettre à jour la base de données inscriptions
 
 Dans un premier temps, vérifiez que tous les prérequis pour participer à la compétition soient renseignés. Procédez à une mise à jour des informations pour visualiser les dernières données à jour. 
