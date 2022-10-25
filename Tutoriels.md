@@ -268,7 +268,7 @@ _Nous recommandons fortement d’établir une liste exhaustive des officiels afi
 ### 7.	Gérer les dossards
 #### a)	Vérifier l’ordre des épreuves
 
-Par défaut, le logiciel fait apparaitre les épreuves dans l’ordre défini dans le règlement. Vous pouvez cependant le modifier manuellement dans le logiciel. Définir l’ordre des épreuves est important car il défini l’ordre d’attribution des dossards.  
+Par défaut, le logiciel fait apparaitre les épreuves dans l’ordre défini dans le règlement. Vous pouvez cependant le modifier manuellement dans le logiciel. Définir l’ordre des épreuves est important car il définit l’ordre d’attribution des dossards.  
 
 ![image](https://user-images.githubusercontent.com/113111026/193074785-03812af4-5416-4392-a76d-c09c81773d63.png)
 1.	Cliquez sur [Dossard]
@@ -280,7 +280,7 @@ Par défaut, le logiciel fait apparaitre les épreuves dans l’ordre défini da
 5.	Cliquez sur [Valider]
 
 ![image](https://user-images.githubusercontent.com/113111026/193076173-f9134285-096d-4fdd-81f1-b354f01d2e2f.png)
-L’ordre des épreuves est établi pour l'attribution des dossards. 
+L’ordre des épreuves est établi. 
 
 #### b)	Attribuer les numéros de dossards 
 
@@ -352,7 +352,7 @@ Les horaires de départs sont définis.
 #### b)	Imprimer les listes de départs 
 
 ![image](https://user-images.githubusercontent.com/113111026/193078213-f52178fb-ad17-4978-82bb-032091ffed58.png)
-1.	Sélectionnez la ou les listes de départs que vous souhaitez imprimer 
+1.	Sélectionnez la ou les listes de départs que vous souhaitez imprime. Vous pouvez effectuer une sélection multiple en maintenant CTRL + sélection des listes à imprimer.
 2.	Cliquez sur [Impression]
 3.	Cliquez sur [Liste de Départ]
 
