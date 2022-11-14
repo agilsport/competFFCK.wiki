@@ -1,3 +1,8 @@
+### 3.3u : 2022/11/14
+- Téléchargement competFFCK : [https://www.agil.fr/autoUpdate/Data/competFFCK_33u.exe](https://www.agil.fr/autoUpdate/Data/competFFCK_33u.exe) 
+- Correction Temps Inter en Slalom et Live
+
+
 ### 3.3r : 2022/09/14
 - Téléchargement competFFCK : [https://www.agil.fr/autoUpdate/Data/competFFCK_33r.exe](https://www.agil.fr/autoUpdate/Data/competFFCK_33r.exe) 
 - Meilleure gestion du "DPI Aware" et du facteur d'échelle lié aux écrans
