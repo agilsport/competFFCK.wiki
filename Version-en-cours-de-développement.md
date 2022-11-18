@@ -1,3 +1,10 @@
+### 3.3v : 2022/11/18
+- Téléchargement competFFCK : [https://www.agil.fr/autoUpdate/Data/competFFCK_33v.exe](https://www.agil.fr/autoUpdate/Data/competFFCK_33v.exe) 
+- Correction Temps Inter en Slalom et Live
+- Device Microgate Rei2 et Racetime2
+- Decice IMHP avec synchronisation PC
+- Device TimeBox v2 
+
 ### 3.3u : 2022/11/14
 - Téléchargement competFFCK : [https://www.agil.fr/autoUpdate/Data/competFFCK_33u.exe](https://www.agil.fr/autoUpdate/Data/competFFCK_33u.exe) 
 - Correction Temps Inter en Slalom et Live
