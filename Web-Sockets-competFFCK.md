@@ -1,3 +1,8 @@
+### 2022/11/18: Installation et mise en place
+- Téléchargement du dossier ws_canoe : [https://www.agil.fr/download/ws_canoe18Novembre2022.zip](https://www.agil.fr/download/ws_canoe18Novembre2022.zip)
+- Revalidation Phone Passage
+- Temps Inter pour le Slalom
+
 ### 2022/09/14: Installation et mise en place
 - Téléchargement du dossier ws_canoe : [https://www.agil.fr/download/ws_canoe14Septembre2022.zip](https://www.agil.fr/download/ws_canoe14Septembre2022.zip)
 
