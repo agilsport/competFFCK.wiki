@@ -1,1 +1,1 @@
-Welcome to the competFFCK wiki!
+Bienvenue sur le Wiki CompetFFCK! 
