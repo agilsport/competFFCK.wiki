@@ -1,3 +1,5 @@
+Retrouvez le Guide pratique de CompetFFCK sur le site : [METTRE LIEN SITE SUPPORT]
+
 ## Tutoriels PDF par thématique  ![](https://raw.githubusercontent.com/agilsport/competFFCK/main/32x32_ffck.png)
 
 * <img src="https://github.com/agilsport/ski/raw/main/img/picto-pdf.png" width="16" height="16">[ Généralités sur la gestion d'une compétition](https://mediaeurope.dartfish.com/diaXSdk4ZZX43QzWWp3RL2_O1cBKXu82nx8NePDQmQJv7_220209171310677/MGxlu0plOGtyncp11EcAn7_attfile.pdf?response-content-disposition=attachment%3B%20filename%3D%22Generalit%25C3%25A9s%2520gestion%2520de%2520course.pdf%22%3B%20filename%2A%3DUTF-8%27%27Generalit%25C3%25A9s%2520gestion%2520de%2520course.pdf)
