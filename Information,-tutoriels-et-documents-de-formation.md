@@ -1,4 +1,4 @@
-Retrouvez le Guide pratique de CompetFFCK sur le site : [METTRE LIEN SITE SUPPORT]
+## Retrouvez le guide pratique de CompetFFCK sur le site : [Lien à venir]
 
 ## Tutoriels PDF par thématique  ![](https://raw.githubusercontent.com/agilsport/competFFCK/main/32x32_ffck.png)
 
