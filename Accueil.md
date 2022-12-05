@@ -2,6 +2,8 @@ Bienvenue sur le Wiki CompetFFCK!
 
 Vous retrouverez toute la documentation nécessaire au bon fonctionnement du logiciel CompetFFCK
 
+## [Informations / tutoriels et documents de formation](https://github.com/agilsport/competFFCK/wiki/test/Information---tutoriels-et-documents-de-formation)
+
 ## [Informations / tutoriels et documents de formation](https://github.com/agilsport/competFFCK/wiki/Information---tutoriels-et-documents-de-formation)
 
 ##  [Chronométrage en miroir](https://github.com/agilsport/competFFCK/wiki/Chronom%C3%A9trage-en-Miroir)
