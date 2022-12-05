@@ -32,7 +32,8 @@
 * ![video 20](https://user-images.githubusercontent.com/95684867/189382936-891f118a-bb92-4d75-886a-508bd5001b13.jpg)
 [Je gère ma course  en océan racing](https://dartfi.sh/RK7wXhVL82j)
 
-## [Accéder à toutes les vidéos  ](https://www.dartfish.tv/Videos?CR=p131326c465702)
+## **Toutes les vidéos sur competFFCK** 
+* [Accéder aux répertoire vidéo](https://www.dartfish.tv/Videos?CR=p131326c465702)
 
 ***
 
