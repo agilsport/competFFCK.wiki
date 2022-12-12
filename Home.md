@@ -8,13 +8,13 @@ En plus de permettre comme FFCanoe la gestion des compétitions (attribution des
 
 Nouvelles fonctionnalités :
 
-Interactions avec le Cloud de la FFCK
-Récupération directe des fichiers de courses avec compétiteur inscrits en ligne
-Gestion simplifiée de la progression, pour les compétitions à plusieurs phases (qualifications, demi-finales...)
-Intégration de la course en ligne (à venir pour la gestion de course)
-...
-Evolutions par rapport à FFCanoe :
+* Interactions avec le Cloud de la FFCK
+* Récupération directe des fichiers de courses avec compétiteur inscrits en ligne
+* Gestion simplifiée de la progression, pour les compétitions à plusieurs phases (qualifications, demi-finales...)
+* Lives local et live WEB intégré, incrustation etc...
+* Chronométrage en miroir 
+* ...
 
-Editions retravaillées
+Editions multiples et retravaillées
 Plus de souplesse dans la configuration du matériel utilisé (chronométrage, affichage...) avec la notion de connecteurs
 ...
