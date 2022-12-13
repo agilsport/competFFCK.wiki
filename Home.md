@@ -1,6 +1,6 @@
 ## Bienvenue sur le Wiki Compet'FFCK !
 
-### Ce Wiki regroupe les informations techniques pour **les experts**, vous trouverez [ICI](https://support.ffck.org) toutes les ressources à déstination des organisateurs et utilisateurs de competFFCK
+### Ce Wiki regroupe les informations techniques pour **les experts**, vous trouverez également [ICI](https://support.ffck.org) toutes les ressources à déstination des organisateurs et utilisateurs de competFFCK
 
 ***
 
