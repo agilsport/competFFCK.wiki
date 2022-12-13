@@ -22,4 +22,5 @@ En plus de permettre comme FFCanoe la gestion des compétitions (attribution des
 
 ### Editions multiples et retravaillées
 Plus de souplesse dans la configuration du matériel utilisé (chronométrage, affichage...) 
+
 .....
