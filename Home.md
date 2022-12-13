@@ -1,10 +1,5 @@
 ## Bienvenue sur le Wiki Compet'FFCK !
 
-### Ce Wiki regroupe les informations techniques pour **les experts**, vous trouverez également [ICI](https://support.ffck.org) toutes les ressources à déstination des **organisateurs et utilisateurs** de competFFCK
-
-***
-
-
 Compet'FFCK est le nouveau logiciel de la FFCK pour la gestion des compétitions, mais pas seulement. Pour en savoir un peu plus, et découvrir en quoi Compet'FFCK est différent de FFCanoe, 
 
 Successeur de FFCanoe, Compet'FFCK est le nouveau logiciel de gestion des activités de la FFCK, développé par [Agil Informatique](http://www.agilsport.fr/).
