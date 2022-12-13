@@ -19,9 +19,7 @@ En plus de permettre comme FFCanoe la gestion des compétitions (attribution des
 * Gestion simplifiée de la progression, pour les compétitions à plusieurs phases (qualifications, demi-finales...)
 * Lives local et live WEB intégré, incrustation etc...
 * Chronométrage en miroir 
+* Editions multiples et retravaillées
+* Plus de souplesse dans la configuration du matériel utilisé (chronométrage, affichage...) 
 * etc ...
-
-### Editions multiples et retravaillées
-Plus de souplesse dans la configuration du matériel utilisé (chronométrage, affichage...) 
-
 .....
