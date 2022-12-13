@@ -18,5 +18,5 @@ En plus de permettre comme FFCanoe la gestion des compétitions (attribution des
 ### Editions multiples et retravaillées
 Plus de souplesse dans la configuration du matériel utilisé (chronométrage, affichage...) 
 ***
-## Ce Wiki regroupe les informations techniques pour les experts
-[Vous retrouverez ici le guide d'utilisation et les guides des bonnes pratiques pour tous les utilisateurs](https://support.ffck.org)
+## Ce Wiki regroupe les informations techniques pour **les experts**
+[Vous retrouverez ici le guide d'utilisation  de competFFCK et les guides des bonnes pratiques pour **tous les utilisateurs**](https://support.ffck.org)
