@@ -16,5 +16,4 @@ Nouvelles fonctionnalités :
 * etc ...
 
 Editions multiples et retravaillées
-Plus de souplesse dans la configuration du matériel utilisé (chronométrage, affichage...) avec la notion de connecteurs
-...
+Plus de souplesse dans la configuration du matériel utilisé (chronométrage, affichage...) 
