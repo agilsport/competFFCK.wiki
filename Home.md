@@ -6,6 +6,12 @@ Successeur de FFCanoe, Compet'FFCK est le nouveau logiciel de gestion des activi
 
 En plus de permettre comme FFCanoe la gestion des compétitions (attribution des dossards, chronométrage, résultats...), il permet en plus d'interagir avec le Cloud de la FFCK, et propose une interface retravaillée et de nouvelles fonctionnalités. A terme, il permettra également de gérer les résultats et classements des compétitions.
 
+* ### Ce Wiki regroupe les informations techniques pour **les experts**
+* ### Vous trouverez également [ICI](https://support.ffck.org) toutes les ressources à déstination des **organisateurs et utilisateurs** de competFFCK
+
+***
+
+
 ### Nouvelles fonctionnalités :
 
 * Interactions avec le Cloud de la FFCK
