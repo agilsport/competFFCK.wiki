@@ -15,8 +15,7 @@ Télécharger le fichier  https://www.agil.fr/autoUpdate/macOS/competFFCK.app.zi
 Décompresser le fichier et placer le competFFCK.app dans votre dossier /Applications
 
 Lancer le competFFCK dans votre dossier /Applications<br>
-(si la base de données n'existe pas, elle va se créer et le logiciel va se lancer ensuite ...)
-<br>
+(si la base de données n'existe pas, elle va se créer et le logiciel va se lancer ensuite ...)<br>
 Remarque : Les étapes sont assez simples mais vous devez au niveau sécurité demander au MAC d'accepter les installations 
 (Préférences Systèmes / Sécurité et confidentialité / click sur le Cadena pour autoriser ...)
 
