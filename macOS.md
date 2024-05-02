@@ -12,8 +12,7 @@ Dézipper le dossier competFFCK et le copier-coller dans votre dossier /Utilisat
 
 ### Etape 3 : Installation de l'Application competFFCK
 Télécharger le fichier  https://www.agil.fr/autoUpdate/macOS/competFFCK.app.zip<br>
-Décompresser le fichier et placer le competFFCK.app dans votre dossier /Applications
-
+Décompresser le fichier et placer le competFFCK.app dans votre dossier /Applications<br>
 Lancer le competFFCK dans votre dossier /Applications<br>
 (si la base de données n'existe pas, elle va se créer et le logiciel va se lancer ensuite ...)<br>
 Remarque : Les étapes sont assez simples mais vous devez au niveau sécurité demander au MAC d'accepter les installations 
