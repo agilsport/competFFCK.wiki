@@ -21,3 +21,10 @@ Le competFFCK intègre un serveur de Socket qui permet l'échange de données JS
 ### Exemple 3
 * cmd_competFFCK.py 192.168.1.10 7000 "{'key': '&lt;clt&gt;', 'code': 'DES_NUM', 'liste' : 24, 'epreuve':'C1D', 'perf':5 }"
 * alors on aura les informations classement Descente (DES_NUM) de la 24ième semaine (24) pour les C1D avec leurs 5 meilleures performances
+
+### Exemple 4
+* Dans le competFFCK on est en mode Chrono ou Gestion pénalité sur une compétition
+* cmd_competFFCK.py 192.168.1.10 7000 "{'key': '&lt;race_load&gt;' }"
+* alors on aura les informations complètes sur la compétition avec toutes ses courses et ses phases
+
+
