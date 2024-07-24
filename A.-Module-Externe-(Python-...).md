@@ -5,3 +5,6 @@ Le competFFCK intègre un serveur de Socket qui permet l'échange de données JS
 
 ## Exemple Python
 - Téléchargement cmd_competFFCK.py: [https://livecompet.ffck.org/download/cmd_competFFCK.py](https://livecompet.ffck.org/download/cmd_competFFCK.py)
+
+***
+dfdf
