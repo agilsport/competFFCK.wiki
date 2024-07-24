@@ -14,4 +14,6 @@ Le competFFCK intègre un serveur de Socket qui permet l'échange de données JS
 * cmd_competFFCK.py 192.168.1.10 7000 "{'key': '&lt;clt&gt;'}"
 * alors on aura la liste de tous les classements qu'il y a dans la base du competFFCK
 
-
+### Exemple 2
+* cmd_competFFCK.py 192.168.1.10 7000 "{'key': '&lt;clt&gt;' 'code': 'DES_NUM', 'liste' : 24}"
+* alors on aura les informations classement Descente (DES_NUM) de la 24ième semaine (24) 
