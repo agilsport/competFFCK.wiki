@@ -4,4 +4,4 @@ Le competFFCK intègre un serveur de Socket qui permet l'échange de données JS
 * Renseigner le hostname ou l'adresse IP du serveur ainsi que le port de communication
 
 ## Exemple Python
-- Téléchargement competFFCK : [https://www.agil.fr/autoUpdate/Data/competFFCK_51q.exe](https://www.agil.fr/autoUpdate/Data/competFFCK_51q.exe)
+- Téléchargement cmd_competFFCK.py: [https://livecompet.ffck.org/download/cmd_competFFCK.py](https://livecompet.ffck.org/download/cmd_competFFCK.py)
