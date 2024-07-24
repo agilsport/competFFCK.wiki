@@ -9,5 +9,5 @@ Le competFFCK intègre un serveur de Socket qui permet l'échange de données JS
 - En mode commande cmp_competFFCK.py prend 3 arguments : hostname port json_command
 - Il permet de se connecter au serveur socket du competFFCK, de lui envoyer un ordre "JSON" et d'afficher le flux JSON de Retour
 - Si par exemple le serveur competFFCK est lancé en 192.168.1.10 sur le port 7000 
-- 1. Exemple 1<br>
+1. Exemple 1<br>
 cmd_competFFCK.py 192.168.1.10 7000 "
