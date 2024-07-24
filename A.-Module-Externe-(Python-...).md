@@ -11,4 +11,7 @@ Le competFFCK intègre un serveur de Socket qui permet l'échange de données JS
 - Si par exemple le serveur competFFCK est lancé en 192.168.1.10 sur le port 7000 
 
 ### Exemple 1
-* cmd_competFFCK.py 192.168.1.10 7000 "
+* cmd_competFFCK.py 192.168.1.10 7000 "{'key': '<clt>'}"
+* alors on aura la liste de tous les classements qu'il y a dans la base du competFFCK
+
+
