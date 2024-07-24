@@ -27,4 +27,14 @@ Le competFFCK intègre un serveur de Socket qui permet l'échange de données JS
 * cmd_competFFCK.py 192.168.1.10 7000 "{'key': '&lt;race_load&gt;' }"
 * alors on aura les informations complètes sur la compétition avec toutes ses courses et ses phases
 
+### Exemple 5
+* Dans le competFFCK on est en mode Chrono ou Gestion pénalité sur une compétition
+* cmd_competFFCK.py 192.168.1.10 7000 "{'key': '&lt;epreuve_load&gt;' }"
+* alors on aura les informations complètes de tous les bateaux avec les temps et les classements de toutes les courses et phases
+
+### Exemple 6
+* Dans le competFFCK on est en mode Chrono ou Gestion pénalité sur une compétition
+* cmd_competFFCK.py 192.168.1.10 7000 "{'key': '&lt;bib_load&gt;', 'bib':27 }"
+* alors on aura les informations complètes du Bateau qui a le dossard 27
+
 
