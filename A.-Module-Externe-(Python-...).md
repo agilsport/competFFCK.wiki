@@ -32,8 +32,9 @@ Le competFFCK intègre un serveur de Socket qui permet l'échange de données JS
 *  alors on aura les informations de la compétition 3141 (Table Competition, Competition_Course, Competition_Course_Phase
 
 ### Exemple 5
-* cmd_competFFCK.py 192.168.1.10 7000 "{'key': '&lt;resultat&gt;', 'code': 3141 }"
-
+* cmd_competFFCK.py 192.168.1.10 7000 "{'key': '&lt;resultat&gt;', 'code_competition': 3141, 'code_course' : 1, 'code_phase' : 1, 'code_epreuve' : 'K1HU15'}"
+*  alors on aura les resultats (temps, classement , ...) de la compétition 3141 pour la course 1, phase 1 et pour les K1HU15
+* les clés possibles : code_competition, code_course, code_phase, code_epreuve, code_bateau, 
 
 ### Exemple 6
 * Dans le competFFCK on est en mode Chrono ou Gestion pénalité sur une compétition
