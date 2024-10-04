@@ -15,26 +15,29 @@ Le competFFCK intègre un serveur de Socket qui permet l'échange de données JS
 ### Exemple 1
 * cmd_competFFCK.py 192.168.1.10 7000 "{'key': '&lt;clt&gt;'}"
 * alors on aura les infos de la table "Clt" ...
+* les clés possibles : code_clt, code_liste
 
 ### Exemple 2
-* cmd_competFFCK.py 192.168.1.10 7000 "{'key': '&lt;clt_bateau&gt;', 'code': 'DES_NUM', 'liste' : 24}"
+* cmd_competFFCK.py 192.168.1.10 7000 "{'key': '&lt;clt_bateau&gt;', 'code_clt': 'DES_NUM', 'liste' : 24}"
 * alors on aura les informations de la table Clt_Bateau avec classement Descente (DES_NUM) de la 24ième semaine (24) 
+* les clés possibles : code_clt, code_liste, code_epreuve, code_bateau
 
 ### Exemple 3
 * cmd_competFFCK.py 192.168.1.10 7000 "{'key': '&lt;clt_bateau_performance&gt;', 'code': 'DES_NUM', 'liste' : 24, 'epreuve':'C1D', 'perf':5 }"
 *  alors on aura les informations de la table Clt_Bateau_Performance (DES_NUM) de la 24ième semaine (24) pour les C1D avec leurs 5 meilleures performances
+* les clés possibles : code_clt, code_liste, code_epreuve, code_bateau, perf
 
-### Exemple 4
+### Exemple 6
 * Dans le competFFCK on est en mode Chrono ou Gestion pénalité sur une compétition
 * cmd_competFFCK.py 192.168.1.10 7000 "{'key': '&lt;race_load&gt;' }"
 * alors on aura les informations complètes sur la compétition avec toutes ses courses et ses phases
 
-### Exemple 5
+### Exemple 7
 * Dans le competFFCK on est en mode Chrono ou Gestion pénalité sur une compétition
 * cmd_competFFCK.py 192.168.1.10 7000 "{'key': '&lt;epreuve_load&gt;' }"
 * alors on aura les informations complètes de tous les bateaux avec les temps et les classements de toutes les courses et phases
 
-### Exemple 6
+### Exemple 8
 * Dans le competFFCK on est en mode Chrono ou Gestion pénalité sur une compétition
 * cmd_competFFCK.py 192.168.1.10 7000 "{'key': '&lt;bib_load&gt;', 'bib':27 }"
 * alors on aura les informations complètes du Bateau qui a le dossard 27
