@@ -14,15 +14,15 @@ Le competFFCK intègre un serveur de Socket qui permet l'échange de données JS
 
 ### Exemple 1
 * cmd_competFFCK.py 192.168.1.10 7000 "{'key': '&lt;clt&gt;'}"
-* alors on aura la liste de tous les classements qu'il y a dans la base du competFFCK
+* alors on aura les infos de la table "Clt" ...
 
 ### Exemple 2
-* cmd_competFFCK.py 192.168.1.10 7000 "{'key': '&lt;clt&gt;', 'code': 'DES_NUM', 'liste' : 24}"
-* alors on aura les informations classement Descente (DES_NUM) de la 24ième semaine (24) 
+* cmd_competFFCK.py 192.168.1.10 7000 "{'key': '&lt;clt_bateau&gt;', 'code': 'DES_NUM', 'liste' : 24}"
+* alors on aura les informations de la table Clt_Bateau avec classement Descente (DES_NUM) de la 24ième semaine (24) 
 
 ### Exemple 3
-* cmd_competFFCK.py 192.168.1.10 7000 "{'key': '&lt;clt&gt;', 'code': 'DES_NUM', 'liste' : 24, 'epreuve':'C1D', 'perf':5 }"
-* alors on aura les informations classement Descente (DES_NUM) de la 24ième semaine (24) pour les C1D avec leurs 5 meilleures performances
+* cmd_competFFCK.py 192.168.1.10 7000 "{'key': '&lt;clt_bateau_performance&gt;', 'code': 'DES_NUM', 'liste' : 24, 'epreuve':'C1D', 'perf':5 }"
+*  alors on aura les informations de la table Clt_Bateau_Performance (DES_NUM) de la 24ième semaine (24) pour les C1D avec leurs 5 meilleures performances
 
 ### Exemple 4
 * Dans le competFFCK on est en mode Chrono ou Gestion pénalité sur une compétition
