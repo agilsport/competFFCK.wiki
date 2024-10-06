@@ -40,6 +40,10 @@ Le competFFCK intègre un serveur de Socket qui permet l'échange de données JS
 * cmd_competFFCK.py 192.168.1.10 7000 "{'key': '&lt;liste_coureur&gt;', 'matric': '514877,514878'}"
 *  alors on aura les licenciés FFCK dont le matricule 514877 ou 514878
 
+### Exemple 7
+* cmd_competFFCK.py 192.168.1.10 7000 "{'key': '&lt;liste_bateaux&gt;', 'origine' : 'DES', 'code' : 'K1H463013,K1H461151' }"
+*  alors on aura les bateaux DES = Descente dont les codes sont K1H463013 ou K1H461151 (ainsi que les équipiers composant le bateaux) 
+ 
 ### Exemple 8
 * Dans le competFFCK on est en mode Chrono ou Gestion pénalité sur une compétition
 * cmd_competFFCK.py 192.168.1.10 7000 "{'key': '&lt;race_load&gt;' }"
