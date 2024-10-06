@@ -3,7 +3,7 @@ Le competFFCK intègre un serveur de Socket qui permet l'échange de données JS
 * Dans la Gestion Réseau il faut activer le "Socket Serveur Interne" 
 * Renseigner le hostname ou l'adresse IP du serveur ainsi que le port de communication
 
-- Téléchargement competFFCK 5.1w: [https://www.agil.fr/autoUpdate/Data/competFFCK_51w.exe](https://www.agil.fr/autoUpdate/Data/competFFCK_51w.exe)
+- Téléchargement competFFCK 5.1x : [https://www.agil.fr/autoUpdate/Data/competFFCK_51x.exe](https://www.agil.fr/autoUpdate/Data/competFFCK_51x.exe)
 
 ## Exemple Python
 - Téléchargement cmd_competFFCK.py: [https://livecompet.ffck.org/download/cmd_competFFCK.py](https://livecompet.ffck.org/download/cmd_competFFCK.py)
@@ -37,16 +37,20 @@ Le competFFCK intègre un serveur de Socket qui permet l'échange de données JS
 * les clés possibles : code_competition, code_course, code_phase, code_epreuve, code_bateau, 
 
 ### Exemple 6
+* cmd_competFFCK.py 192.168.1.10 7000 "{'key': '&lt;liste_coureur&gt;', 'matric': '514877,514878'}"
+*  alors on aura les licenciés FFCK dont le matricule 514877 ou 514878
+
+### Exemple 8
 * Dans le competFFCK on est en mode Chrono ou Gestion pénalité sur une compétition
 * cmd_competFFCK.py 192.168.1.10 7000 "{'key': '&lt;race_load&gt;' }"
 * alors on aura les informations complètes sur la compétition avec toutes ses courses et ses phases
 
-### Exemple 7
+### Exemple 9
 * Dans le competFFCK on est en mode Chrono ou Gestion pénalité sur une compétition
 * cmd_competFFCK.py 192.168.1.10 7000 "{'key': '&lt;epreuve_load&gt;' }"
 * alors on aura les informations complètes de tous les bateaux avec les temps et les classements de toutes les courses et phases
 
-### Exemple 8
+### Exemple 10
 * Dans le competFFCK on est en mode Chrono ou Gestion pénalité sur une compétition
 * cmd_competFFCK.py 192.168.1.10 7000 "{'key': '&lt;bib_load&gt;', 'bib':27 }"
 * alors on aura les informations complètes du Bateau qui a le dossard 27
