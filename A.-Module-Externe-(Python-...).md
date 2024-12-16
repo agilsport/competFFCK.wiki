@@ -3,7 +3,7 @@ Le competFFCK intègre un serveur de Socket qui permet l'échange de données JS
 * Dans la Gestion Réseau il faut activer le "Socket Serveur Interne" 
 * Renseigner le hostname ou l'adresse IP du serveur ainsi que le port de communication
 
-- Téléchargement competFFCK 5.2b : [https://www.agil.fr/autoUpdate/Data/competFFCK_52b.exe](https://www.agil.fr/autoUpdate/Data/competFFCK_52b.exe)
+- Téléchargement competFFCK 5.2k : [https://www.agil.fr/autoUpdate/Data/competFFCK_52k.exe](https://www.agil.fr/autoUpdate/Data/competFFCK_52k.exe)
 
 ## Exemple Python
 - Téléchargement cmd_competFFCK.py: [https://livecompet.ffck.org/download/cmd_competFFCK.py](https://livecompet.ffck.org/download/cmd_competFFCK.py)
