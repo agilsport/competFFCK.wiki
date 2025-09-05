@@ -63,11 +63,11 @@ Le competFFCK intègre un serveur de Socket qui permet l'échange de données JS
 - Téléchargement : [https://livecompet.ffck.org/download/client_notification.py](https://livecompet.ffck.org/download/client_notification.py)
 * Ici en python on se connecte en client de Notification sur le competFFCK et on reçoit en temps réel les informations de chrono ...
 * Dans le source il faut adapter le host et le port ...
-* Par exemple 
-* <on_course>  Indiquant la clock du serveur ainsi que les bateaux en courses avec leur temps tournants 
-* <passage_insert> Indiquant les heures de passages au départ, aux inter, à l'arrivée 
-* <bib_insert> : le temps d'un dossard à un point de passage ...
-* Dans cette version j'ai traité les <on_course> plus en détails, les autres clés sont affichées 
+* Exemples de Notification  
+* <on_course>  Indique la clock "chrono" du serveur ainsi que les bateaux en courses avec leur temps tournants 
+* <passage_insert> Indique les heures de passages au départ, aux inter, à l'arrivée 
+* <bib_insert> : Indique le temps d'un dossard à un point de passage ...
+* Dans cette version j'ai traité les <on_course> plus en détails, les autres clés sont affichées en json 
 
 
 
