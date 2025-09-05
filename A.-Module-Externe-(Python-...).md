@@ -59,4 +59,13 @@ Le competFFCK intègre un serveur de Socket qui permet l'échange de données JS
 * cmd_competFFCK.py 192.168.1.10 7000 "{'key': '&lt;bib_load&gt;', 'bib':27 }"
 * alors on aura les informations complètes du Bateau qui a le dossard 27
 
+## Exemple Client de Notification 
+- Téléchargement : [https://livecompet.ffck.org/download/client_notification.py](https://livecompet.ffck.org/download/client_notification.py)
+* Ici en python on se connecte en client de Notification sur le competFFCK et on reçoit en temps réel les informations de chrono ...
+* Par exemple 
+* <on_course>  Indiquant la clock du serveur ainsi que les bateaux en courses avec leur temps tournants 
+* <passage_insert> Indiquant les heures de passages au départ, aux inter, à l'arrivée 
+* <bib_insert> : le temps d'un dossard à un point de passage ...
+
+
 
