@@ -37,3 +37,5 @@ Progression type France descente (avec étranger dans la start list). Ici on uti
 {"cut":2, "filter":"Critere == 'ETR'", "cut_filter":1, "group_ab":false}   
 = on prend 2 personne sans critères et on prend 1 personne avec critère ETR  + on ne tiens pas compte de la construction de groupes A et B
 
+Exemple ci dessous ou on fait progresser 1 personne de Q1 (sans critère) à finale + une personne "ETR" de Q1 a la finale  puis on fait a nouveau progresser  1 personne de Q2 (sans critère) à finale + une personne "ETR" de Q2 a la finale
+<img width="1650" height="378" alt="image" src="https://github.com/user-attachments/assets/652d81c6-8ffe-41fc-b5f5-6c56a66869a0" />
