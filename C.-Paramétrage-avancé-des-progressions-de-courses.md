@@ -13,8 +13,9 @@ _Ce qu'on a en magasin actuellement_
 	_luaSetEnvFunction(l, "GetNbPartants", &_sqlDatabaseProgressionGetNbPartants);
 	_luaSetEnvFunction(l, "GetNbPartis", &_sqlDatabaseProgressionGetNbPartis);
 
-_Exemple de ce qu'on pourrait aussi mettre en place_	
-        _luaSetEnvFunction(l, "GetNbArrivees", &_sqlDatabaseProgressionGetNbPartis);
+_Exemple de ce qu'on pourrait aussi mettre en place_
+
+      _luaSetEnvFunction(l, "GetNbArrivees", &_sqlDatabaseProgressionGetNbPartis);
 
 _Exemple ou fait progresser la moitié des partnats en phase Suivante_
 
