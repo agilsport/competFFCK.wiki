@@ -19,9 +19,9 @@ _Exemple de ce qu'on pourrait aussi mettre en place dans le competFFCK si on ne 
 
 Exemple ou fait progresser la moitié des partnats en phase Suivante
 
-(math.floor(GetNbPartants()/2))    = on prend la moitié des "partants" arrondi à l'entier inférieur (matfloor)
+_(math.floor(GetNbPartants()/2))    = on prend la moitié des "partants" arrondi à l'entier inférieur (matfloor)_
 
-*Paramétrage des progressions via Interprétation Json**
+**Paramétrage des progressions via Interprétation Json**
 
 Progression type Piges SLA (1 groupe en qualification puis on crée 2 groupes A et B pour faire 1 finale Scratch (A) et une finale avec uniquement des U18 (B) => nécessite un travail sur les editions pour bien afficher bien sur
 
