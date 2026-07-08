@@ -23,10 +23,12 @@ _(math.floor(GetNbPartants()/2))    = on prend la moitié des "partants" arrondi
 
 ### **Paramétrage des progressions via Interprétation Json**
 
+
 Progression type Piges SLA (1 groupe en qualification puis on crée 2 groupes A et B pour faire 1 finale Scratch (A) et une finale avec uniquement des U18 (B) => nécessite un travail sur les editions pour bien afficher bien sur
 
 {"cut":8, "filter":"Critere == 'U18'", "cut_filter":5}
 = on prend 8 personne sans critères et on prend 5 personne avec critère U18 (avec prise en compte de créations de groupes A et B (dans le dur du programme)
+
 <img width="1646" height="441" alt="image" src="https://github.com/user-attachments/assets/7590a204-f725-4d6e-a87b-7f02771081dd" />
 
 ou
